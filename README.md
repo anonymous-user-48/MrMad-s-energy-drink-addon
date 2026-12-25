@@ -4,7 +4,7 @@ A Cataclysm: Bright Nights mod by MrMad hatter.
 
 Adds 42 popular real energy drinks (Monster, Red Bull, Rockstar, Bang, Reign, Celsius, Ghost, Alani Nu, Prime Energy, C4, NOS, Full Throttle, Venom, Rip It and more, including flavors), spawning where energy drinks usually spawn: fridges, vending machines, grocery soft-drink shelves, pizza soda, hacker NPCs, football fields and NPC misc loot.
 
-Stats are scaled from real caffeine content against the upstream generic energy drink (stim 8, fatigue_mod 24): roughly stim = caffeine/20, fatigue_mod = caffeine x 0.15, so a 300mg Bang/Reign hits much harder than an 80mg Red Bull but still far below the atomic drink.
+Stats are scaled from real caffeine content, balanced below drugs: stim = caffeine/30 rounded (top 300mg drinks = stim 10), fatigue_mod = caffeine x 0.1 rounded (top = 30), so a 300mg Bang/Reign hits harder than an 80mg Red Bull (stim 3) but stays well below coffee, caffeine pills and drugs, and far below the atomic drink.
 
 Install: put the `mr mad's energy drink addon` folder in your BN `data/mods/` folder and enable it in world creation.
 
