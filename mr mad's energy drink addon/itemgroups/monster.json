@@ -71,6 +71,14 @@
       {
         "item": "ed_monster_lo_carb",
         "prob": 1
+      },
+      {
+        "item": "ed_monster_cubed",
+        "prob": 1
+      },
+      {
+        "item": "ed_monster_import",
+        "prob": 1
       }
     ]
   },
@@ -144,6 +152,14 @@
       },
       {
         "item": "ed_monster_lo_carb",
+        "prob": 1
+      },
+      {
+        "item": "ed_monster_cubed",
+        "prob": 1
+      },
+      {
+        "item": "ed_monster_import",
         "prob": 1
       }
     ]
@@ -220,6 +236,14 @@
       {
         "item": "ed_monster_lo_carb",
         "prob": 1
+      },
+      {
+        "item": "ed_monster_cubed",
+        "prob": 1
+      },
+      {
+        "item": "ed_monster_import",
+        "prob": 1
       }
     ]
   },
@@ -293,6 +317,14 @@
       },
       {
         "item": "ed_monster_lo_carb",
+        "prob": 1
+      },
+      {
+        "item": "ed_monster_cubed",
+        "prob": 1
+      },
+      {
+        "item": "ed_monster_import",
         "prob": 1
       }
     ]
@@ -368,6 +400,14 @@
       {
         "item": "ed_monster_lo_carb",
         "prob": 1
+      },
+      {
+        "item": "ed_monster_cubed",
+        "prob": 1
+      },
+      {
+        "item": "ed_monster_import",
+        "prob": 1
       }
     ]
   },
@@ -441,6 +481,14 @@
       },
       {
         "item": "ed_monster_lo_carb",
+        "prob": 1
+      },
+      {
+        "item": "ed_monster_cubed",
+        "prob": 1
+      },
+      {
+        "item": "ed_monster_import",
         "prob": 1
       }
     ]
@@ -516,6 +564,14 @@
       {
         "item": "ed_monster_lo_carb",
         "prob": 1
+      },
+      {
+        "item": "ed_monster_cubed",
+        "prob": 1
+      },
+      {
+        "item": "ed_monster_import",
+        "prob": 1
       }
     ]
   },
@@ -590,6 +646,14 @@
       },
       {
         "item": "ed_monster_lo_carb",
+        "prob": 1
+      },
+      {
+        "item": "ed_monster_cubed",
+        "prob": 1
+      },
+      {
+        "item": "ed_monster_import",
         "prob": 1
       }
     ]

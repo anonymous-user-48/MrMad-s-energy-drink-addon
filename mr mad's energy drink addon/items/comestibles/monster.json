@@ -712,5 +712,89 @@
       ]
     ],
     "fun": 8
+  },
+  {
+    "type": "COMESTIBLE",
+    "id": "ed_monster_cubed",
+    "name": "Monster Cubed",
+    "weight": "160 g",
+    "color": "magenta",
+    "addiction_type": "caffeine",
+    "fatigue_mod": 16,
+    "stim": 5,
+    "container": "can_drink",
+    "comestible_type": "DRINK",
+    "spill_field": "fd_soda",
+    "symbol": "~",
+    "quench": 10,
+    "healthy": -2,
+    "addiction_potential": 2,
+    "calories": 100,
+    "description": "Triple-strength Monster M3 in a tiny bottle, packing a full can's energy into a few gulps.  160mg of caffeine.",
+    "price": "3 USD",
+    "price_postapoc": "75 cent",
+    "material": [
+      "junk"
+    ],
+    "primary_material": "water",
+    "volume": "148 ml",
+    "phase": "liquid",
+    "flags": [
+      "EATEN_COLD",
+      "NO_COOKING_BUFF"
+    ],
+    "vitamins": [
+      [
+        "vitC",
+        50
+      ],
+      [
+        "junk_allergen",
+        1
+      ]
+    ],
+    "fun": 6
+  },
+  {
+    "type": "COMESTIBLE",
+    "id": "ed_monster_import",
+    "name": "Monster Import",
+    "weight": "562 g",
+    "color": "magenta",
+    "addiction_type": "caffeine",
+    "fatigue_mod": 18,
+    "stim": 6,
+    "container": "can_drink",
+    "comestible_type": "DRINK",
+    "spill_field": "fd_soda",
+    "symbol": "~",
+    "quench": 35,
+    "healthy": -2,
+    "addiction_potential": 2,
+    "calories": 210,
+    "description": "Super-premium resealable Monster Import, crisper and a little less sweet than the original.  180mg of caffeine.",
+    "price": "3 USD 50 cent",
+    "price_postapoc": "75 cent",
+    "material": [
+      "junk"
+    ],
+    "primary_material": "water",
+    "volume": "550 ml",
+    "phase": "liquid",
+    "flags": [
+      "EATEN_COLD",
+      "NO_COOKING_BUFF"
+    ],
+    "vitamins": [
+      [
+        "vitC",
+        50
+      ],
+      [
+        "junk_allergen",
+        1
+      ]
+    ],
+    "fun": 8
   }
 ]
