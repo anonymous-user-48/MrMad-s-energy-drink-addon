@@ -1,0 +1,21 @@
+[
+  {
+    "type": "MOD_INFO",
+    "id": "mr_mads_energy_drink_addon",
+    "name": "Mr Mad's Energy Drink Addon",
+    "authors": [
+      "Logan"
+    ],
+    "description": "Adds tons of popular real energy drinks - Monster, Red Bull, Rockstar, Bang, Reign, Celsius, Ghost and more - spawning where energy drinks normally do. The generic energy drink is blacklisted; the atomic energy drink is left in.",
+    "category": "items",
+    "dependencies": [
+      "bn"
+    ]
+  },
+  {
+    "type": "ITEM_BLACKLIST",
+    "items": [
+      "energy_drink"
+    ]
+  }
+]

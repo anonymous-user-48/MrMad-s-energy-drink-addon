@@ -1,0 +1,1397 @@
+[
+  {
+    "type": "item_group",
+    "id": "fridgesnacks",
+    "subtype": "distribution",
+    "items": [
+      {
+        "item": "ed_monster_original",
+        "prob": 2
+      },
+      {
+        "item": "ed_monster_ultra_white",
+        "prob": 2
+      },
+      {
+        "item": "ed_monster_pipeline_punch",
+        "prob": 2
+      },
+      {
+        "item": "ed_monster_rehab_tea",
+        "prob": 2
+      },
+      {
+        "item": "ed_java_monster_mean_bean",
+        "prob": 2
+      },
+      {
+        "item": "ed_red_bull_original",
+        "prob": 2
+      },
+      {
+        "item": "ed_red_bull_sugarfree",
+        "prob": 2
+      },
+      {
+        "item": "ed_red_bull_watermelon",
+        "prob": 2
+      },
+      {
+        "item": "ed_rockstar_original",
+        "prob": 2
+      },
+      {
+        "item": "ed_rockstar_punched",
+        "prob": 2
+      },
+      {
+        "item": "ed_rockstar_zero_carb",
+        "prob": 2
+      },
+      {
+        "item": "ed_bang_rainbow_unicorn",
+        "prob": 2
+      },
+      {
+        "item": "ed_bang_purple_haze",
+        "prob": 2
+      },
+      {
+        "item": "ed_reign_melon_mania",
+        "prob": 2
+      },
+      {
+        "item": "ed_reign_orange_dreamsicle",
+        "prob": 2
+      },
+      {
+        "item": "ed_celsius_sparkling_orange",
+        "prob": 2
+      },
+      {
+        "item": "ed_celsius_peach_vibe",
+        "prob": 2
+      },
+      {
+        "item": "ed_ghost_blue_raspberry",
+        "prob": 2
+      },
+      {
+        "item": "ed_ghost_swedish_fish",
+        "prob": 2
+      },
+      {
+        "item": "ed_alani_cosmic_stardust",
+        "prob": 2
+      },
+      {
+        "item": "ed_alani_cherry_slush",
+        "prob": 2
+      },
+      {
+        "item": "ed_prime_energy_blue_raspberry",
+        "prob": 2
+      },
+      {
+        "item": "ed_prime_energy_strawberry_watermelon",
+        "prob": 2
+      },
+      {
+        "item": "ed_c4_frozen_bombsicle",
+        "prob": 2
+      },
+      {
+        "item": "ed_c4_strawberry_watermelon",
+        "prob": 2
+      },
+      {
+        "item": "ed_nos_original",
+        "prob": 2
+      },
+      {
+        "item": "ed_full_throttle_original",
+        "prob": 2
+      },
+      {
+        "item": "ed_venom_black_mamba",
+        "prob": 2
+      },
+      {
+        "item": "ed_rip_it_tribute",
+        "prob": 2
+      },
+      {
+        "item": "ed_five_hour_energy_extra",
+        "prob": 2
+      },
+      {
+        "item": "ed_starbucks_doubleshot_vanilla",
+        "prob": 2
+      },
+      {
+        "item": "ed_gfuel_blue_ice",
+        "prob": 2
+      },
+      {
+        "item": "ed_zoa_wild_orange",
+        "prob": 2
+      },
+      {
+        "item": "ed_guayaki_yerba_mate",
+        "prob": 2
+      },
+      {
+        "item": "ed_mountain_dew_amp",
+        "prob": 2
+      },
+      {
+        "item": "ed_black_rifle_energy",
+        "prob": 2
+      },
+      {
+        "item": "ed_bucked_up_miami",
+        "prob": 2
+      },
+      {
+        "item": "ed_ryse_fuel",
+        "prob": 2
+      },
+      {
+        "item": "ed_lucky_energy",
+        "prob": 2
+      },
+      {
+        "item": "ed_v8_energy",
+        "prob": 2
+      },
+      {
+        "item": "ed_arizona_energy",
+        "prob": 2
+      },
+      {
+        "item": "ed_sparkling_ice_caffeine",
+        "prob": 2
+      }
+    ]
+  },
+  {
+    "type": "item_group",
+    "id": "vending_drink_items",
+    "items": [
+      {
+        "item": "ed_monster_original",
+        "prob": 2
+      },
+      {
+        "item": "ed_monster_ultra_white",
+        "prob": 2
+      },
+      {
+        "item": "ed_monster_pipeline_punch",
+        "prob": 2
+      },
+      {
+        "item": "ed_monster_rehab_tea",
+        "prob": 2
+      },
+      {
+        "item": "ed_java_monster_mean_bean",
+        "prob": 2
+      },
+      {
+        "item": "ed_red_bull_original",
+        "prob": 2
+      },
+      {
+        "item": "ed_red_bull_sugarfree",
+        "prob": 2
+      },
+      {
+        "item": "ed_red_bull_watermelon",
+        "prob": 2
+      },
+      {
+        "item": "ed_rockstar_original",
+        "prob": 2
+      },
+      {
+        "item": "ed_rockstar_punched",
+        "prob": 2
+      },
+      {
+        "item": "ed_rockstar_zero_carb",
+        "prob": 2
+      },
+      {
+        "item": "ed_bang_rainbow_unicorn",
+        "prob": 2
+      },
+      {
+        "item": "ed_bang_purple_haze",
+        "prob": 2
+      },
+      {
+        "item": "ed_reign_melon_mania",
+        "prob": 2
+      },
+      {
+        "item": "ed_reign_orange_dreamsicle",
+        "prob": 2
+      },
+      {
+        "item": "ed_celsius_sparkling_orange",
+        "prob": 2
+      },
+      {
+        "item": "ed_celsius_peach_vibe",
+        "prob": 2
+      },
+      {
+        "item": "ed_ghost_blue_raspberry",
+        "prob": 2
+      },
+      {
+        "item": "ed_ghost_swedish_fish",
+        "prob": 2
+      },
+      {
+        "item": "ed_alani_cosmic_stardust",
+        "prob": 2
+      },
+      {
+        "item": "ed_alani_cherry_slush",
+        "prob": 2
+      },
+      {
+        "item": "ed_prime_energy_blue_raspberry",
+        "prob": 2
+      },
+      {
+        "item": "ed_prime_energy_strawberry_watermelon",
+        "prob": 2
+      },
+      {
+        "item": "ed_c4_frozen_bombsicle",
+        "prob": 2
+      },
+      {
+        "item": "ed_c4_strawberry_watermelon",
+        "prob": 2
+      },
+      {
+        "item": "ed_nos_original",
+        "prob": 2
+      },
+      {
+        "item": "ed_full_throttle_original",
+        "prob": 2
+      },
+      {
+        "item": "ed_venom_black_mamba",
+        "prob": 2
+      },
+      {
+        "item": "ed_rip_it_tribute",
+        "prob": 2
+      },
+      {
+        "item": "ed_five_hour_energy_extra",
+        "prob": 2
+      },
+      {
+        "item": "ed_starbucks_doubleshot_vanilla",
+        "prob": 2
+      },
+      {
+        "item": "ed_gfuel_blue_ice",
+        "prob": 2
+      },
+      {
+        "item": "ed_zoa_wild_orange",
+        "prob": 2
+      },
+      {
+        "item": "ed_guayaki_yerba_mate",
+        "prob": 2
+      },
+      {
+        "item": "ed_mountain_dew_amp",
+        "prob": 2
+      },
+      {
+        "item": "ed_black_rifle_energy",
+        "prob": 2
+      },
+      {
+        "item": "ed_bucked_up_miami",
+        "prob": 2
+      },
+      {
+        "item": "ed_ryse_fuel",
+        "prob": 2
+      },
+      {
+        "item": "ed_lucky_energy",
+        "prob": 2
+      },
+      {
+        "item": "ed_v8_energy",
+        "prob": 2
+      },
+      {
+        "item": "ed_arizona_energy",
+        "prob": 2
+      },
+      {
+        "item": "ed_sparkling_ice_caffeine",
+        "prob": 2
+      }
+    ]
+  },
+  {
+    "type": "item_group",
+    "id": "groce_softdrink",
+    "subtype": "distribution",
+    "items": [
+      {
+        "item": "ed_monster_original",
+        "prob": 1
+      },
+      {
+        "item": "ed_monster_ultra_white",
+        "prob": 1
+      },
+      {
+        "item": "ed_monster_pipeline_punch",
+        "prob": 1
+      },
+      {
+        "item": "ed_monster_rehab_tea",
+        "prob": 1
+      },
+      {
+        "item": "ed_java_monster_mean_bean",
+        "prob": 1
+      },
+      {
+        "item": "ed_red_bull_original",
+        "prob": 1
+      },
+      {
+        "item": "ed_red_bull_sugarfree",
+        "prob": 1
+      },
+      {
+        "item": "ed_red_bull_watermelon",
+        "prob": 1
+      },
+      {
+        "item": "ed_rockstar_original",
+        "prob": 1
+      },
+      {
+        "item": "ed_rockstar_punched",
+        "prob": 1
+      },
+      {
+        "item": "ed_rockstar_zero_carb",
+        "prob": 1
+      },
+      {
+        "item": "ed_bang_rainbow_unicorn",
+        "prob": 1
+      },
+      {
+        "item": "ed_bang_purple_haze",
+        "prob": 1
+      },
+      {
+        "item": "ed_reign_melon_mania",
+        "prob": 1
+      },
+      {
+        "item": "ed_reign_orange_dreamsicle",
+        "prob": 1
+      },
+      {
+        "item": "ed_celsius_sparkling_orange",
+        "prob": 1
+      },
+      {
+        "item": "ed_celsius_peach_vibe",
+        "prob": 1
+      },
+      {
+        "item": "ed_ghost_blue_raspberry",
+        "prob": 1
+      },
+      {
+        "item": "ed_ghost_swedish_fish",
+        "prob": 1
+      },
+      {
+        "item": "ed_alani_cosmic_stardust",
+        "prob": 1
+      },
+      {
+        "item": "ed_alani_cherry_slush",
+        "prob": 1
+      },
+      {
+        "item": "ed_prime_energy_blue_raspberry",
+        "prob": 1
+      },
+      {
+        "item": "ed_prime_energy_strawberry_watermelon",
+        "prob": 1
+      },
+      {
+        "item": "ed_c4_frozen_bombsicle",
+        "prob": 1
+      },
+      {
+        "item": "ed_c4_strawberry_watermelon",
+        "prob": 1
+      },
+      {
+        "item": "ed_nos_original",
+        "prob": 1
+      },
+      {
+        "item": "ed_full_throttle_original",
+        "prob": 1
+      },
+      {
+        "item": "ed_venom_black_mamba",
+        "prob": 1
+      },
+      {
+        "item": "ed_rip_it_tribute",
+        "prob": 1
+      },
+      {
+        "item": "ed_five_hour_energy_extra",
+        "prob": 1
+      },
+      {
+        "item": "ed_starbucks_doubleshot_vanilla",
+        "prob": 1
+      },
+      {
+        "item": "ed_gfuel_blue_ice",
+        "prob": 1
+      },
+      {
+        "item": "ed_zoa_wild_orange",
+        "prob": 1
+      },
+      {
+        "item": "ed_guayaki_yerba_mate",
+        "prob": 1
+      },
+      {
+        "item": "ed_mountain_dew_amp",
+        "prob": 1
+      },
+      {
+        "item": "ed_black_rifle_energy",
+        "prob": 1
+      },
+      {
+        "item": "ed_bucked_up_miami",
+        "prob": 1
+      },
+      {
+        "item": "ed_ryse_fuel",
+        "prob": 1
+      },
+      {
+        "item": "ed_lucky_energy",
+        "prob": 1
+      },
+      {
+        "item": "ed_v8_energy",
+        "prob": 1
+      },
+      {
+        "item": "ed_arizona_energy",
+        "prob": 1
+      },
+      {
+        "item": "ed_sparkling_ice_caffeine",
+        "prob": 1
+      }
+    ]
+  },
+  {
+    "type": "item_group",
+    "id": "pizza_soda",
+    "items": [
+      {
+        "item": "ed_monster_original",
+        "prob": 1
+      },
+      {
+        "item": "ed_monster_ultra_white",
+        "prob": 1
+      },
+      {
+        "item": "ed_monster_pipeline_punch",
+        "prob": 1
+      },
+      {
+        "item": "ed_monster_rehab_tea",
+        "prob": 1
+      },
+      {
+        "item": "ed_java_monster_mean_bean",
+        "prob": 1
+      },
+      {
+        "item": "ed_red_bull_original",
+        "prob": 1
+      },
+      {
+        "item": "ed_red_bull_sugarfree",
+        "prob": 1
+      },
+      {
+        "item": "ed_red_bull_watermelon",
+        "prob": 1
+      },
+      {
+        "item": "ed_rockstar_original",
+        "prob": 1
+      },
+      {
+        "item": "ed_rockstar_punched",
+        "prob": 1
+      },
+      {
+        "item": "ed_rockstar_zero_carb",
+        "prob": 1
+      },
+      {
+        "item": "ed_bang_rainbow_unicorn",
+        "prob": 1
+      },
+      {
+        "item": "ed_bang_purple_haze",
+        "prob": 1
+      },
+      {
+        "item": "ed_reign_melon_mania",
+        "prob": 1
+      },
+      {
+        "item": "ed_reign_orange_dreamsicle",
+        "prob": 1
+      },
+      {
+        "item": "ed_celsius_sparkling_orange",
+        "prob": 1
+      },
+      {
+        "item": "ed_celsius_peach_vibe",
+        "prob": 1
+      },
+      {
+        "item": "ed_ghost_blue_raspberry",
+        "prob": 1
+      },
+      {
+        "item": "ed_ghost_swedish_fish",
+        "prob": 1
+      },
+      {
+        "item": "ed_alani_cosmic_stardust",
+        "prob": 1
+      },
+      {
+        "item": "ed_alani_cherry_slush",
+        "prob": 1
+      },
+      {
+        "item": "ed_prime_energy_blue_raspberry",
+        "prob": 1
+      },
+      {
+        "item": "ed_prime_energy_strawberry_watermelon",
+        "prob": 1
+      },
+      {
+        "item": "ed_c4_frozen_bombsicle",
+        "prob": 1
+      },
+      {
+        "item": "ed_c4_strawberry_watermelon",
+        "prob": 1
+      },
+      {
+        "item": "ed_nos_original",
+        "prob": 1
+      },
+      {
+        "item": "ed_full_throttle_original",
+        "prob": 1
+      },
+      {
+        "item": "ed_venom_black_mamba",
+        "prob": 1
+      },
+      {
+        "item": "ed_rip_it_tribute",
+        "prob": 1
+      },
+      {
+        "item": "ed_five_hour_energy_extra",
+        "prob": 1
+      },
+      {
+        "item": "ed_starbucks_doubleshot_vanilla",
+        "prob": 1
+      },
+      {
+        "item": "ed_gfuel_blue_ice",
+        "prob": 1
+      },
+      {
+        "item": "ed_zoa_wild_orange",
+        "prob": 1
+      },
+      {
+        "item": "ed_guayaki_yerba_mate",
+        "prob": 1
+      },
+      {
+        "item": "ed_mountain_dew_amp",
+        "prob": 1
+      },
+      {
+        "item": "ed_black_rifle_energy",
+        "prob": 1
+      },
+      {
+        "item": "ed_bucked_up_miami",
+        "prob": 1
+      },
+      {
+        "item": "ed_ryse_fuel",
+        "prob": 1
+      },
+      {
+        "item": "ed_lucky_energy",
+        "prob": 1
+      },
+      {
+        "item": "ed_v8_energy",
+        "prob": 1
+      },
+      {
+        "item": "ed_arizona_energy",
+        "prob": 1
+      },
+      {
+        "item": "ed_sparkling_ice_caffeine",
+        "prob": 1
+      }
+    ]
+  },
+  {
+    "type": "item_group",
+    "id": "npc_hacker",
+    "items": [
+      {
+        "item": "ed_monster_original",
+        "prob": 2
+      },
+      {
+        "item": "ed_monster_ultra_white",
+        "prob": 2
+      },
+      {
+        "item": "ed_monster_pipeline_punch",
+        "prob": 2
+      },
+      {
+        "item": "ed_monster_rehab_tea",
+        "prob": 2
+      },
+      {
+        "item": "ed_java_monster_mean_bean",
+        "prob": 2
+      },
+      {
+        "item": "ed_red_bull_original",
+        "prob": 2
+      },
+      {
+        "item": "ed_red_bull_sugarfree",
+        "prob": 2
+      },
+      {
+        "item": "ed_red_bull_watermelon",
+        "prob": 2
+      },
+      {
+        "item": "ed_rockstar_original",
+        "prob": 2
+      },
+      {
+        "item": "ed_rockstar_punched",
+        "prob": 2
+      },
+      {
+        "item": "ed_rockstar_zero_carb",
+        "prob": 2
+      },
+      {
+        "item": "ed_bang_rainbow_unicorn",
+        "prob": 2
+      },
+      {
+        "item": "ed_bang_purple_haze",
+        "prob": 2
+      },
+      {
+        "item": "ed_reign_melon_mania",
+        "prob": 2
+      },
+      {
+        "item": "ed_reign_orange_dreamsicle",
+        "prob": 2
+      },
+      {
+        "item": "ed_celsius_sparkling_orange",
+        "prob": 2
+      },
+      {
+        "item": "ed_celsius_peach_vibe",
+        "prob": 2
+      },
+      {
+        "item": "ed_ghost_blue_raspberry",
+        "prob": 2
+      },
+      {
+        "item": "ed_ghost_swedish_fish",
+        "prob": 2
+      },
+      {
+        "item": "ed_alani_cosmic_stardust",
+        "prob": 2
+      },
+      {
+        "item": "ed_alani_cherry_slush",
+        "prob": 2
+      },
+      {
+        "item": "ed_prime_energy_blue_raspberry",
+        "prob": 2
+      },
+      {
+        "item": "ed_prime_energy_strawberry_watermelon",
+        "prob": 2
+      },
+      {
+        "item": "ed_c4_frozen_bombsicle",
+        "prob": 2
+      },
+      {
+        "item": "ed_c4_strawberry_watermelon",
+        "prob": 2
+      },
+      {
+        "item": "ed_nos_original",
+        "prob": 2
+      },
+      {
+        "item": "ed_full_throttle_original",
+        "prob": 2
+      },
+      {
+        "item": "ed_venom_black_mamba",
+        "prob": 2
+      },
+      {
+        "item": "ed_rip_it_tribute",
+        "prob": 2
+      },
+      {
+        "item": "ed_five_hour_energy_extra",
+        "prob": 2
+      },
+      {
+        "item": "ed_starbucks_doubleshot_vanilla",
+        "prob": 2
+      },
+      {
+        "item": "ed_gfuel_blue_ice",
+        "prob": 2
+      },
+      {
+        "item": "ed_zoa_wild_orange",
+        "prob": 2
+      },
+      {
+        "item": "ed_guayaki_yerba_mate",
+        "prob": 2
+      },
+      {
+        "item": "ed_mountain_dew_amp",
+        "prob": 2
+      },
+      {
+        "item": "ed_black_rifle_energy",
+        "prob": 2
+      },
+      {
+        "item": "ed_bucked_up_miami",
+        "prob": 2
+      },
+      {
+        "item": "ed_ryse_fuel",
+        "prob": 2
+      },
+      {
+        "item": "ed_lucky_energy",
+        "prob": 2
+      },
+      {
+        "item": "ed_v8_energy",
+        "prob": 2
+      },
+      {
+        "item": "ed_arizona_energy",
+        "prob": 2
+      },
+      {
+        "item": "ed_sparkling_ice_caffeine",
+        "prob": 2
+      }
+    ]
+  },
+  {
+    "type": "item_group",
+    "id": "football_items",
+    "items": [
+      {
+        "item": "ed_monster_original",
+        "prob": 1
+      },
+      {
+        "item": "ed_monster_ultra_white",
+        "prob": 1
+      },
+      {
+        "item": "ed_monster_pipeline_punch",
+        "prob": 1
+      },
+      {
+        "item": "ed_monster_rehab_tea",
+        "prob": 1
+      },
+      {
+        "item": "ed_java_monster_mean_bean",
+        "prob": 1
+      },
+      {
+        "item": "ed_red_bull_original",
+        "prob": 1
+      },
+      {
+        "item": "ed_red_bull_sugarfree",
+        "prob": 1
+      },
+      {
+        "item": "ed_red_bull_watermelon",
+        "prob": 1
+      },
+      {
+        "item": "ed_rockstar_original",
+        "prob": 1
+      },
+      {
+        "item": "ed_rockstar_punched",
+        "prob": 1
+      },
+      {
+        "item": "ed_rockstar_zero_carb",
+        "prob": 1
+      },
+      {
+        "item": "ed_bang_rainbow_unicorn",
+        "prob": 1
+      },
+      {
+        "item": "ed_bang_purple_haze",
+        "prob": 1
+      },
+      {
+        "item": "ed_reign_melon_mania",
+        "prob": 1
+      },
+      {
+        "item": "ed_reign_orange_dreamsicle",
+        "prob": 1
+      },
+      {
+        "item": "ed_celsius_sparkling_orange",
+        "prob": 1
+      },
+      {
+        "item": "ed_celsius_peach_vibe",
+        "prob": 1
+      },
+      {
+        "item": "ed_ghost_blue_raspberry",
+        "prob": 1
+      },
+      {
+        "item": "ed_ghost_swedish_fish",
+        "prob": 1
+      },
+      {
+        "item": "ed_alani_cosmic_stardust",
+        "prob": 1
+      },
+      {
+        "item": "ed_alani_cherry_slush",
+        "prob": 1
+      },
+      {
+        "item": "ed_prime_energy_blue_raspberry",
+        "prob": 1
+      },
+      {
+        "item": "ed_prime_energy_strawberry_watermelon",
+        "prob": 1
+      },
+      {
+        "item": "ed_c4_frozen_bombsicle",
+        "prob": 1
+      },
+      {
+        "item": "ed_c4_strawberry_watermelon",
+        "prob": 1
+      },
+      {
+        "item": "ed_nos_original",
+        "prob": 1
+      },
+      {
+        "item": "ed_full_throttle_original",
+        "prob": 1
+      },
+      {
+        "item": "ed_venom_black_mamba",
+        "prob": 1
+      },
+      {
+        "item": "ed_rip_it_tribute",
+        "prob": 1
+      },
+      {
+        "item": "ed_five_hour_energy_extra",
+        "prob": 1
+      },
+      {
+        "item": "ed_starbucks_doubleshot_vanilla",
+        "prob": 1
+      },
+      {
+        "item": "ed_gfuel_blue_ice",
+        "prob": 1
+      },
+      {
+        "item": "ed_zoa_wild_orange",
+        "prob": 1
+      },
+      {
+        "item": "ed_guayaki_yerba_mate",
+        "prob": 1
+      },
+      {
+        "item": "ed_mountain_dew_amp",
+        "prob": 1
+      },
+      {
+        "item": "ed_black_rifle_energy",
+        "prob": 1
+      },
+      {
+        "item": "ed_bucked_up_miami",
+        "prob": 1
+      },
+      {
+        "item": "ed_ryse_fuel",
+        "prob": 1
+      },
+      {
+        "item": "ed_lucky_energy",
+        "prob": 1
+      },
+      {
+        "item": "ed_v8_energy",
+        "prob": 1
+      },
+      {
+        "item": "ed_arizona_energy",
+        "prob": 1
+      },
+      {
+        "item": "ed_sparkling_ice_caffeine",
+        "prob": 1
+      }
+    ]
+  },
+  {
+    "type": "item_group",
+    "id": "npc_misc",
+    "items": [
+      {
+        "item": "ed_monster_original",
+        "prob": 1
+      },
+      {
+        "item": "ed_monster_ultra_white",
+        "prob": 1
+      },
+      {
+        "item": "ed_monster_pipeline_punch",
+        "prob": 1
+      },
+      {
+        "item": "ed_monster_rehab_tea",
+        "prob": 1
+      },
+      {
+        "item": "ed_java_monster_mean_bean",
+        "prob": 1
+      },
+      {
+        "item": "ed_red_bull_original",
+        "prob": 1
+      },
+      {
+        "item": "ed_red_bull_sugarfree",
+        "prob": 1
+      },
+      {
+        "item": "ed_red_bull_watermelon",
+        "prob": 1
+      },
+      {
+        "item": "ed_rockstar_original",
+        "prob": 1
+      },
+      {
+        "item": "ed_rockstar_punched",
+        "prob": 1
+      },
+      {
+        "item": "ed_rockstar_zero_carb",
+        "prob": 1
+      },
+      {
+        "item": "ed_bang_rainbow_unicorn",
+        "prob": 1
+      },
+      {
+        "item": "ed_bang_purple_haze",
+        "prob": 1
+      },
+      {
+        "item": "ed_reign_melon_mania",
+        "prob": 1
+      },
+      {
+        "item": "ed_reign_orange_dreamsicle",
+        "prob": 1
+      },
+      {
+        "item": "ed_celsius_sparkling_orange",
+        "prob": 1
+      },
+      {
+        "item": "ed_celsius_peach_vibe",
+        "prob": 1
+      },
+      {
+        "item": "ed_ghost_blue_raspberry",
+        "prob": 1
+      },
+      {
+        "item": "ed_ghost_swedish_fish",
+        "prob": 1
+      },
+      {
+        "item": "ed_alani_cosmic_stardust",
+        "prob": 1
+      },
+      {
+        "item": "ed_alani_cherry_slush",
+        "prob": 1
+      },
+      {
+        "item": "ed_prime_energy_blue_raspberry",
+        "prob": 1
+      },
+      {
+        "item": "ed_prime_energy_strawberry_watermelon",
+        "prob": 1
+      },
+      {
+        "item": "ed_c4_frozen_bombsicle",
+        "prob": 1
+      },
+      {
+        "item": "ed_c4_strawberry_watermelon",
+        "prob": 1
+      },
+      {
+        "item": "ed_nos_original",
+        "prob": 1
+      },
+      {
+        "item": "ed_full_throttle_original",
+        "prob": 1
+      },
+      {
+        "item": "ed_venom_black_mamba",
+        "prob": 1
+      },
+      {
+        "item": "ed_rip_it_tribute",
+        "prob": 1
+      },
+      {
+        "item": "ed_five_hour_energy_extra",
+        "prob": 1
+      },
+      {
+        "item": "ed_starbucks_doubleshot_vanilla",
+        "prob": 1
+      },
+      {
+        "item": "ed_gfuel_blue_ice",
+        "prob": 1
+      },
+      {
+        "item": "ed_zoa_wild_orange",
+        "prob": 1
+      },
+      {
+        "item": "ed_guayaki_yerba_mate",
+        "prob": 1
+      },
+      {
+        "item": "ed_mountain_dew_amp",
+        "prob": 1
+      },
+      {
+        "item": "ed_black_rifle_energy",
+        "prob": 1
+      },
+      {
+        "item": "ed_bucked_up_miami",
+        "prob": 1
+      },
+      {
+        "item": "ed_ryse_fuel",
+        "prob": 1
+      },
+      {
+        "item": "ed_lucky_energy",
+        "prob": 1
+      },
+      {
+        "item": "ed_v8_energy",
+        "prob": 1
+      },
+      {
+        "item": "ed_arizona_energy",
+        "prob": 1
+      },
+      {
+        "item": "ed_sparkling_ice_caffeine",
+        "prob": 1
+      }
+    ]
+  },
+  {
+    "type": "item_group",
+    "id": "NC_HACKER_misc",
+    "subtype": "distribution",
+    "items": [
+      {
+        "item": "ed_monster_original",
+        "prob": 2
+      },
+      {
+        "item": "ed_monster_ultra_white",
+        "prob": 2
+      },
+      {
+        "item": "ed_monster_pipeline_punch",
+        "prob": 2
+      },
+      {
+        "item": "ed_monster_rehab_tea",
+        "prob": 2
+      },
+      {
+        "item": "ed_java_monster_mean_bean",
+        "prob": 2
+      },
+      {
+        "item": "ed_red_bull_original",
+        "prob": 2
+      },
+      {
+        "item": "ed_red_bull_sugarfree",
+        "prob": 2
+      },
+      {
+        "item": "ed_red_bull_watermelon",
+        "prob": 2
+      },
+      {
+        "item": "ed_rockstar_original",
+        "prob": 2
+      },
+      {
+        "item": "ed_rockstar_punched",
+        "prob": 2
+      },
+      {
+        "item": "ed_rockstar_zero_carb",
+        "prob": 2
+      },
+      {
+        "item": "ed_bang_rainbow_unicorn",
+        "prob": 2
+      },
+      {
+        "item": "ed_bang_purple_haze",
+        "prob": 2
+      },
+      {
+        "item": "ed_reign_melon_mania",
+        "prob": 2
+      },
+      {
+        "item": "ed_reign_orange_dreamsicle",
+        "prob": 2
+      },
+      {
+        "item": "ed_celsius_sparkling_orange",
+        "prob": 2
+      },
+      {
+        "item": "ed_celsius_peach_vibe",
+        "prob": 2
+      },
+      {
+        "item": "ed_ghost_blue_raspberry",
+        "prob": 2
+      },
+      {
+        "item": "ed_ghost_swedish_fish",
+        "prob": 2
+      },
+      {
+        "item": "ed_alani_cosmic_stardust",
+        "prob": 2
+      },
+      {
+        "item": "ed_alani_cherry_slush",
+        "prob": 2
+      },
+      {
+        "item": "ed_prime_energy_blue_raspberry",
+        "prob": 2
+      },
+      {
+        "item": "ed_prime_energy_strawberry_watermelon",
+        "prob": 2
+      },
+      {
+        "item": "ed_c4_frozen_bombsicle",
+        "prob": 2
+      },
+      {
+        "item": "ed_c4_strawberry_watermelon",
+        "prob": 2
+      },
+      {
+        "item": "ed_nos_original",
+        "prob": 2
+      },
+      {
+        "item": "ed_full_throttle_original",
+        "prob": 2
+      },
+      {
+        "item": "ed_venom_black_mamba",
+        "prob": 2
+      },
+      {
+        "item": "ed_rip_it_tribute",
+        "prob": 2
+      },
+      {
+        "item": "ed_five_hour_energy_extra",
+        "prob": 2
+      },
+      {
+        "item": "ed_starbucks_doubleshot_vanilla",
+        "prob": 2
+      },
+      {
+        "item": "ed_gfuel_blue_ice",
+        "prob": 2
+      },
+      {
+        "item": "ed_zoa_wild_orange",
+        "prob": 2
+      },
+      {
+        "item": "ed_guayaki_yerba_mate",
+        "prob": 2
+      },
+      {
+        "item": "ed_mountain_dew_amp",
+        "prob": 2
+      },
+      {
+        "item": "ed_black_rifle_energy",
+        "prob": 2
+      },
+      {
+        "item": "ed_bucked_up_miami",
+        "prob": 2
+      },
+      {
+        "item": "ed_ryse_fuel",
+        "prob": 2
+      },
+      {
+        "item": "ed_lucky_energy",
+        "prob": 2
+      },
+      {
+        "item": "ed_v8_energy",
+        "prob": 2
+      },
+      {
+        "item": "ed_arizona_energy",
+        "prob": 2
+      },
+      {
+        "item": "ed_sparkling_ice_caffeine",
+        "prob": 2
+      }
+    ]
+  }
+]
