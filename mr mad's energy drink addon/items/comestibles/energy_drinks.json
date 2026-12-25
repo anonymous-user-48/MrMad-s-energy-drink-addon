@@ -1266,7 +1266,7 @@
     "weight": "455 g",
     "color": "magenta",
     "addiction_type": "caffeine",
-    "fatigue_mod": 15,
+    "fatigue_mod": 14,
     "stim": 5,
     "container": "can_drink",
     "comestible_type": "DRINK",
@@ -1739,6 +1739,4416 @@
     "addiction_potential": 2,
     "calories": 15,
     "description": "Lightly caffeinated sparkling water.  70mg of caffeine.",
+    "price": "1 USD 75 cent",
+    "price_postapoc": "75 cent",
+    "material": [
+      "junk"
+    ],
+    "primary_material": "water",
+    "volume": "473 ml",
+    "phase": "liquid",
+    "flags": [
+      "EATEN_COLD",
+      "NO_COOKING_BUFF"
+    ],
+    "vitamins": [
+      [
+        "vitC",
+        50
+      ],
+      [
+        "junk_allergen",
+        1
+      ]
+    ],
+    "fun": 6
+  },
+  {
+    "type": "COMESTIBLE",
+    "id": "ed_monster_ultra_sunrise",
+    "name": "Monster Ultra Sunrise",
+    "weight": "485 g",
+    "color": "magenta",
+    "addiction_type": "caffeine",
+    "fatigue_mod": 14,
+    "stim": 5,
+    "container": "can_drink",
+    "comestible_type": "DRINK",
+    "spill_field": "fd_soda",
+    "symbol": "~",
+    "quench": 30,
+    "healthy": -1,
+    "addiction_potential": 2,
+    "calories": 10,
+    "description": "Orange citrus zero-sugar Monster Ultra.  140mg of caffeine.",
+    "price": "2 USD 50 cent",
+    "price_postapoc": "75 cent",
+    "material": [
+      "junk"
+    ],
+    "primary_material": "water",
+    "volume": "473 ml",
+    "phase": "liquid",
+    "flags": [
+      "EATEN_COLD",
+      "NO_COOKING_BUFF"
+    ],
+    "vitamins": [
+      [
+        "vitC",
+        50
+      ],
+      [
+        "junk_allergen",
+        1
+      ]
+    ],
+    "fun": 8
+  },
+  {
+    "type": "COMESTIBLE",
+    "id": "ed_monster_ultra_fiesta_mango",
+    "name": "Monster Ultra Fiesta Mango",
+    "weight": "485 g",
+    "color": "magenta",
+    "addiction_type": "caffeine",
+    "fatigue_mod": 14,
+    "stim": 5,
+    "container": "can_drink",
+    "comestible_type": "DRINK",
+    "spill_field": "fd_soda",
+    "symbol": "~",
+    "quench": 30,
+    "healthy": -1,
+    "addiction_potential": 2,
+    "calories": 10,
+    "description": "Mango zero-sugar Monster Ultra.  140mg of caffeine.",
+    "price": "2 USD 50 cent",
+    "price_postapoc": "75 cent",
+    "material": [
+      "junk"
+    ],
+    "primary_material": "water",
+    "volume": "473 ml",
+    "phase": "liquid",
+    "flags": [
+      "EATEN_COLD",
+      "NO_COOKING_BUFF"
+    ],
+    "vitamins": [
+      [
+        "vitC",
+        50
+      ],
+      [
+        "junk_allergen",
+        1
+      ]
+    ],
+    "fun": 8
+  },
+  {
+    "type": "COMESTIBLE",
+    "id": "ed_monster_ultra_peachy_keen",
+    "name": "Monster Ultra Peachy Keen",
+    "weight": "485 g",
+    "color": "magenta",
+    "addiction_type": "caffeine",
+    "fatigue_mod": 14,
+    "stim": 5,
+    "container": "can_drink",
+    "comestible_type": "DRINK",
+    "spill_field": "fd_soda",
+    "symbol": "~",
+    "quench": 30,
+    "healthy": -1,
+    "addiction_potential": 2,
+    "calories": 10,
+    "description": "Peach zero-sugar Monster Ultra.  140mg of caffeine.",
+    "price": "2 USD 50 cent",
+    "price_postapoc": "75 cent",
+    "material": [
+      "junk"
+    ],
+    "primary_material": "water",
+    "volume": "473 ml",
+    "phase": "liquid",
+    "flags": [
+      "EATEN_COLD",
+      "NO_COOKING_BUFF"
+    ],
+    "vitamins": [
+      [
+        "vitC",
+        50
+      ],
+      [
+        "junk_allergen",
+        1
+      ]
+    ],
+    "fun": 8
+  },
+  {
+    "type": "COMESTIBLE",
+    "id": "ed_monster_ultra_strawberry_dreams",
+    "name": "Monster Ultra Strawberry Dreams",
+    "weight": "485 g",
+    "color": "magenta",
+    "addiction_type": "caffeine",
+    "fatigue_mod": 14,
+    "stim": 5,
+    "container": "can_drink",
+    "comestible_type": "DRINK",
+    "spill_field": "fd_soda",
+    "symbol": "~",
+    "quench": 30,
+    "healthy": -1,
+    "addiction_potential": 2,
+    "calories": 10,
+    "description": "Strawberry zero-sugar Monster Ultra.  140mg of caffeine.",
+    "price": "2 USD 50 cent",
+    "price_postapoc": "75 cent",
+    "material": [
+      "junk"
+    ],
+    "primary_material": "water",
+    "volume": "473 ml",
+    "phase": "liquid",
+    "flags": [
+      "EATEN_COLD",
+      "NO_COOKING_BUFF"
+    ],
+    "vitamins": [
+      [
+        "vitC",
+        50
+      ],
+      [
+        "junk_allergen",
+        1
+      ]
+    ],
+    "fun": 8
+  },
+  {
+    "type": "COMESTIBLE",
+    "id": "ed_monster_mango_loco",
+    "name": "Monster Juice Mango Loco",
+    "weight": "485 g",
+    "color": "magenta",
+    "addiction_type": "caffeine",
+    "fatigue_mod": 16,
+    "stim": 5,
+    "container": "can_drink",
+    "comestible_type": "DRINK",
+    "spill_field": "fd_soda",
+    "symbol": "~",
+    "quench": 30,
+    "healthy": -2,
+    "addiction_potential": 2,
+    "calories": 190,
+    "description": "Mango Monster Juice.  160mg of caffeine.",
+    "price": "2 USD 50 cent",
+    "price_postapoc": "75 cent",
+    "material": [
+      "junk"
+    ],
+    "primary_material": "water",
+    "volume": "473 ml",
+    "phase": "liquid",
+    "flags": [
+      "EATEN_COLD",
+      "NO_COOKING_BUFF"
+    ],
+    "vitamins": [
+      [
+        "vitC",
+        50
+      ],
+      [
+        "junk_allergen",
+        1
+      ]
+    ],
+    "fun": 9
+  },
+  {
+    "type": "COMESTIBLE",
+    "id": "ed_monster_pacific_punch",
+    "name": "Monster Juice Pacific Punch",
+    "weight": "485 g",
+    "color": "magenta",
+    "addiction_type": "caffeine",
+    "fatigue_mod": 16,
+    "stim": 5,
+    "container": "can_drink",
+    "comestible_type": "DRINK",
+    "spill_field": "fd_soda",
+    "symbol": "~",
+    "quench": 30,
+    "healthy": -2,
+    "addiction_potential": 2,
+    "calories": 200,
+    "description": "Tropical punch Monster Juice.  160mg of caffeine.",
+    "price": "2 USD 50 cent",
+    "price_postapoc": "75 cent",
+    "material": [
+      "junk"
+    ],
+    "primary_material": "water",
+    "volume": "473 ml",
+    "phase": "liquid",
+    "flags": [
+      "EATEN_COLD",
+      "NO_COOKING_BUFF"
+    ],
+    "vitamins": [
+      [
+        "vitC",
+        50
+      ],
+      [
+        "junk_allergen",
+        1
+      ]
+    ],
+    "fun": 9
+  },
+  {
+    "type": "COMESTIBLE",
+    "id": "ed_monster_aussie_lemonade",
+    "name": "Monster Juice Aussie Style Lemonade",
+    "weight": "485 g",
+    "color": "magenta",
+    "addiction_type": "caffeine",
+    "fatigue_mod": 16,
+    "stim": 5,
+    "container": "can_drink",
+    "comestible_type": "DRINK",
+    "spill_field": "fd_soda",
+    "symbol": "~",
+    "quench": 30,
+    "healthy": -2,
+    "addiction_potential": 2,
+    "calories": 170,
+    "description": "Lemonade Monster Juice.  160mg of caffeine.",
+    "price": "2 USD 50 cent",
+    "price_postapoc": "75 cent",
+    "material": [
+      "junk"
+    ],
+    "primary_material": "water",
+    "volume": "473 ml",
+    "phase": "liquid",
+    "flags": [
+      "EATEN_COLD",
+      "NO_COOKING_BUFF"
+    ],
+    "vitamins": [
+      [
+        "vitC",
+        50
+      ],
+      [
+        "junk_allergen",
+        1
+      ]
+    ],
+    "fun": 9
+  },
+  {
+    "type": "COMESTIBLE",
+    "id": "ed_monster_rehab_peach_tea",
+    "name": "Monster Rehab Peach Tea",
+    "weight": "470 g",
+    "color": "magenta",
+    "addiction_type": "caffeine",
+    "fatigue_mod": 16,
+    "stim": 5,
+    "container": "can_drink",
+    "comestible_type": "DRINK",
+    "spill_field": "fd_soda",
+    "symbol": "~",
+    "quench": 29,
+    "healthy": -1,
+    "addiction_potential": 2,
+    "calories": 25,
+    "description": "Non-carbonated peach tea Monster Rehab.  160mg of caffeine.",
+    "price": "2 USD 50 cent",
+    "price_postapoc": "75 cent",
+    "material": [
+      "junk"
+    ],
+    "primary_material": "water",
+    "volume": "458 ml",
+    "phase": "liquid",
+    "flags": [
+      "EATEN_COLD",
+      "NO_COOKING_BUFF"
+    ],
+    "vitamins": [
+      [
+        "vitC",
+        50
+      ],
+      [
+        "junk_allergen",
+        1
+      ]
+    ],
+    "fun": 7
+  },
+  {
+    "type": "COMESTIBLE",
+    "id": "ed_java_monster_loca_moca",
+    "name": "Java Monster Loca Moca",
+    "weight": "455 g",
+    "color": "magenta",
+    "addiction_type": "caffeine",
+    "fatigue_mod": 20,
+    "stim": 7,
+    "container": "can_drink",
+    "comestible_type": "DRINK",
+    "spill_field": "fd_soda",
+    "symbol": "~",
+    "quench": 28,
+    "healthy": -2,
+    "addiction_potential": 3,
+    "calories": 220,
+    "description": "Mocha coffee and cream Java Monster.  200mg of caffeine.",
+    "price": "3 USD",
+    "price_postapoc": "75 cent",
+    "material": [
+      "junk"
+    ],
+    "primary_material": "water",
+    "volume": "443 ml",
+    "phase": "liquid",
+    "flags": [
+      "EATEN_COLD",
+      "NO_COOKING_BUFF"
+    ],
+    "vitamins": [
+      [
+        "vitC",
+        50
+      ],
+      [
+        "junk_allergen",
+        1
+      ]
+    ],
+    "fun": 8
+  },
+  {
+    "type": "COMESTIBLE",
+    "id": "ed_java_monster_irish_blend",
+    "name": "Java Monster Irish Blend",
+    "weight": "455 g",
+    "color": "magenta",
+    "addiction_type": "caffeine",
+    "fatigue_mod": 20,
+    "stim": 7,
+    "container": "can_drink",
+    "comestible_type": "DRINK",
+    "spill_field": "fd_soda",
+    "symbol": "~",
+    "quench": 28,
+    "healthy": -2,
+    "addiction_potential": 3,
+    "calories": 210,
+    "description": "Irish cream coffee Java Monster.  200mg of caffeine.",
+    "price": "3 USD",
+    "price_postapoc": "75 cent",
+    "material": [
+      "junk"
+    ],
+    "primary_material": "water",
+    "volume": "443 ml",
+    "phase": "liquid",
+    "flags": [
+      "EATEN_COLD",
+      "NO_COOKING_BUFF"
+    ],
+    "vitamins": [
+      [
+        "vitC",
+        50
+      ],
+      [
+        "junk_allergen",
+        1
+      ]
+    ],
+    "fun": 8
+  },
+  {
+    "type": "COMESTIBLE",
+    "id": "ed_monster_assault",
+    "name": "Monster Assault",
+    "weight": "485 g",
+    "color": "magenta",
+    "addiction_type": "caffeine",
+    "fatigue_mod": 16,
+    "stim": 5,
+    "container": "can_drink",
+    "comestible_type": "DRINK",
+    "spill_field": "fd_soda",
+    "symbol": "~",
+    "quench": 30,
+    "healthy": -2,
+    "addiction_potential": 2,
+    "calories": 210,
+    "description": "Cola-flavored Monster Assault.  160mg of caffeine.",
+    "price": "2 USD 50 cent",
+    "price_postapoc": "75 cent",
+    "material": [
+      "junk"
+    ],
+    "primary_material": "water",
+    "volume": "473 ml",
+    "phase": "liquid",
+    "flags": [
+      "EATEN_COLD",
+      "NO_COOKING_BUFF"
+    ],
+    "vitamins": [
+      [
+        "vitC",
+        50
+      ],
+      [
+        "junk_allergen",
+        1
+      ]
+    ],
+    "fun": 8
+  },
+  {
+    "type": "COMESTIBLE",
+    "id": "ed_monster_lo_carb",
+    "name": "Monster Lo-Carb",
+    "weight": "485 g",
+    "color": "magenta",
+    "addiction_type": "caffeine",
+    "fatigue_mod": 14,
+    "stim": 5,
+    "container": "can_drink",
+    "comestible_type": "DRINK",
+    "spill_field": "fd_soda",
+    "symbol": "~",
+    "quench": 30,
+    "healthy": -2,
+    "addiction_potential": 2,
+    "calories": 30,
+    "description": "Lower-carb, lower-sugar Monster.  140mg of caffeine.",
+    "price": "2 USD 50 cent",
+    "price_postapoc": "75 cent",
+    "material": [
+      "junk"
+    ],
+    "primary_material": "water",
+    "volume": "473 ml",
+    "phase": "liquid",
+    "flags": [
+      "EATEN_COLD",
+      "NO_COOKING_BUFF"
+    ],
+    "vitamins": [
+      [
+        "vitC",
+        50
+      ],
+      [
+        "junk_allergen",
+        1
+      ]
+    ],
+    "fun": 8
+  },
+  {
+    "type": "COMESTIBLE",
+    "id": "ed_red_bull_tropical",
+    "name": "Red Bull Tropical Edition",
+    "weight": "262 g",
+    "color": "magenta",
+    "addiction_type": "caffeine",
+    "fatigue_mod": 8,
+    "stim": 3,
+    "container": "can_drink",
+    "comestible_type": "DRINK",
+    "spill_field": "fd_soda",
+    "symbol": "~",
+    "quench": 16,
+    "healthy": -1,
+    "addiction_potential": 2,
+    "calories": 110,
+    "description": "Tropical fruit Red Bull Edition.  80mg of caffeine.",
+    "price": "2 USD 75 cent",
+    "price_postapoc": "75 cent",
+    "material": [
+      "junk"
+    ],
+    "primary_material": "water",
+    "volume": "250 ml",
+    "phase": "liquid",
+    "flags": [
+      "EATEN_COLD",
+      "NO_COOKING_BUFF"
+    ],
+    "vitamins": [
+      [
+        "vitC",
+        50
+      ],
+      [
+        "junk_allergen",
+        1
+      ]
+    ],
+    "fun": 8
+  },
+  {
+    "type": "COMESTIBLE",
+    "id": "ed_red_bull_peach",
+    "name": "Red Bull Peach Edition",
+    "weight": "262 g",
+    "color": "magenta",
+    "addiction_type": "caffeine",
+    "fatigue_mod": 8,
+    "stim": 3,
+    "container": "can_drink",
+    "comestible_type": "DRINK",
+    "spill_field": "fd_soda",
+    "symbol": "~",
+    "quench": 16,
+    "healthy": -1,
+    "addiction_potential": 2,
+    "calories": 110,
+    "description": "Peach Red Bull Edition.  80mg of caffeine.",
+    "price": "2 USD 75 cent",
+    "price_postapoc": "75 cent",
+    "material": [
+      "junk"
+    ],
+    "primary_material": "water",
+    "volume": "250 ml",
+    "phase": "liquid",
+    "flags": [
+      "EATEN_COLD",
+      "NO_COOKING_BUFF"
+    ],
+    "vitamins": [
+      [
+        "vitC",
+        50
+      ],
+      [
+        "junk_allergen",
+        1
+      ]
+    ],
+    "fun": 8
+  },
+  {
+    "type": "COMESTIBLE",
+    "id": "ed_red_bull_blueberry",
+    "name": "Red Bull Blueberry Edition",
+    "weight": "262 g",
+    "color": "magenta",
+    "addiction_type": "caffeine",
+    "fatigue_mod": 8,
+    "stim": 3,
+    "container": "can_drink",
+    "comestible_type": "DRINK",
+    "spill_field": "fd_soda",
+    "symbol": "~",
+    "quench": 16,
+    "healthy": -1,
+    "addiction_potential": 2,
+    "calories": 110,
+    "description": "Blueberry Red Bull Edition.  80mg of caffeine.",
+    "price": "2 USD 75 cent",
+    "price_postapoc": "75 cent",
+    "material": [
+      "junk"
+    ],
+    "primary_material": "water",
+    "volume": "250 ml",
+    "phase": "liquid",
+    "flags": [
+      "EATEN_COLD",
+      "NO_COOKING_BUFF"
+    ],
+    "vitamins": [
+      [
+        "vitC",
+        50
+      ],
+      [
+        "junk_allergen",
+        1
+      ]
+    ],
+    "fun": 8
+  },
+  {
+    "type": "COMESTIBLE",
+    "id": "ed_red_bull_coconut_berry",
+    "name": "Red Bull Coconut Berry Edition",
+    "weight": "262 g",
+    "color": "magenta",
+    "addiction_type": "caffeine",
+    "fatigue_mod": 8,
+    "stim": 3,
+    "container": "can_drink",
+    "comestible_type": "DRINK",
+    "spill_field": "fd_soda",
+    "symbol": "~",
+    "quench": 16,
+    "healthy": -1,
+    "addiction_potential": 2,
+    "calories": 110,
+    "description": "Coconut and berry Red Bull Edition.  80mg of caffeine.",
+    "price": "2 USD 75 cent",
+    "price_postapoc": "75 cent",
+    "material": [
+      "junk"
+    ],
+    "primary_material": "water",
+    "volume": "250 ml",
+    "phase": "liquid",
+    "flags": [
+      "EATEN_COLD",
+      "NO_COOKING_BUFF"
+    ],
+    "vitamins": [
+      [
+        "vitC",
+        50
+      ],
+      [
+        "junk_allergen",
+        1
+      ]
+    ],
+    "fun": 8
+  },
+  {
+    "type": "COMESTIBLE",
+    "id": "ed_red_bull_juneberry",
+    "name": "Red Bull Juneberry Edition",
+    "weight": "262 g",
+    "color": "magenta",
+    "addiction_type": "caffeine",
+    "fatigue_mod": 8,
+    "stim": 3,
+    "container": "can_drink",
+    "comestible_type": "DRINK",
+    "spill_field": "fd_soda",
+    "symbol": "~",
+    "quench": 16,
+    "healthy": -1,
+    "addiction_potential": 2,
+    "calories": 110,
+    "description": "Juneberry Red Bull Edition.  80mg of caffeine.",
+    "price": "2 USD 75 cent",
+    "price_postapoc": "75 cent",
+    "material": [
+      "junk"
+    ],
+    "primary_material": "water",
+    "volume": "250 ml",
+    "phase": "liquid",
+    "flags": [
+      "EATEN_COLD",
+      "NO_COOKING_BUFF"
+    ],
+    "vitamins": [
+      [
+        "vitC",
+        50
+      ],
+      [
+        "junk_allergen",
+        1
+      ]
+    ],
+    "fun": 8
+  },
+  {
+    "type": "COMESTIBLE",
+    "id": "ed_rockstar_pure_zero_silver_ice",
+    "name": "Rockstar Pure Zero Silver Ice",
+    "weight": "485 g",
+    "color": "magenta",
+    "addiction_type": "caffeine",
+    "fatigue_mod": 24,
+    "stim": 8,
+    "container": "can_drink",
+    "comestible_type": "DRINK",
+    "spill_field": "fd_soda",
+    "symbol": "~",
+    "quench": 30,
+    "healthy": -1,
+    "addiction_potential": 3,
+    "calories": 0,
+    "description": "Zero-sugar Rockstar Pure Zero.  240mg of caffeine.",
+    "price": "2 USD 25 cent",
+    "price_postapoc": "75 cent",
+    "material": [
+      "junk"
+    ],
+    "primary_material": "water",
+    "volume": "473 ml",
+    "phase": "liquid",
+    "flags": [
+      "EATEN_COLD",
+      "NO_COOKING_BUFF"
+    ],
+    "vitamins": [
+      [
+        "vitC",
+        50
+      ],
+      [
+        "junk_allergen",
+        1
+      ]
+    ],
+    "fun": 7
+  },
+  {
+    "type": "COMESTIBLE",
+    "id": "ed_rockstar_xdurance_blue_raspberry",
+    "name": "Rockstar XDurance Blue Raspberry",
+    "weight": "485 g",
+    "color": "magenta",
+    "addiction_type": "caffeine",
+    "fatigue_mod": 30,
+    "stim": 10,
+    "container": "can_drink",
+    "comestible_type": "DRINK",
+    "spill_field": "fd_soda",
+    "symbol": "~",
+    "quench": 30,
+    "healthy": -1,
+    "addiction_potential": 3,
+    "calories": 10,
+    "description": "Extra-caffeinated blue raspberry Rockstar XDurance.  300mg of caffeine.",
+    "price": "2 USD 25 cent",
+    "price_postapoc": "75 cent",
+    "material": [
+      "junk"
+    ],
+    "primary_material": "water",
+    "volume": "473 ml",
+    "phase": "liquid",
+    "flags": [
+      "EATEN_COLD",
+      "NO_COOKING_BUFF"
+    ],
+    "vitamins": [
+      [
+        "vitC",
+        50
+      ],
+      [
+        "junk_allergen",
+        1
+      ]
+    ],
+    "fun": 7
+  },
+  {
+    "type": "COMESTIBLE",
+    "id": "ed_rockstar_recovery_orange",
+    "name": "Rockstar Recovery Orange",
+    "weight": "485 g",
+    "color": "magenta",
+    "addiction_type": "caffeine",
+    "fatigue_mod": 16,
+    "stim": 5,
+    "container": "can_drink",
+    "comestible_type": "DRINK",
+    "spill_field": "fd_soda",
+    "symbol": "~",
+    "quench": 30,
+    "healthy": -2,
+    "addiction_potential": 2,
+    "calories": 20,
+    "description": "Non-carbonated orange Rockstar Recovery with electrolytes.  160mg of caffeine.",
+    "price": "2 USD 25 cent",
+    "price_postapoc": "75 cent",
+    "material": [
+      "junk"
+    ],
+    "primary_material": "water",
+    "volume": "473 ml",
+    "phase": "liquid",
+    "flags": [
+      "EATEN_COLD",
+      "NO_COOKING_BUFF"
+    ],
+    "vitamins": [
+      [
+        "vitC",
+        50
+      ],
+      [
+        "junk_allergen",
+        1
+      ]
+    ],
+    "fun": 8
+  },
+  {
+    "type": "COMESTIBLE",
+    "id": "ed_rockstar_boom_strawberry",
+    "name": "Rockstar Boom Whipped Strawberry",
+    "weight": "485 g",
+    "color": "magenta",
+    "addiction_type": "caffeine",
+    "fatigue_mod": 16,
+    "stim": 5,
+    "container": "can_drink",
+    "comestible_type": "DRINK",
+    "spill_field": "fd_soda",
+    "symbol": "~",
+    "quench": 30,
+    "healthy": -2,
+    "addiction_potential": 2,
+    "calories": 260,
+    "description": "Whipped strawberry Rockstar Boom.  160mg of caffeine.",
+    "price": "2 USD 25 cent",
+    "price_postapoc": "75 cent",
+    "material": [
+      "junk"
+    ],
+    "primary_material": "water",
+    "volume": "473 ml",
+    "phase": "liquid",
+    "flags": [
+      "EATEN_COLD",
+      "NO_COOKING_BUFF"
+    ],
+    "vitamins": [
+      [
+        "vitC",
+        50
+      ],
+      [
+        "junk_allergen",
+        1
+      ]
+    ],
+    "fun": 8
+  },
+  {
+    "type": "COMESTIBLE",
+    "id": "ed_bang_cotton_candy",
+    "name": "Bang Cotton Candy",
+    "weight": "485 g",
+    "color": "magenta",
+    "addiction_type": "caffeine",
+    "fatigue_mod": 30,
+    "stim": 10,
+    "container": "can_drink",
+    "comestible_type": "DRINK",
+    "spill_field": "fd_soda",
+    "symbol": "~",
+    "quench": 30,
+    "healthy": -2,
+    "addiction_potential": 3,
+    "calories": 0,
+    "description": "Cotton candy Bang, no sugar.  300mg of caffeine.",
+    "price": "2 USD 50 cent",
+    "price_postapoc": "75 cent",
+    "material": [
+      "junk"
+    ],
+    "primary_material": "water",
+    "volume": "473 ml",
+    "phase": "liquid",
+    "flags": [
+      "EATEN_COLD",
+      "NO_COOKING_BUFF"
+    ],
+    "vitamins": [
+      [
+        "vitC",
+        50
+      ],
+      [
+        "junk_allergen",
+        1
+      ]
+    ],
+    "fun": 8
+  },
+  {
+    "type": "COMESTIBLE",
+    "id": "ed_bang_cherry_blade_lemonade",
+    "name": "Bang Cherry Blade Lemonade",
+    "weight": "485 g",
+    "color": "magenta",
+    "addiction_type": "caffeine",
+    "fatigue_mod": 30,
+    "stim": 10,
+    "container": "can_drink",
+    "comestible_type": "DRINK",
+    "spill_field": "fd_soda",
+    "symbol": "~",
+    "quench": 30,
+    "healthy": -2,
+    "addiction_potential": 3,
+    "calories": 0,
+    "description": "Cherry lemonade Bang, no sugar.  300mg of caffeine.",
+    "price": "2 USD 50 cent",
+    "price_postapoc": "75 cent",
+    "material": [
+      "junk"
+    ],
+    "primary_material": "water",
+    "volume": "473 ml",
+    "phase": "liquid",
+    "flags": [
+      "EATEN_COLD",
+      "NO_COOKING_BUFF"
+    ],
+    "vitamins": [
+      [
+        "vitC",
+        50
+      ],
+      [
+        "junk_allergen",
+        1
+      ]
+    ],
+    "fun": 8
+  },
+  {
+    "type": "COMESTIBLE",
+    "id": "ed_bang_star_blast",
+    "name": "Bang Star Blast",
+    "weight": "485 g",
+    "color": "magenta",
+    "addiction_type": "caffeine",
+    "fatigue_mod": 30,
+    "stim": 10,
+    "container": "can_drink",
+    "comestible_type": "DRINK",
+    "spill_field": "fd_soda",
+    "symbol": "~",
+    "quench": 30,
+    "healthy": -2,
+    "addiction_potential": 3,
+    "calories": 0,
+    "description": "Strawberry-orange Bang Star Blast, no sugar.  300mg of caffeine.",
+    "price": "2 USD 50 cent",
+    "price_postapoc": "75 cent",
+    "material": [
+      "junk"
+    ],
+    "primary_material": "water",
+    "volume": "473 ml",
+    "phase": "liquid",
+    "flags": [
+      "EATEN_COLD",
+      "NO_COOKING_BUFF"
+    ],
+    "vitamins": [
+      [
+        "vitC",
+        50
+      ],
+      [
+        "junk_allergen",
+        1
+      ]
+    ],
+    "fun": 8
+  },
+  {
+    "type": "COMESTIBLE",
+    "id": "ed_bang_sour_heads",
+    "name": "Bang Sour Heads",
+    "weight": "485 g",
+    "color": "magenta",
+    "addiction_type": "caffeine",
+    "fatigue_mod": 30,
+    "stim": 10,
+    "container": "can_drink",
+    "comestible_type": "DRINK",
+    "spill_field": "fd_soda",
+    "symbol": "~",
+    "quench": 30,
+    "healthy": -2,
+    "addiction_potential": 3,
+    "calories": 0,
+    "description": "Sour candy Bang, no sugar.  300mg of caffeine.",
+    "price": "2 USD 50 cent",
+    "price_postapoc": "75 cent",
+    "material": [
+      "junk"
+    ],
+    "primary_material": "water",
+    "volume": "473 ml",
+    "phase": "liquid",
+    "flags": [
+      "EATEN_COLD",
+      "NO_COOKING_BUFF"
+    ],
+    "vitamins": [
+      [
+        "vitC",
+        50
+      ],
+      [
+        "junk_allergen",
+        1
+      ]
+    ],
+    "fun": 8
+  },
+  {
+    "type": "COMESTIBLE",
+    "id": "ed_bang_birthday_cake_bash",
+    "name": "Bang Birthday Cake Bash",
+    "weight": "485 g",
+    "color": "magenta",
+    "addiction_type": "caffeine",
+    "fatigue_mod": 30,
+    "stim": 10,
+    "container": "can_drink",
+    "comestible_type": "DRINK",
+    "spill_field": "fd_soda",
+    "symbol": "~",
+    "quench": 30,
+    "healthy": -2,
+    "addiction_potential": 3,
+    "calories": 0,
+    "description": "Birthday cake Bang, no sugar.  300mg of caffeine.",
+    "price": "2 USD 50 cent",
+    "price_postapoc": "75 cent",
+    "material": [
+      "junk"
+    ],
+    "primary_material": "water",
+    "volume": "473 ml",
+    "phase": "liquid",
+    "flags": [
+      "EATEN_COLD",
+      "NO_COOKING_BUFF"
+    ],
+    "vitamins": [
+      [
+        "vitC",
+        50
+      ],
+      [
+        "junk_allergen",
+        1
+      ]
+    ],
+    "fun": 8
+  },
+  {
+    "type": "COMESTIBLE",
+    "id": "ed_reign_razzle_berry",
+    "name": "Reign Razzle Berry",
+    "weight": "485 g",
+    "color": "magenta",
+    "addiction_type": "caffeine",
+    "fatigue_mod": 30,
+    "stim": 10,
+    "container": "can_drink",
+    "comestible_type": "DRINK",
+    "spill_field": "fd_soda",
+    "symbol": "~",
+    "quench": 30,
+    "healthy": -2,
+    "addiction_potential": 3,
+    "calories": 10,
+    "description": "Raspberry Reign total body fuel.  300mg of caffeine.",
+    "price": "2 USD 50 cent",
+    "price_postapoc": "75 cent",
+    "material": [
+      "junk"
+    ],
+    "primary_material": "water",
+    "volume": "473 ml",
+    "phase": "liquid",
+    "flags": [
+      "EATEN_COLD",
+      "NO_COOKING_BUFF"
+    ],
+    "vitamins": [
+      [
+        "vitC",
+        50
+      ],
+      [
+        "junk_allergen",
+        1
+      ]
+    ],
+    "fun": 8
+  },
+  {
+    "type": "COMESTIBLE",
+    "id": "ed_reign_peach_fizz",
+    "name": "Reign Peach Fizz",
+    "weight": "485 g",
+    "color": "magenta",
+    "addiction_type": "caffeine",
+    "fatigue_mod": 30,
+    "stim": 10,
+    "container": "can_drink",
+    "comestible_type": "DRINK",
+    "spill_field": "fd_soda",
+    "symbol": "~",
+    "quench": 30,
+    "healthy": -2,
+    "addiction_potential": 3,
+    "calories": 10,
+    "description": "Peach Reign total body fuel.  300mg of caffeine.",
+    "price": "2 USD 50 cent",
+    "price_postapoc": "75 cent",
+    "material": [
+      "junk"
+    ],
+    "primary_material": "water",
+    "volume": "473 ml",
+    "phase": "liquid",
+    "flags": [
+      "EATEN_COLD",
+      "NO_COOKING_BUFF"
+    ],
+    "vitamins": [
+      [
+        "vitC",
+        50
+      ],
+      [
+        "junk_allergen",
+        1
+      ]
+    ],
+    "fun": 8
+  },
+  {
+    "type": "COMESTIBLE",
+    "id": "ed_reign_sour_apple",
+    "name": "Reign Sour Apple",
+    "weight": "485 g",
+    "color": "magenta",
+    "addiction_type": "caffeine",
+    "fatigue_mod": 30,
+    "stim": 10,
+    "container": "can_drink",
+    "comestible_type": "DRINK",
+    "spill_field": "fd_soda",
+    "symbol": "~",
+    "quench": 30,
+    "healthy": -2,
+    "addiction_potential": 3,
+    "calories": 10,
+    "description": "Sour apple Reign total body fuel.  300mg of caffeine.",
+    "price": "2 USD 50 cent",
+    "price_postapoc": "75 cent",
+    "material": [
+      "junk"
+    ],
+    "primary_material": "water",
+    "volume": "473 ml",
+    "phase": "liquid",
+    "flags": [
+      "EATEN_COLD",
+      "NO_COOKING_BUFF"
+    ],
+    "vitamins": [
+      [
+        "vitC",
+        50
+      ],
+      [
+        "junk_allergen",
+        1
+      ]
+    ],
+    "fun": 8
+  },
+  {
+    "type": "COMESTIBLE",
+    "id": "ed_reign_cherry_limeade",
+    "name": "Reign Cherry Limeade",
+    "weight": "485 g",
+    "color": "magenta",
+    "addiction_type": "caffeine",
+    "fatigue_mod": 30,
+    "stim": 10,
+    "container": "can_drink",
+    "comestible_type": "DRINK",
+    "spill_field": "fd_soda",
+    "symbol": "~",
+    "quench": 30,
+    "healthy": -2,
+    "addiction_potential": 3,
+    "calories": 10,
+    "description": "Cherry limeade Reign total body fuel.  300mg of caffeine.",
+    "price": "2 USD 50 cent",
+    "price_postapoc": "75 cent",
+    "material": [
+      "junk"
+    ],
+    "primary_material": "water",
+    "volume": "473 ml",
+    "phase": "liquid",
+    "flags": [
+      "EATEN_COLD",
+      "NO_COOKING_BUFF"
+    ],
+    "vitamins": [
+      [
+        "vitC",
+        50
+      ],
+      [
+        "junk_allergen",
+        1
+      ]
+    ],
+    "fun": 8
+  },
+  {
+    "type": "COMESTIBLE",
+    "id": "ed_reign_white_gummy_bear",
+    "name": "Reign White Gummy Bear",
+    "weight": "485 g",
+    "color": "magenta",
+    "addiction_type": "caffeine",
+    "fatigue_mod": 30,
+    "stim": 10,
+    "container": "can_drink",
+    "comestible_type": "DRINK",
+    "spill_field": "fd_soda",
+    "symbol": "~",
+    "quench": 30,
+    "healthy": -2,
+    "addiction_potential": 3,
+    "calories": 10,
+    "description": "White gummy bear Reign total body fuel.  300mg of caffeine.",
+    "price": "2 USD 50 cent",
+    "price_postapoc": "75 cent",
+    "material": [
+      "junk"
+    ],
+    "primary_material": "water",
+    "volume": "473 ml",
+    "phase": "liquid",
+    "flags": [
+      "EATEN_COLD",
+      "NO_COOKING_BUFF"
+    ],
+    "vitamins": [
+      [
+        "vitC",
+        50
+      ],
+      [
+        "junk_allergen",
+        1
+      ]
+    ],
+    "fun": 8
+  },
+  {
+    "type": "COMESTIBLE",
+    "id": "ed_celsius_wild_berry",
+    "name": "Celsius Sparkling Wild Berry",
+    "weight": "367 g",
+    "color": "magenta",
+    "addiction_type": "caffeine",
+    "fatigue_mod": 20,
+    "stim": 7,
+    "container": "can_drink",
+    "comestible_type": "DRINK",
+    "spill_field": "fd_soda",
+    "symbol": "~",
+    "quench": 22,
+    "healthy": 0,
+    "addiction_potential": 3,
+    "calories": 10,
+    "description": "Sparkling wild berry Celsius fitness drink.  200mg of caffeine.",
+    "price": "2 USD 25 cent",
+    "price_postapoc": "75 cent",
+    "material": [
+      "junk"
+    ],
+    "primary_material": "water",
+    "volume": "355 ml",
+    "phase": "liquid",
+    "flags": [
+      "EATEN_COLD",
+      "NO_COOKING_BUFF"
+    ],
+    "vitamins": [
+      [
+        "vitC",
+        50
+      ],
+      [
+        "junk_allergen",
+        1
+      ]
+    ],
+    "fun": 7
+  },
+  {
+    "type": "COMESTIBLE",
+    "id": "ed_celsius_kiwi_guava",
+    "name": "Celsius Sparkling Kiwi Guava",
+    "weight": "367 g",
+    "color": "magenta",
+    "addiction_type": "caffeine",
+    "fatigue_mod": 20,
+    "stim": 7,
+    "container": "can_drink",
+    "comestible_type": "DRINK",
+    "spill_field": "fd_soda",
+    "symbol": "~",
+    "quench": 22,
+    "healthy": 0,
+    "addiction_potential": 3,
+    "calories": 10,
+    "description": "Sparkling kiwi guava Celsius fitness drink.  200mg of caffeine.",
+    "price": "2 USD 25 cent",
+    "price_postapoc": "75 cent",
+    "material": [
+      "junk"
+    ],
+    "primary_material": "water",
+    "volume": "355 ml",
+    "phase": "liquid",
+    "flags": [
+      "EATEN_COLD",
+      "NO_COOKING_BUFF"
+    ],
+    "vitamins": [
+      [
+        "vitC",
+        50
+      ],
+      [
+        "junk_allergen",
+        1
+      ]
+    ],
+    "fun": 7
+  },
+  {
+    "type": "COMESTIBLE",
+    "id": "ed_celsius_strawberry_lemonade",
+    "name": "Celsius Sparkling Strawberry Lemonade",
+    "weight": "367 g",
+    "color": "magenta",
+    "addiction_type": "caffeine",
+    "fatigue_mod": 20,
+    "stim": 7,
+    "container": "can_drink",
+    "comestible_type": "DRINK",
+    "spill_field": "fd_soda",
+    "symbol": "~",
+    "quench": 22,
+    "healthy": 0,
+    "addiction_potential": 3,
+    "calories": 10,
+    "description": "Sparkling strawberry lemonade Celsius fitness drink.  200mg of caffeine.",
+    "price": "2 USD 25 cent",
+    "price_postapoc": "75 cent",
+    "material": [
+      "junk"
+    ],
+    "primary_material": "water",
+    "volume": "355 ml",
+    "phase": "liquid",
+    "flags": [
+      "EATEN_COLD",
+      "NO_COOKING_BUFF"
+    ],
+    "vitamins": [
+      [
+        "vitC",
+        50
+      ],
+      [
+        "junk_allergen",
+        1
+      ]
+    ],
+    "fun": 7
+  },
+  {
+    "type": "COMESTIBLE",
+    "id": "ed_celsius_arctic_vibe",
+    "name": "Celsius Arctic Vibe",
+    "weight": "367 g",
+    "color": "magenta",
+    "addiction_type": "caffeine",
+    "fatigue_mod": 20,
+    "stim": 7,
+    "container": "can_drink",
+    "comestible_type": "DRINK",
+    "spill_field": "fd_soda",
+    "symbol": "~",
+    "quench": 22,
+    "healthy": 0,
+    "addiction_potential": 3,
+    "calories": 10,
+    "description": "Frozen berry Celsius Vibe.  200mg of caffeine.",
+    "price": "2 USD 25 cent",
+    "price_postapoc": "75 cent",
+    "material": [
+      "junk"
+    ],
+    "primary_material": "water",
+    "volume": "355 ml",
+    "phase": "liquid",
+    "flags": [
+      "EATEN_COLD",
+      "NO_COOKING_BUFF"
+    ],
+    "vitamins": [
+      [
+        "vitC",
+        50
+      ],
+      [
+        "junk_allergen",
+        1
+      ]
+    ],
+    "fun": 8
+  },
+  {
+    "type": "COMESTIBLE",
+    "id": "ed_celsius_tropical_vibe",
+    "name": "Celsius Tropical Vibe",
+    "weight": "367 g",
+    "color": "magenta",
+    "addiction_type": "caffeine",
+    "fatigue_mod": 20,
+    "stim": 7,
+    "container": "can_drink",
+    "comestible_type": "DRINK",
+    "spill_field": "fd_soda",
+    "symbol": "~",
+    "quench": 22,
+    "healthy": 0,
+    "addiction_potential": 3,
+    "calories": 10,
+    "description": "Starfruit pineapple Celsius Vibe.  200mg of caffeine.",
+    "price": "2 USD 25 cent",
+    "price_postapoc": "75 cent",
+    "material": [
+      "junk"
+    ],
+    "primary_material": "water",
+    "volume": "355 ml",
+    "phase": "liquid",
+    "flags": [
+      "EATEN_COLD",
+      "NO_COOKING_BUFF"
+    ],
+    "vitamins": [
+      [
+        "vitC",
+        50
+      ],
+      [
+        "junk_allergen",
+        1
+      ]
+    ],
+    "fun": 8
+  },
+  {
+    "type": "COMESTIBLE",
+    "id": "ed_ghost_sour_patch_redberry",
+    "name": "Ghost Energy Sour Patch Redberry",
+    "weight": "485 g",
+    "color": "magenta",
+    "addiction_type": "caffeine",
+    "fatigue_mod": 20,
+    "stim": 7,
+    "container": "can_drink",
+    "comestible_type": "DRINK",
+    "spill_field": "fd_soda",
+    "symbol": "~",
+    "quench": 30,
+    "healthy": -1,
+    "addiction_potential": 3,
+    "calories": 10,
+    "description": "Sour Patch Kids redberry Ghost Energy.  200mg of caffeine.",
+    "price": "2 USD 75 cent",
+    "price_postapoc": "75 cent",
+    "material": [
+      "junk"
+    ],
+    "primary_material": "water",
+    "volume": "473 ml",
+    "phase": "liquid",
+    "flags": [
+      "EATEN_COLD",
+      "NO_COOKING_BUFF"
+    ],
+    "vitamins": [
+      [
+        "vitC",
+        50
+      ],
+      [
+        "junk_allergen",
+        1
+      ]
+    ],
+    "fun": 9
+  },
+  {
+    "type": "COMESTIBLE",
+    "id": "ed_ghost_warheads_watermelon",
+    "name": "Ghost Energy Warheads Sour Watermelon",
+    "weight": "485 g",
+    "color": "magenta",
+    "addiction_type": "caffeine",
+    "fatigue_mod": 20,
+    "stim": 7,
+    "container": "can_drink",
+    "comestible_type": "DRINK",
+    "spill_field": "fd_soda",
+    "symbol": "~",
+    "quench": 30,
+    "healthy": -1,
+    "addiction_potential": 3,
+    "calories": 10,
+    "description": "Warheads sour watermelon Ghost Energy.  200mg of caffeine.",
+    "price": "2 USD 75 cent",
+    "price_postapoc": "75 cent",
+    "material": [
+      "junk"
+    ],
+    "primary_material": "water",
+    "volume": "473 ml",
+    "phase": "liquid",
+    "flags": [
+      "EATEN_COLD",
+      "NO_COOKING_BUFF"
+    ],
+    "vitamins": [
+      [
+        "vitC",
+        50
+      ],
+      [
+        "junk_allergen",
+        1
+      ]
+    ],
+    "fun": 9
+  },
+  {
+    "type": "COMESTIBLE",
+    "id": "ed_ghost_orange_cream",
+    "name": "Ghost Energy Orange Cream",
+    "weight": "485 g",
+    "color": "magenta",
+    "addiction_type": "caffeine",
+    "fatigue_mod": 20,
+    "stim": 7,
+    "container": "can_drink",
+    "comestible_type": "DRINK",
+    "spill_field": "fd_soda",
+    "symbol": "~",
+    "quench": 30,
+    "healthy": -1,
+    "addiction_potential": 3,
+    "calories": 10,
+    "description": "Orange cream Ghost Energy.  200mg of caffeine.",
+    "price": "2 USD 75 cent",
+    "price_postapoc": "75 cent",
+    "material": [
+      "junk"
+    ],
+    "primary_material": "water",
+    "volume": "473 ml",
+    "phase": "liquid",
+    "flags": [
+      "EATEN_COLD",
+      "NO_COOKING_BUFF"
+    ],
+    "vitamins": [
+      [
+        "vitC",
+        50
+      ],
+      [
+        "junk_allergen",
+        1
+      ]
+    ],
+    "fun": 9
+  },
+  {
+    "type": "COMESTIBLE",
+    "id": "ed_ghost_welchs_grape",
+    "name": "Ghost Energy Welch's Grape",
+    "weight": "485 g",
+    "color": "magenta",
+    "addiction_type": "caffeine",
+    "fatigue_mod": 20,
+    "stim": 7,
+    "container": "can_drink",
+    "comestible_type": "DRINK",
+    "spill_field": "fd_soda",
+    "symbol": "~",
+    "quench": 30,
+    "healthy": -1,
+    "addiction_potential": 3,
+    "calories": 10,
+    "description": "Welch's grape juice Ghost Energy.  200mg of caffeine.",
+    "price": "2 USD 75 cent",
+    "price_postapoc": "75 cent",
+    "material": [
+      "junk"
+    ],
+    "primary_material": "water",
+    "volume": "473 ml",
+    "phase": "liquid",
+    "flags": [
+      "EATEN_COLD",
+      "NO_COOKING_BUFF"
+    ],
+    "vitamins": [
+      [
+        "vitC",
+        50
+      ],
+      [
+        "junk_allergen",
+        1
+      ]
+    ],
+    "fun": 9
+  },
+  {
+    "type": "COMESTIBLE",
+    "id": "ed_ghost_strawbango",
+    "name": "Ghost Energy Strawbango",
+    "weight": "485 g",
+    "color": "magenta",
+    "addiction_type": "caffeine",
+    "fatigue_mod": 20,
+    "stim": 7,
+    "container": "can_drink",
+    "comestible_type": "DRINK",
+    "spill_field": "fd_soda",
+    "symbol": "~",
+    "quench": 30,
+    "healthy": -1,
+    "addiction_potential": 3,
+    "calories": 10,
+    "description": "Strawberry mango Ghost Energy.  200mg of caffeine.",
+    "price": "2 USD 75 cent",
+    "price_postapoc": "75 cent",
+    "material": [
+      "junk"
+    ],
+    "primary_material": "water",
+    "volume": "473 ml",
+    "phase": "liquid",
+    "flags": [
+      "EATEN_COLD",
+      "NO_COOKING_BUFF"
+    ],
+    "vitamins": [
+      [
+        "vitC",
+        50
+      ],
+      [
+        "junk_allergen",
+        1
+      ]
+    ],
+    "fun": 9
+  },
+  {
+    "type": "COMESTIBLE",
+    "id": "ed_alani_breezeberry",
+    "name": "Alani Nu Breezeberry",
+    "weight": "367 g",
+    "color": "magenta",
+    "addiction_type": "caffeine",
+    "fatigue_mod": 20,
+    "stim": 7,
+    "container": "can_drink",
+    "comestible_type": "DRINK",
+    "spill_field": "fd_soda",
+    "symbol": "~",
+    "quench": 22,
+    "healthy": -1,
+    "addiction_potential": 3,
+    "calories": 10,
+    "description": "Blue raspberry Alani Nu energy.  200mg of caffeine.",
+    "price": "2 USD 50 cent",
+    "price_postapoc": "75 cent",
+    "material": [
+      "junk"
+    ],
+    "primary_material": "water",
+    "volume": "355 ml",
+    "phase": "liquid",
+    "flags": [
+      "EATEN_COLD",
+      "NO_COOKING_BUFF"
+    ],
+    "vitamins": [
+      [
+        "vitC",
+        50
+      ],
+      [
+        "junk_allergen",
+        1
+      ]
+    ],
+    "fun": 8
+  },
+  {
+    "type": "COMESTIBLE",
+    "id": "ed_alani_hawaiian_shaved_ice",
+    "name": "Alani Nu Hawaiian Shaved Ice",
+    "weight": "367 g",
+    "color": "magenta",
+    "addiction_type": "caffeine",
+    "fatigue_mod": 20,
+    "stim": 7,
+    "container": "can_drink",
+    "comestible_type": "DRINK",
+    "spill_field": "fd_soda",
+    "symbol": "~",
+    "quench": 22,
+    "healthy": -1,
+    "addiction_potential": 3,
+    "calories": 10,
+    "description": "Hawaiian shaved ice Alani Nu energy.  200mg of caffeine.",
+    "price": "2 USD 50 cent",
+    "price_postapoc": "75 cent",
+    "material": [
+      "junk"
+    ],
+    "primary_material": "water",
+    "volume": "355 ml",
+    "phase": "liquid",
+    "flags": [
+      "EATEN_COLD",
+      "NO_COOKING_BUFF"
+    ],
+    "vitamins": [
+      [
+        "vitC",
+        50
+      ],
+      [
+        "junk_allergen",
+        1
+      ]
+    ],
+    "fun": 8
+  },
+  {
+    "type": "COMESTIBLE",
+    "id": "ed_alani_juicy_peach",
+    "name": "Alani Nu Juicy Peach",
+    "weight": "367 g",
+    "color": "magenta",
+    "addiction_type": "caffeine",
+    "fatigue_mod": 20,
+    "stim": 7,
+    "container": "can_drink",
+    "comestible_type": "DRINK",
+    "spill_field": "fd_soda",
+    "symbol": "~",
+    "quench": 22,
+    "healthy": -1,
+    "addiction_potential": 3,
+    "calories": 10,
+    "description": "Peach Alani Nu energy.  200mg of caffeine.",
+    "price": "2 USD 50 cent",
+    "price_postapoc": "75 cent",
+    "material": [
+      "junk"
+    ],
+    "primary_material": "water",
+    "volume": "355 ml",
+    "phase": "liquid",
+    "flags": [
+      "EATEN_COLD",
+      "NO_COOKING_BUFF"
+    ],
+    "vitamins": [
+      [
+        "vitC",
+        50
+      ],
+      [
+        "junk_allergen",
+        1
+      ]
+    ],
+    "fun": 8
+  },
+  {
+    "type": "COMESTIBLE",
+    "id": "ed_alani_pink_slush",
+    "name": "Alani Nu Pink Slush",
+    "weight": "367 g",
+    "color": "magenta",
+    "addiction_type": "caffeine",
+    "fatigue_mod": 20,
+    "stim": 7,
+    "container": "can_drink",
+    "comestible_type": "DRINK",
+    "spill_field": "fd_soda",
+    "symbol": "~",
+    "quench": 22,
+    "healthy": -1,
+    "addiction_potential": 3,
+    "calories": 10,
+    "description": "Pink slush Alani Nu energy.  200mg of caffeine.",
+    "price": "2 USD 50 cent",
+    "price_postapoc": "75 cent",
+    "material": [
+      "junk"
+    ],
+    "primary_material": "water",
+    "volume": "355 ml",
+    "phase": "liquid",
+    "flags": [
+      "EATEN_COLD",
+      "NO_COOKING_BUFF"
+    ],
+    "vitamins": [
+      [
+        "vitC",
+        50
+      ],
+      [
+        "junk_allergen",
+        1
+      ]
+    ],
+    "fun": 8
+  },
+  {
+    "type": "COMESTIBLE",
+    "id": "ed_alani_watermelon_wave",
+    "name": "Alani Nu Watermelon Wave",
+    "weight": "367 g",
+    "color": "magenta",
+    "addiction_type": "caffeine",
+    "fatigue_mod": 20,
+    "stim": 7,
+    "container": "can_drink",
+    "comestible_type": "DRINK",
+    "spill_field": "fd_soda",
+    "symbol": "~",
+    "quench": 22,
+    "healthy": -1,
+    "addiction_potential": 3,
+    "calories": 10,
+    "description": "Watermelon Alani Nu energy.  200mg of caffeine.",
+    "price": "2 USD 50 cent",
+    "price_postapoc": "75 cent",
+    "material": [
+      "junk"
+    ],
+    "primary_material": "water",
+    "volume": "355 ml",
+    "phase": "liquid",
+    "flags": [
+      "EATEN_COLD",
+      "NO_COOKING_BUFF"
+    ],
+    "vitamins": [
+      [
+        "vitC",
+        50
+      ],
+      [
+        "junk_allergen",
+        1
+      ]
+    ],
+    "fun": 8
+  },
+  {
+    "type": "COMESTIBLE",
+    "id": "ed_prime_energy_ice_pop",
+    "name": "Prime Energy Ice Pop",
+    "weight": "367 g",
+    "color": "magenta",
+    "addiction_type": "caffeine",
+    "fatigue_mod": 20,
+    "stim": 7,
+    "container": "can_drink",
+    "comestible_type": "DRINK",
+    "spill_field": "fd_soda",
+    "symbol": "~",
+    "quench": 22,
+    "healthy": -1,
+    "addiction_potential": 3,
+    "calories": 10,
+    "description": "Red-white-and-blue ice pop Prime Energy.  200mg of caffeine.",
+    "price": "2 USD 50 cent",
+    "price_postapoc": "75 cent",
+    "material": [
+      "junk"
+    ],
+    "primary_material": "water",
+    "volume": "355 ml",
+    "phase": "liquid",
+    "flags": [
+      "EATEN_COLD",
+      "NO_COOKING_BUFF"
+    ],
+    "vitamins": [
+      [
+        "vitC",
+        50
+      ],
+      [
+        "junk_allergen",
+        1
+      ]
+    ],
+    "fun": 8
+  },
+  {
+    "type": "COMESTIBLE",
+    "id": "ed_prime_energy_tropical_punch",
+    "name": "Prime Energy Tropical Punch",
+    "weight": "367 g",
+    "color": "magenta",
+    "addiction_type": "caffeine",
+    "fatigue_mod": 20,
+    "stim": 7,
+    "container": "can_drink",
+    "comestible_type": "DRINK",
+    "spill_field": "fd_soda",
+    "symbol": "~",
+    "quench": 22,
+    "healthy": -1,
+    "addiction_potential": 3,
+    "calories": 10,
+    "description": "Tropical punch Prime Energy.  200mg of caffeine.",
+    "price": "2 USD 50 cent",
+    "price_postapoc": "75 cent",
+    "material": [
+      "junk"
+    ],
+    "primary_material": "water",
+    "volume": "355 ml",
+    "phase": "liquid",
+    "flags": [
+      "EATEN_COLD",
+      "NO_COOKING_BUFF"
+    ],
+    "vitamins": [
+      [
+        "vitC",
+        50
+      ],
+      [
+        "junk_allergen",
+        1
+      ]
+    ],
+    "fun": 8
+  },
+  {
+    "type": "COMESTIBLE",
+    "id": "ed_prime_energy_lemon_lime",
+    "name": "Prime Energy Lemon Lime",
+    "weight": "367 g",
+    "color": "magenta",
+    "addiction_type": "caffeine",
+    "fatigue_mod": 20,
+    "stim": 7,
+    "container": "can_drink",
+    "comestible_type": "DRINK",
+    "spill_field": "fd_soda",
+    "symbol": "~",
+    "quench": 22,
+    "healthy": -1,
+    "addiction_potential": 3,
+    "calories": 10,
+    "description": "Lemon lime Prime Energy.  200mg of caffeine.",
+    "price": "2 USD 50 cent",
+    "price_postapoc": "75 cent",
+    "material": [
+      "junk"
+    ],
+    "primary_material": "water",
+    "volume": "355 ml",
+    "phase": "liquid",
+    "flags": [
+      "EATEN_COLD",
+      "NO_COOKING_BUFF"
+    ],
+    "vitamins": [
+      [
+        "vitC",
+        50
+      ],
+      [
+        "junk_allergen",
+        1
+      ]
+    ],
+    "fun": 8
+  },
+  {
+    "type": "COMESTIBLE",
+    "id": "ed_prime_energy_orange_mango",
+    "name": "Prime Energy Orange Mango",
+    "weight": "367 g",
+    "color": "magenta",
+    "addiction_type": "caffeine",
+    "fatigue_mod": 20,
+    "stim": 7,
+    "container": "can_drink",
+    "comestible_type": "DRINK",
+    "spill_field": "fd_soda",
+    "symbol": "~",
+    "quench": 22,
+    "healthy": -1,
+    "addiction_potential": 3,
+    "calories": 10,
+    "description": "Orange mango Prime Energy.  200mg of caffeine.",
+    "price": "2 USD 50 cent",
+    "price_postapoc": "75 cent",
+    "material": [
+      "junk"
+    ],
+    "primary_material": "water",
+    "volume": "355 ml",
+    "phase": "liquid",
+    "flags": [
+      "EATEN_COLD",
+      "NO_COOKING_BUFF"
+    ],
+    "vitamins": [
+      [
+        "vitC",
+        50
+      ],
+      [
+        "junk_allergen",
+        1
+      ]
+    ],
+    "fun": 8
+  },
+  {
+    "type": "COMESTIBLE",
+    "id": "ed_c4_midnight_cherry",
+    "name": "C4 Energy Midnight Cherry",
+    "weight": "485 g",
+    "color": "magenta",
+    "addiction_type": "caffeine",
+    "fatigue_mod": 20,
+    "stim": 7,
+    "container": "can_drink",
+    "comestible_type": "DRINK",
+    "spill_field": "fd_soda",
+    "symbol": "~",
+    "quench": 30,
+    "healthy": -1,
+    "addiction_potential": 3,
+    "calories": 10,
+    "description": "Black cherry C4 Energy.  200mg of caffeine.",
+    "price": "2 USD 50 cent",
+    "price_postapoc": "75 cent",
+    "material": [
+      "junk"
+    ],
+    "primary_material": "water",
+    "volume": "473 ml",
+    "phase": "liquid",
+    "flags": [
+      "EATEN_COLD",
+      "NO_COOKING_BUFF"
+    ],
+    "vitamins": [
+      [
+        "vitC",
+        50
+      ],
+      [
+        "junk_allergen",
+        1
+      ]
+    ],
+    "fun": 9
+  },
+  {
+    "type": "COMESTIBLE",
+    "id": "ed_c4_skittles",
+    "name": "C4 Energy Skittles",
+    "weight": "485 g",
+    "color": "magenta",
+    "addiction_type": "caffeine",
+    "fatigue_mod": 20,
+    "stim": 7,
+    "container": "can_drink",
+    "comestible_type": "DRINK",
+    "spill_field": "fd_soda",
+    "symbol": "~",
+    "quench": 30,
+    "healthy": -1,
+    "addiction_potential": 3,
+    "calories": 10,
+    "description": "Skittles candy C4 Energy.  200mg of caffeine.",
+    "price": "2 USD 50 cent",
+    "price_postapoc": "75 cent",
+    "material": [
+      "junk"
+    ],
+    "primary_material": "water",
+    "volume": "473 ml",
+    "phase": "liquid",
+    "flags": [
+      "EATEN_COLD",
+      "NO_COOKING_BUFF"
+    ],
+    "vitamins": [
+      [
+        "vitC",
+        50
+      ],
+      [
+        "junk_allergen",
+        1
+      ]
+    ],
+    "fun": 9
+  },
+  {
+    "type": "COMESTIBLE",
+    "id": "ed_c4_starburst_cherry",
+    "name": "C4 Energy Starburst Cherry",
+    "weight": "485 g",
+    "color": "magenta",
+    "addiction_type": "caffeine",
+    "fatigue_mod": 20,
+    "stim": 7,
+    "container": "can_drink",
+    "comestible_type": "DRINK",
+    "spill_field": "fd_soda",
+    "symbol": "~",
+    "quench": 30,
+    "healthy": -1,
+    "addiction_potential": 3,
+    "calories": 10,
+    "description": "Starburst cherry C4 Energy.  200mg of caffeine.",
+    "price": "2 USD 50 cent",
+    "price_postapoc": "75 cent",
+    "material": [
+      "junk"
+    ],
+    "primary_material": "water",
+    "volume": "473 ml",
+    "phase": "liquid",
+    "flags": [
+      "EATEN_COLD",
+      "NO_COOKING_BUFF"
+    ],
+    "vitamins": [
+      [
+        "vitC",
+        50
+      ],
+      [
+        "junk_allergen",
+        1
+      ]
+    ],
+    "fun": 9
+  },
+  {
+    "type": "COMESTIBLE",
+    "id": "ed_c4_jolly_rancher_blue_raspberry",
+    "name": "C4 Energy Jolly Rancher Blue Raspberry",
+    "weight": "485 g",
+    "color": "magenta",
+    "addiction_type": "caffeine",
+    "fatigue_mod": 20,
+    "stim": 7,
+    "container": "can_drink",
+    "comestible_type": "DRINK",
+    "spill_field": "fd_soda",
+    "symbol": "~",
+    "quench": 30,
+    "healthy": -1,
+    "addiction_potential": 3,
+    "calories": 10,
+    "description": "Jolly Rancher blue raspberry C4 Energy.  200mg of caffeine.",
+    "price": "2 USD 50 cent",
+    "price_postapoc": "75 cent",
+    "material": [
+      "junk"
+    ],
+    "primary_material": "water",
+    "volume": "473 ml",
+    "phase": "liquid",
+    "flags": [
+      "EATEN_COLD",
+      "NO_COOKING_BUFF"
+    ],
+    "vitamins": [
+      [
+        "vitC",
+        50
+      ],
+      [
+        "junk_allergen",
+        1
+      ]
+    ],
+    "fun": 9
+  },
+  {
+    "type": "COMESTIBLE",
+    "id": "ed_c4_hawaiian_pineapple",
+    "name": "C4 Energy Hawaiian Pineapple",
+    "weight": "485 g",
+    "color": "magenta",
+    "addiction_type": "caffeine",
+    "fatigue_mod": 20,
+    "stim": 7,
+    "container": "can_drink",
+    "comestible_type": "DRINK",
+    "spill_field": "fd_soda",
+    "symbol": "~",
+    "quench": 30,
+    "healthy": -1,
+    "addiction_potential": 3,
+    "calories": 10,
+    "description": "Pineapple C4 Energy.  200mg of caffeine.",
+    "price": "2 USD 50 cent",
+    "price_postapoc": "75 cent",
+    "material": [
+      "junk"
+    ],
+    "primary_material": "water",
+    "volume": "473 ml",
+    "phase": "liquid",
+    "flags": [
+      "EATEN_COLD",
+      "NO_COOKING_BUFF"
+    ],
+    "vitamins": [
+      [
+        "vitC",
+        50
+      ],
+      [
+        "junk_allergen",
+        1
+      ]
+    ],
+    "fun": 9
+  },
+  {
+    "type": "COMESTIBLE",
+    "id": "ed_nos_grape",
+    "name": "NOS Grape",
+    "weight": "485 g",
+    "color": "magenta",
+    "addiction_type": "caffeine",
+    "fatigue_mod": 16,
+    "stim": 5,
+    "container": "can_drink",
+    "comestible_type": "DRINK",
+    "spill_field": "fd_soda",
+    "symbol": "~",
+    "quench": 30,
+    "healthy": -2,
+    "addiction_potential": 2,
+    "calories": 210,
+    "description": "Grape NOS in the bottle-shaped can.  160mg of caffeine.",
+    "price": "2 USD 25 cent",
+    "price_postapoc": "75 cent",
+    "material": [
+      "junk"
+    ],
+    "primary_material": "water",
+    "volume": "473 ml",
+    "phase": "liquid",
+    "flags": [
+      "EATEN_COLD",
+      "NO_COOKING_BUFF"
+    ],
+    "vitamins": [
+      [
+        "vitC",
+        50
+      ],
+      [
+        "junk_allergen",
+        1
+      ]
+    ],
+    "fun": 7
+  },
+  {
+    "type": "COMESTIBLE",
+    "id": "ed_nos_fruit_punch",
+    "name": "NOS Fruit Punch",
+    "weight": "485 g",
+    "color": "magenta",
+    "addiction_type": "caffeine",
+    "fatigue_mod": 16,
+    "stim": 5,
+    "container": "can_drink",
+    "comestible_type": "DRINK",
+    "spill_field": "fd_soda",
+    "symbol": "~",
+    "quench": 30,
+    "healthy": -2,
+    "addiction_potential": 2,
+    "calories": 210,
+    "description": "Fruit punch NOS in the bottle-shaped can.  160mg of caffeine.",
+    "price": "2 USD 25 cent",
+    "price_postapoc": "75 cent",
+    "material": [
+      "junk"
+    ],
+    "primary_material": "water",
+    "volume": "473 ml",
+    "phase": "liquid",
+    "flags": [
+      "EATEN_COLD",
+      "NO_COOKING_BUFF"
+    ],
+    "vitamins": [
+      [
+        "vitC",
+        50
+      ],
+      [
+        "junk_allergen",
+        1
+      ]
+    ],
+    "fun": 7
+  },
+  {
+    "type": "COMESTIBLE",
+    "id": "ed_full_throttle_blue_demon",
+    "name": "Full Throttle Blue Demon",
+    "weight": "485 g",
+    "color": "magenta",
+    "addiction_type": "caffeine",
+    "fatigue_mod": 16,
+    "stim": 5,
+    "container": "can_drink",
+    "comestible_type": "DRINK",
+    "spill_field": "fd_soda",
+    "symbol": "~",
+    "quench": 30,
+    "healthy": -2,
+    "addiction_potential": 2,
+    "calories": 220,
+    "description": "Blue agave Full Throttle.  160mg of caffeine.",
+    "price": "2 USD",
+    "price_postapoc": "75 cent",
+    "material": [
+      "junk"
+    ],
+    "primary_material": "water",
+    "volume": "473 ml",
+    "phase": "liquid",
+    "flags": [
+      "EATEN_COLD",
+      "NO_COOKING_BUFF"
+    ],
+    "vitamins": [
+      [
+        "vitC",
+        50
+      ],
+      [
+        "junk_allergen",
+        1
+      ]
+    ],
+    "fun": 7
+  },
+  {
+    "type": "COMESTIBLE",
+    "id": "ed_full_throttle_red_berry",
+    "name": "Full Throttle Red Berry",
+    "weight": "485 g",
+    "color": "magenta",
+    "addiction_type": "caffeine",
+    "fatigue_mod": 16,
+    "stim": 5,
+    "container": "can_drink",
+    "comestible_type": "DRINK",
+    "spill_field": "fd_soda",
+    "symbol": "~",
+    "quench": 30,
+    "healthy": -2,
+    "addiction_potential": 2,
+    "calories": 220,
+    "description": "Red berry Full Throttle.  160mg of caffeine.",
+    "price": "2 USD",
+    "price_postapoc": "75 cent",
+    "material": [
+      "junk"
+    ],
+    "primary_material": "water",
+    "volume": "473 ml",
+    "phase": "liquid",
+    "flags": [
+      "EATEN_COLD",
+      "NO_COOKING_BUFF"
+    ],
+    "vitamins": [
+      [
+        "vitC",
+        50
+      ],
+      [
+        "junk_allergen",
+        1
+      ]
+    ],
+    "fun": 7
+  },
+  {
+    "type": "COMESTIBLE",
+    "id": "ed_venom_killer_taipan",
+    "name": "Venom Killer Taipan",
+    "weight": "485 g",
+    "color": "magenta",
+    "addiction_type": "caffeine",
+    "fatigue_mod": 16,
+    "stim": 5,
+    "container": "can_drink",
+    "comestible_type": "DRINK",
+    "spill_field": "fd_soda",
+    "symbol": "~",
+    "quench": 30,
+    "healthy": -2,
+    "addiction_potential": 2,
+    "calories": 260,
+    "description": "Mango Venom Killer Taipan.  160mg of caffeine.",
+    "price": "1 USD 50 cent",
+    "price_postapoc": "75 cent",
+    "material": [
+      "junk"
+    ],
+    "primary_material": "water",
+    "volume": "473 ml",
+    "phase": "liquid",
+    "flags": [
+      "EATEN_COLD",
+      "NO_COOKING_BUFF"
+    ],
+    "vitamins": [
+      [
+        "vitC",
+        50
+      ],
+      [
+        "junk_allergen",
+        1
+      ]
+    ],
+    "fun": 6
+  },
+  {
+    "type": "COMESTIBLE",
+    "id": "ed_venom_death_adder",
+    "name": "Venom Death Adder",
+    "weight": "485 g",
+    "color": "magenta",
+    "addiction_type": "caffeine",
+    "fatigue_mod": 16,
+    "stim": 5,
+    "container": "can_drink",
+    "comestible_type": "DRINK",
+    "spill_field": "fd_soda",
+    "symbol": "~",
+    "quench": 30,
+    "healthy": -2,
+    "addiction_potential": 2,
+    "calories": 260,
+    "description": "Fruit punch Venom Death Adder.  160mg of caffeine.",
+    "price": "1 USD 50 cent",
+    "price_postapoc": "75 cent",
+    "material": [
+      "junk"
+    ],
+    "primary_material": "water",
+    "volume": "473 ml",
+    "phase": "liquid",
+    "flags": [
+      "EATEN_COLD",
+      "NO_COOKING_BUFF"
+    ],
+    "vitamins": [
+      [
+        "vitC",
+        50
+      ],
+      [
+        "junk_allergen",
+        1
+      ]
+    ],
+    "fun": 6
+  },
+  {
+    "type": "COMESTIBLE",
+    "id": "ed_venom_mojave_rattler",
+    "name": "Venom Mojave Rattler",
+    "weight": "485 g",
+    "color": "magenta",
+    "addiction_type": "caffeine",
+    "fatigue_mod": 16,
+    "stim": 5,
+    "container": "can_drink",
+    "comestible_type": "DRINK",
+    "spill_field": "fd_soda",
+    "symbol": "~",
+    "quench": 30,
+    "healthy": -2,
+    "addiction_potential": 2,
+    "calories": 260,
+    "description": "Desert lime Venom Mojave Rattler.  160mg of caffeine.",
+    "price": "1 USD 50 cent",
+    "price_postapoc": "75 cent",
+    "material": [
+      "junk"
+    ],
+    "primary_material": "water",
+    "volume": "473 ml",
+    "phase": "liquid",
+    "flags": [
+      "EATEN_COLD",
+      "NO_COOKING_BUFF"
+    ],
+    "vitamins": [
+      [
+        "vitC",
+        50
+      ],
+      [
+        "junk_allergen",
+        1
+      ]
+    ],
+    "fun": 6
+  },
+  {
+    "type": "COMESTIBLE",
+    "id": "ed_rip_it_power",
+    "name": "Rip It Power",
+    "weight": "485 g",
+    "color": "magenta",
+    "addiction_type": "caffeine",
+    "fatigue_mod": 16,
+    "stim": 5,
+    "container": "can_drink",
+    "comestible_type": "DRINK",
+    "spill_field": "fd_soda",
+    "symbol": "~",
+    "quench": 30,
+    "healthy": -2,
+    "addiction_potential": 2,
+    "calories": 200,
+    "description": "Citrus Rip It Power, a budget military staple.  160mg of caffeine.",
+    "price": "1 USD 25 cent",
+    "price_postapoc": "75 cent",
+    "material": [
+      "junk"
+    ],
+    "primary_material": "water",
+    "volume": "473 ml",
+    "phase": "liquid",
+    "flags": [
+      "EATEN_COLD",
+      "NO_COOKING_BUFF"
+    ],
+    "vitamins": [
+      [
+        "vitC",
+        50
+      ],
+      [
+        "junk_allergen",
+        1
+      ]
+    ],
+    "fun": 6
+  },
+  {
+    "type": "COMESTIBLE",
+    "id": "ed_rip_it_g_force",
+    "name": "Rip It G-Force",
+    "weight": "485 g",
+    "color": "magenta",
+    "addiction_type": "caffeine",
+    "fatigue_mod": 16,
+    "stim": 5,
+    "container": "can_drink",
+    "comestible_type": "DRINK",
+    "spill_field": "fd_soda",
+    "symbol": "~",
+    "quench": 30,
+    "healthy": -2,
+    "addiction_potential": 2,
+    "calories": 200,
+    "description": "Grape Rip It G-Force.  160mg of caffeine.",
+    "price": "1 USD 25 cent",
+    "price_postapoc": "75 cent",
+    "material": [
+      "junk"
+    ],
+    "primary_material": "water",
+    "volume": "473 ml",
+    "phase": "liquid",
+    "flags": [
+      "EATEN_COLD",
+      "NO_COOKING_BUFF"
+    ],
+    "vitamins": [
+      [
+        "vitC",
+        50
+      ],
+      [
+        "junk_allergen",
+        1
+      ]
+    ],
+    "fun": 6
+  },
+  {
+    "type": "COMESTIBLE",
+    "id": "ed_rip_it_f_bomb",
+    "name": "Rip It F-Bomb",
+    "weight": "485 g",
+    "color": "magenta",
+    "addiction_type": "caffeine",
+    "fatigue_mod": 16,
+    "stim": 5,
+    "container": "can_drink",
+    "comestible_type": "DRINK",
+    "spill_field": "fd_soda",
+    "symbol": "~",
+    "quench": 30,
+    "healthy": -2,
+    "addiction_potential": 2,
+    "calories": 200,
+    "description": "Fruit punch Rip It F-Bomb.  160mg of caffeine.",
+    "price": "1 USD 25 cent",
+    "price_postapoc": "75 cent",
+    "material": [
+      "junk"
+    ],
+    "primary_material": "water",
+    "volume": "473 ml",
+    "phase": "liquid",
+    "flags": [
+      "EATEN_COLD",
+      "NO_COOKING_BUFF"
+    ],
+    "vitamins": [
+      [
+        "vitC",
+        50
+      ],
+      [
+        "junk_allergen",
+        1
+      ]
+    ],
+    "fun": 6
+  },
+  {
+    "type": "COMESTIBLE",
+    "id": "ed_rip_it_sting_er_mo",
+    "name": "Rip It Sting-er Mo",
+    "weight": "485 g",
+    "color": "magenta",
+    "addiction_type": "caffeine",
+    "fatigue_mod": 16,
+    "stim": 5,
+    "container": "can_drink",
+    "comestible_type": "DRINK",
+    "spill_field": "fd_soda",
+    "symbol": "~",
+    "quench": 30,
+    "healthy": -2,
+    "addiction_potential": 2,
+    "calories": 200,
+    "description": "Orange Rip It Sting-er Mo.  160mg of caffeine.",
+    "price": "1 USD 25 cent",
+    "price_postapoc": "75 cent",
+    "material": [
+      "junk"
+    ],
+    "primary_material": "water",
+    "volume": "473 ml",
+    "phase": "liquid",
+    "flags": [
+      "EATEN_COLD",
+      "NO_COOKING_BUFF"
+    ],
+    "vitamins": [
+      [
+        "vitC",
+        50
+      ],
+      [
+        "junk_allergen",
+        1
+      ]
+    ],
+    "fun": 6
+  },
+  {
+    "type": "COMESTIBLE",
+    "id": "ed_five_hour_energy_grape_extra",
+    "name": "5-Hour Energy Extra Strength Grape",
+    "weight": "69 g",
+    "color": "magenta",
+    "addiction_type": "caffeine",
+    "fatigue_mod": 23,
+    "stim": 8,
+    "container": "can_drink",
+    "comestible_type": "DRINK",
+    "spill_field": "fd_soda",
+    "symbol": "~",
+    "quench": 5,
+    "healthy": -2,
+    "addiction_potential": 3,
+    "calories": 0,
+    "description": "A tiny grape energy shot with a huge caffeine dose.  230mg of caffeine.",
+    "price": "3 USD 50 cent",
+    "price_postapoc": "75 cent",
+    "material": [
+      "junk"
+    ],
+    "primary_material": "water",
+    "volume": "57 ml",
+    "phase": "liquid",
+    "flags": [
+      "EATEN_COLD",
+      "NO_COOKING_BUFF"
+    ],
+    "vitamins": [
+      [
+        "vitC",
+        50
+      ],
+      [
+        "junk_allergen",
+        1
+      ]
+    ],
+    "fun": 3
+  },
+  {
+    "type": "COMESTIBLE",
+    "id": "ed_five_hour_energy_peach_mango_extra",
+    "name": "5-Hour Energy Extra Strength Peach Mango",
+    "weight": "69 g",
+    "color": "magenta",
+    "addiction_type": "caffeine",
+    "fatigue_mod": 23,
+    "stim": 8,
+    "container": "can_drink",
+    "comestible_type": "DRINK",
+    "spill_field": "fd_soda",
+    "symbol": "~",
+    "quench": 5,
+    "healthy": -2,
+    "addiction_potential": 3,
+    "calories": 0,
+    "description": "A tiny peach mango energy shot with a huge caffeine dose.  230mg of caffeine.",
+    "price": "3 USD 50 cent",
+    "price_postapoc": "75 cent",
+    "material": [
+      "junk"
+    ],
+    "primary_material": "water",
+    "volume": "57 ml",
+    "phase": "liquid",
+    "flags": [
+      "EATEN_COLD",
+      "NO_COOKING_BUFF"
+    ],
+    "vitamins": [
+      [
+        "vitC",
+        50
+      ],
+      [
+        "junk_allergen",
+        1
+      ]
+    ],
+    "fun": 3
+  },
+  {
+    "type": "COMESTIBLE",
+    "id": "ed_five_hour_energy_berry",
+    "name": "5-Hour Energy Berry",
+    "weight": "69 g",
+    "color": "magenta",
+    "addiction_type": "caffeine",
+    "fatigue_mod": 20,
+    "stim": 7,
+    "container": "can_drink",
+    "comestible_type": "DRINK",
+    "spill_field": "fd_soda",
+    "symbol": "~",
+    "quench": 5,
+    "healthy": -2,
+    "addiction_potential": 3,
+    "calories": 0,
+    "description": "A tiny berry energy shot.  200mg of caffeine.",
+    "price": "3 USD 50 cent",
+    "price_postapoc": "75 cent",
+    "material": [
+      "junk"
+    ],
+    "primary_material": "water",
+    "volume": "57 ml",
+    "phase": "liquid",
+    "flags": [
+      "EATEN_COLD",
+      "NO_COOKING_BUFF"
+    ],
+    "vitamins": [
+      [
+        "vitC",
+        50
+      ],
+      [
+        "junk_allergen",
+        1
+      ]
+    ],
+    "fun": 3
+  },
+  {
+    "type": "COMESTIBLE",
+    "id": "ed_starbucks_doubleshot_mocha",
+    "name": "Starbucks Doubleshot Energy Mocha",
+    "weight": "455 g",
+    "color": "magenta",
+    "addiction_type": "caffeine",
+    "fatigue_mod": 14,
+    "stim": 5,
+    "container": "can_drink",
+    "comestible_type": "DRINK",
+    "spill_field": "fd_soda",
+    "symbol": "~",
+    "quench": 28,
+    "healthy": -1,
+    "addiction_potential": 2,
+    "calories": 210,
+    "description": "Mocha coffee, milk and B-vitamins in a tall can.  145mg of caffeine.",
+    "price": "3 USD 25 cent",
+    "price_postapoc": "75 cent",
+    "material": [
+      "junk"
+    ],
+    "primary_material": "water",
+    "volume": "443 ml",
+    "phase": "liquid",
+    "flags": [
+      "EATEN_COLD",
+      "NO_COOKING_BUFF"
+    ],
+    "vitamins": [
+      [
+        "vitC",
+        50
+      ],
+      [
+        "junk_allergen",
+        1
+      ]
+    ],
+    "fun": 8
+  },
+  {
+    "type": "COMESTIBLE",
+    "id": "ed_starbucks_doubleshot_coffee",
+    "name": "Starbucks Doubleshot Energy Coffee",
+    "weight": "455 g",
+    "color": "magenta",
+    "addiction_type": "caffeine",
+    "fatigue_mod": 14,
+    "stim": 5,
+    "container": "can_drink",
+    "comestible_type": "DRINK",
+    "spill_field": "fd_soda",
+    "symbol": "~",
+    "quench": 28,
+    "healthy": -1,
+    "addiction_potential": 2,
+    "calories": 210,
+    "description": "Coffee, milk and B-vitamins in a tall can.  145mg of caffeine.",
+    "price": "3 USD 25 cent",
+    "price_postapoc": "75 cent",
+    "material": [
+      "junk"
+    ],
+    "primary_material": "water",
+    "volume": "443 ml",
+    "phase": "liquid",
+    "flags": [
+      "EATEN_COLD",
+      "NO_COOKING_BUFF"
+    ],
+    "vitamins": [
+      [
+        "vitC",
+        50
+      ],
+      [
+        "junk_allergen",
+        1
+      ]
+    ],
+    "fun": 8
+  },
+  {
+    "type": "COMESTIBLE",
+    "id": "ed_starbucks_doubleshot_white_chocolate",
+    "name": "Starbucks Doubleshot Energy White Chocolate",
+    "weight": "455 g",
+    "color": "magenta",
+    "addiction_type": "caffeine",
+    "fatigue_mod": 14,
+    "stim": 5,
+    "container": "can_drink",
+    "comestible_type": "DRINK",
+    "spill_field": "fd_soda",
+    "symbol": "~",
+    "quench": 28,
+    "healthy": -1,
+    "addiction_potential": 2,
+    "calories": 220,
+    "description": "White chocolate coffee, milk and B-vitamins in a tall can.  145mg of caffeine.",
+    "price": "3 USD 25 cent",
+    "price_postapoc": "75 cent",
+    "material": [
+      "junk"
+    ],
+    "primary_material": "water",
+    "volume": "443 ml",
+    "phase": "liquid",
+    "flags": [
+      "EATEN_COLD",
+      "NO_COOKING_BUFF"
+    ],
+    "vitamins": [
+      [
+        "vitC",
+        50
+      ],
+      [
+        "junk_allergen",
+        1
+      ]
+    ],
+    "fun": 8
+  },
+  {
+    "type": "COMESTIBLE",
+    "id": "ed_gfuel_fazeberry",
+    "name": "G Fuel FaZeberry",
+    "weight": "485 g",
+    "color": "magenta",
+    "addiction_type": "caffeine",
+    "fatigue_mod": 14,
+    "stim": 5,
+    "container": "can_drink",
+    "comestible_type": "DRINK",
+    "spill_field": "fd_soda",
+    "symbol": "~",
+    "quench": 30,
+    "healthy": -1,
+    "addiction_potential": 2,
+    "calories": 15,
+    "description": "Strawberry-raspberry G Fuel in a can.  140mg of caffeine.",
+    "price": "2 USD 50 cent",
+    "price_postapoc": "75 cent",
+    "material": [
+      "junk"
+    ],
+    "primary_material": "water",
+    "volume": "473 ml",
+    "phase": "liquid",
+    "flags": [
+      "EATEN_COLD",
+      "NO_COOKING_BUFF"
+    ],
+    "vitamins": [
+      [
+        "vitC",
+        50
+      ],
+      [
+        "junk_allergen",
+        1
+      ]
+    ],
+    "fun": 8
+  },
+  {
+    "type": "COMESTIBLE",
+    "id": "ed_gfuel_bahama_mama",
+    "name": "G Fuel Bahama Mama",
+    "weight": "485 g",
+    "color": "magenta",
+    "addiction_type": "caffeine",
+    "fatigue_mod": 14,
+    "stim": 5,
+    "container": "can_drink",
+    "comestible_type": "DRINK",
+    "spill_field": "fd_soda",
+    "symbol": "~",
+    "quench": 30,
+    "healthy": -1,
+    "addiction_potential": 2,
+    "calories": 15,
+    "description": "Tropical G Fuel in a can.  140mg of caffeine.",
+    "price": "2 USD 50 cent",
+    "price_postapoc": "75 cent",
+    "material": [
+      "junk"
+    ],
+    "primary_material": "water",
+    "volume": "473 ml",
+    "phase": "liquid",
+    "flags": [
+      "EATEN_COLD",
+      "NO_COOKING_BUFF"
+    ],
+    "vitamins": [
+      [
+        "vitC",
+        50
+      ],
+      [
+        "junk_allergen",
+        1
+      ]
+    ],
+    "fun": 8
+  },
+  {
+    "type": "COMESTIBLE",
+    "id": "ed_gfuel_sour_blue_chug_rug",
+    "name": "G Fuel Sour Blue Chug Rug",
+    "weight": "485 g",
+    "color": "magenta",
+    "addiction_type": "caffeine",
+    "fatigue_mod": 14,
+    "stim": 5,
+    "container": "can_drink",
+    "comestible_type": "DRINK",
+    "spill_field": "fd_soda",
+    "symbol": "~",
+    "quench": 30,
+    "healthy": -1,
+    "addiction_potential": 2,
+    "calories": 15,
+    "description": "Sour blue candy G Fuel in a can.  140mg of caffeine.",
+    "price": "2 USD 50 cent",
+    "price_postapoc": "75 cent",
+    "material": [
+      "junk"
+    ],
+    "primary_material": "water",
+    "volume": "473 ml",
+    "phase": "liquid",
+    "flags": [
+      "EATEN_COLD",
+      "NO_COOKING_BUFF"
+    ],
+    "vitamins": [
+      [
+        "vitC",
+        50
+      ],
+      [
+        "junk_allergen",
+        1
+      ]
+    ],
+    "fun": 8
+  },
+  {
+    "type": "COMESTIBLE",
+    "id": "ed_zoa_tropical_punch",
+    "name": "ZOA Tropical Punch",
+    "weight": "367 g",
+    "color": "magenta",
+    "addiction_type": "caffeine",
+    "fatigue_mod": 16,
+    "stim": 5,
+    "container": "can_drink",
+    "comestible_type": "DRINK",
+    "spill_field": "fd_soda",
+    "symbol": "~",
+    "quench": 22,
+    "healthy": 0,
+    "addiction_potential": 2,
+    "calories": 15,
+    "description": "Tropical punch ZOA with electrolytes.  160mg of caffeine.",
+    "price": "2 USD 25 cent",
+    "price_postapoc": "75 cent",
+    "material": [
+      "junk"
+    ],
+    "primary_material": "water",
+    "volume": "355 ml",
+    "phase": "liquid",
+    "flags": [
+      "EATEN_COLD",
+      "NO_COOKING_BUFF"
+    ],
+    "vitamins": [
+      [
+        "vitC",
+        50
+      ],
+      [
+        "junk_allergen",
+        1
+      ]
+    ],
+    "fun": 7
+  },
+  {
+    "type": "COMESTIBLE",
+    "id": "ed_zoa_white_peach",
+    "name": "ZOA White Peach",
+    "weight": "367 g",
+    "color": "magenta",
+    "addiction_type": "caffeine",
+    "fatigue_mod": 16,
+    "stim": 5,
+    "container": "can_drink",
+    "comestible_type": "DRINK",
+    "spill_field": "fd_soda",
+    "symbol": "~",
+    "quench": 22,
+    "healthy": 0,
+    "addiction_potential": 2,
+    "calories": 15,
+    "description": "White peach ZOA with electrolytes.  160mg of caffeine.",
+    "price": "2 USD 25 cent",
+    "price_postapoc": "75 cent",
+    "material": [
+      "junk"
+    ],
+    "primary_material": "water",
+    "volume": "355 ml",
+    "phase": "liquid",
+    "flags": [
+      "EATEN_COLD",
+      "NO_COOKING_BUFF"
+    ],
+    "vitamins": [
+      [
+        "vitC",
+        50
+      ],
+      [
+        "junk_allergen",
+        1
+      ]
+    ],
+    "fun": 7
+  },
+  {
+    "type": "COMESTIBLE",
+    "id": "ed_zoa_super_berry",
+    "name": "ZOA Super Berry",
+    "weight": "367 g",
+    "color": "magenta",
+    "addiction_type": "caffeine",
+    "fatigue_mod": 16,
+    "stim": 5,
+    "container": "can_drink",
+    "comestible_type": "DRINK",
+    "spill_field": "fd_soda",
+    "symbol": "~",
+    "quench": 22,
+    "healthy": 0,
+    "addiction_potential": 2,
+    "calories": 15,
+    "description": "Mixed berry ZOA with electrolytes.  160mg of caffeine.",
+    "price": "2 USD 25 cent",
+    "price_postapoc": "75 cent",
+    "material": [
+      "junk"
+    ],
+    "primary_material": "water",
+    "volume": "355 ml",
+    "phase": "liquid",
+    "flags": [
+      "EATEN_COLD",
+      "NO_COOKING_BUFF"
+    ],
+    "vitamins": [
+      [
+        "vitC",
+        50
+      ],
+      [
+        "junk_allergen",
+        1
+      ]
+    ],
+    "fun": 7
+  },
+  {
+    "type": "COMESTIBLE",
+    "id": "ed_guayaki_revel_berry",
+    "name": "Guayaki Yerba Mate Revel Berry",
+    "weight": "470 g",
+    "color": "magenta",
+    "addiction_type": "caffeine",
+    "fatigue_mod": 15,
+    "stim": 5,
+    "container": "can_drink",
+    "comestible_type": "DRINK",
+    "spill_field": "fd_soda",
+    "symbol": "~",
+    "quench": 29,
+    "healthy": 1,
+    "addiction_potential": 2,
+    "calories": 120,
+    "description": "Berry organic yerba mate tea, naturally caffeinated.  150mg of caffeine.",
+    "price": "3 USD",
+    "price_postapoc": "75 cent",
+    "material": [
+      "junk"
+    ],
+    "primary_material": "water",
+    "volume": "458 ml",
+    "phase": "liquid",
+    "flags": [
+      "EATEN_COLD",
+      "NO_COOKING_BUFF"
+    ],
+    "vitamins": [
+      [
+        "vitC",
+        50
+      ],
+      [
+        "junk_allergen",
+        1
+      ]
+    ],
+    "fun": 7
+  },
+  {
+    "type": "COMESTIBLE",
+    "id": "ed_guayaki_enlighten_mint",
+    "name": "Guayaki Yerba Mate Enlighten Mint",
+    "weight": "470 g",
+    "color": "magenta",
+    "addiction_type": "caffeine",
+    "fatigue_mod": 15,
+    "stim": 5,
+    "container": "can_drink",
+    "comestible_type": "DRINK",
+    "spill_field": "fd_soda",
+    "symbol": "~",
+    "quench": 29,
+    "healthy": 1,
+    "addiction_potential": 2,
+    "calories": 120,
+    "description": "Mint organic yerba mate tea, naturally caffeinated.  150mg of caffeine.",
+    "price": "3 USD",
+    "price_postapoc": "75 cent",
+    "material": [
+      "junk"
+    ],
+    "primary_material": "water",
+    "volume": "458 ml",
+    "phase": "liquid",
+    "flags": [
+      "EATEN_COLD",
+      "NO_COOKING_BUFF"
+    ],
+    "vitamins": [
+      [
+        "vitC",
+        50
+      ],
+      [
+        "junk_allergen",
+        1
+      ]
+    ],
+    "fun": 7
+  },
+  {
+    "type": "COMESTIBLE",
+    "id": "ed_guayaki_bluephoria",
+    "name": "Guayaki Yerba Mate Bluephoria",
+    "weight": "470 g",
+    "color": "magenta",
+    "addiction_type": "caffeine",
+    "fatigue_mod": 15,
+    "stim": 5,
+    "container": "can_drink",
+    "comestible_type": "DRINK",
+    "spill_field": "fd_soda",
+    "symbol": "~",
+    "quench": 29,
+    "healthy": 1,
+    "addiction_potential": 2,
+    "calories": 120,
+    "description": "Blueberry organic yerba mate tea, naturally caffeinated.  150mg of caffeine.",
+    "price": "3 USD",
+    "price_postapoc": "75 cent",
+    "material": [
+      "junk"
+    ],
+    "primary_material": "water",
+    "volume": "458 ml",
+    "phase": "liquid",
+    "flags": [
+      "EATEN_COLD",
+      "NO_COOKING_BUFF"
+    ],
+    "vitamins": [
+      [
+        "vitC",
+        50
+      ],
+      [
+        "junk_allergen",
+        1
+      ]
+    ],
+    "fun": 7
+  },
+  {
+    "type": "COMESTIBLE",
+    "id": "ed_mountain_dew_amp_cherry_burst",
+    "name": "Mountain Dew Amp Game Fuel Charged Cherry Burst",
+    "weight": "485 g",
+    "color": "magenta",
+    "addiction_type": "caffeine",
+    "fatigue_mod": 9,
+    "stim": 3,
+    "container": "can_drink",
+    "comestible_type": "DRINK",
+    "spill_field": "fd_soda",
+    "symbol": "~",
+    "quench": 30,
+    "healthy": -2,
+    "addiction_potential": 2,
+    "calories": 210,
+    "description": "Cherry Mountain Dew energy soda.  90mg of caffeine.",
+    "price": "2 USD",
+    "price_postapoc": "75 cent",
+    "material": [
+      "junk"
+    ],
+    "primary_material": "water",
+    "volume": "473 ml",
+    "phase": "liquid",
+    "flags": [
+      "EATEN_COLD",
+      "NO_COOKING_BUFF"
+    ],
+    "vitamins": [
+      [
+        "vitC",
+        50
+      ],
+      [
+        "junk_allergen",
+        1
+      ]
+    ],
+    "fun": 7
+  },
+  {
+    "type": "COMESTIBLE",
+    "id": "ed_mountain_dew_amp_berry_blast",
+    "name": "Mountain Dew Amp Game Fuel Charged Berry Blast",
+    "weight": "485 g",
+    "color": "magenta",
+    "addiction_type": "caffeine",
+    "fatigue_mod": 9,
+    "stim": 3,
+    "container": "can_drink",
+    "comestible_type": "DRINK",
+    "spill_field": "fd_soda",
+    "symbol": "~",
+    "quench": 30,
+    "healthy": -2,
+    "addiction_potential": 2,
+    "calories": 210,
+    "description": "Berry Mountain Dew energy soda.  90mg of caffeine.",
+    "price": "2 USD",
+    "price_postapoc": "75 cent",
+    "material": [
+      "junk"
+    ],
+    "primary_material": "water",
+    "volume": "473 ml",
+    "phase": "liquid",
+    "flags": [
+      "EATEN_COLD",
+      "NO_COOKING_BUFF"
+    ],
+    "vitamins": [
+      [
+        "vitC",
+        50
+      ],
+      [
+        "junk_allergen",
+        1
+      ]
+    ],
+    "fun": 7
+  },
+  {
+    "type": "COMESTIBLE",
+    "id": "ed_black_rifle_energy_wild_berry",
+    "name": "Black Rifle Energy Wild Berry",
+    "weight": "485 g",
+    "color": "magenta",
+    "addiction_type": "caffeine",
+    "fatigue_mod": 20,
+    "stim": 7,
+    "container": "can_drink",
+    "comestible_type": "DRINK",
+    "spill_field": "fd_soda",
+    "symbol": "~",
+    "quench": 30,
+    "healthy": -1,
+    "addiction_potential": 3,
+    "calories": 10,
+    "description": "Wild berry Black Rifle coffee company energy drink.  200mg of caffeine.",
+    "price": "2 USD 75 cent",
+    "price_postapoc": "75 cent",
+    "material": [
+      "junk"
+    ],
+    "primary_material": "water",
+    "volume": "473 ml",
+    "phase": "liquid",
+    "flags": [
+      "EATEN_COLD",
+      "NO_COOKING_BUFF"
+    ],
+    "vitamins": [
+      [
+        "vitC",
+        50
+      ],
+      [
+        "junk_allergen",
+        1
+      ]
+    ],
+    "fun": 7
+  },
+  {
+    "type": "COMESTIBLE",
+    "id": "ed_black_rifle_energy_mango",
+    "name": "Black Rifle Energy Mango",
+    "weight": "485 g",
+    "color": "magenta",
+    "addiction_type": "caffeine",
+    "fatigue_mod": 20,
+    "stim": 7,
+    "container": "can_drink",
+    "comestible_type": "DRINK",
+    "spill_field": "fd_soda",
+    "symbol": "~",
+    "quench": 30,
+    "healthy": -1,
+    "addiction_potential": 3,
+    "calories": 10,
+    "description": "Mango Black Rifle coffee company energy drink.  200mg of caffeine.",
+    "price": "2 USD 75 cent",
+    "price_postapoc": "75 cent",
+    "material": [
+      "junk"
+    ],
+    "primary_material": "water",
+    "volume": "473 ml",
+    "phase": "liquid",
+    "flags": [
+      "EATEN_COLD",
+      "NO_COOKING_BUFF"
+    ],
+    "vitamins": [
+      [
+        "vitC",
+        50
+      ],
+      [
+        "junk_allergen",
+        1
+      ]
+    ],
+    "fun": 7
+  },
+  {
+    "type": "COMESTIBLE",
+    "id": "ed_black_rifle_energy_citrus",
+    "name": "Black Rifle Energy Citrus",
+    "weight": "485 g",
+    "color": "magenta",
+    "addiction_type": "caffeine",
+    "fatigue_mod": 20,
+    "stim": 7,
+    "container": "can_drink",
+    "comestible_type": "DRINK",
+    "spill_field": "fd_soda",
+    "symbol": "~",
+    "quench": 30,
+    "healthy": -1,
+    "addiction_potential": 3,
+    "calories": 10,
+    "description": "Citrus Black Rifle coffee company energy drink.  200mg of caffeine.",
+    "price": "2 USD 75 cent",
+    "price_postapoc": "75 cent",
+    "material": [
+      "junk"
+    ],
+    "primary_material": "water",
+    "volume": "473 ml",
+    "phase": "liquid",
+    "flags": [
+      "EATEN_COLD",
+      "NO_COOKING_BUFF"
+    ],
+    "vitamins": [
+      [
+        "vitC",
+        50
+      ],
+      [
+        "junk_allergen",
+        1
+      ]
+    ],
+    "fun": 7
+  },
+  {
+    "type": "COMESTIBLE",
+    "id": "ed_bucked_up_rocket_pop",
+    "name": "Bucked Up Rocket Pop",
+    "weight": "367 g",
+    "color": "magenta",
+    "addiction_type": "caffeine",
+    "fatigue_mod": 30,
+    "stim": 10,
+    "container": "can_drink",
+    "comestible_type": "DRINK",
+    "spill_field": "fd_soda",
+    "symbol": "~",
+    "quench": 22,
+    "healthy": -2,
+    "addiction_potential": 3,
+    "calories": 0,
+    "description": "Rocket pop Bucked Up, no sugar.  300mg of caffeine.",
+    "price": "2 USD 75 cent",
+    "price_postapoc": "75 cent",
+    "material": [
+      "junk"
+    ],
+    "primary_material": "water",
+    "volume": "355 ml",
+    "phase": "liquid",
+    "flags": [
+      "EATEN_COLD",
+      "NO_COOKING_BUFF"
+    ],
+    "vitamins": [
+      [
+        "vitC",
+        50
+      ],
+      [
+        "junk_allergen",
+        1
+      ]
+    ],
+    "fun": 8
+  },
+  {
+    "type": "COMESTIBLE",
+    "id": "ed_bucked_up_blood_raz",
+    "name": "Bucked Up Blood Raz",
+    "weight": "367 g",
+    "color": "magenta",
+    "addiction_type": "caffeine",
+    "fatigue_mod": 30,
+    "stim": 10,
+    "container": "can_drink",
+    "comestible_type": "DRINK",
+    "spill_field": "fd_soda",
+    "symbol": "~",
+    "quench": 22,
+    "healthy": -2,
+    "addiction_potential": 3,
+    "calories": 0,
+    "description": "Blood orange raspberry Bucked Up, no sugar.  300mg of caffeine.",
+    "price": "2 USD 75 cent",
+    "price_postapoc": "75 cent",
+    "material": [
+      "junk"
+    ],
+    "primary_material": "water",
+    "volume": "355 ml",
+    "phase": "liquid",
+    "flags": [
+      "EATEN_COLD",
+      "NO_COOKING_BUFF"
+    ],
+    "vitamins": [
+      [
+        "vitC",
+        50
+      ],
+      [
+        "junk_allergen",
+        1
+      ]
+    ],
+    "fun": 8
+  },
+  {
+    "type": "COMESTIBLE",
+    "id": "ed_bucked_up_grape_gainz",
+    "name": "Bucked Up Grape Gainz",
+    "weight": "367 g",
+    "color": "magenta",
+    "addiction_type": "caffeine",
+    "fatigue_mod": 30,
+    "stim": 10,
+    "container": "can_drink",
+    "comestible_type": "DRINK",
+    "spill_field": "fd_soda",
+    "symbol": "~",
+    "quench": 22,
+    "healthy": -2,
+    "addiction_potential": 3,
+    "calories": 0,
+    "description": "Grape Bucked Up, no sugar.  300mg of caffeine.",
+    "price": "2 USD 75 cent",
+    "price_postapoc": "75 cent",
+    "material": [
+      "junk"
+    ],
+    "primary_material": "water",
+    "volume": "355 ml",
+    "phase": "liquid",
+    "flags": [
+      "EATEN_COLD",
+      "NO_COOKING_BUFF"
+    ],
+    "vitamins": [
+      [
+        "vitC",
+        50
+      ],
+      [
+        "junk_allergen",
+        1
+      ]
+    ],
+    "fun": 8
+  },
+  {
+    "type": "COMESTIBLE",
+    "id": "ed_bucked_up_cherry_candy",
+    "name": "Bucked Up Cherry Candy",
+    "weight": "367 g",
+    "color": "magenta",
+    "addiction_type": "caffeine",
+    "fatigue_mod": 30,
+    "stim": 10,
+    "container": "can_drink",
+    "comestible_type": "DRINK",
+    "spill_field": "fd_soda",
+    "symbol": "~",
+    "quench": 22,
+    "healthy": -2,
+    "addiction_potential": 3,
+    "calories": 0,
+    "description": "Cherry candy Bucked Up, no sugar.  300mg of caffeine.",
+    "price": "2 USD 75 cent",
+    "price_postapoc": "75 cent",
+    "material": [
+      "junk"
+    ],
+    "primary_material": "water",
+    "volume": "355 ml",
+    "phase": "liquid",
+    "flags": [
+      "EATEN_COLD",
+      "NO_COOKING_BUFF"
+    ],
+    "vitamins": [
+      [
+        "vitC",
+        50
+      ],
+      [
+        "junk_allergen",
+        1
+      ]
+    ],
+    "fun": 8
+  },
+  {
+    "type": "COMESTIBLE",
+    "id": "ed_ryse_fuel_ring_pop",
+    "name": "Ryse Fuel Ring Pop Berry Blast",
+    "weight": "485 g",
+    "color": "magenta",
+    "addiction_type": "caffeine",
+    "fatigue_mod": 20,
+    "stim": 7,
+    "container": "can_drink",
+    "comestible_type": "DRINK",
+    "spill_field": "fd_soda",
+    "symbol": "~",
+    "quench": 30,
+    "healthy": -1,
+    "addiction_potential": 3,
+    "calories": 0,
+    "description": "Ring Pop berry Ryse Fuel energy drink.  200mg of caffeine.",
+    "price": "2 USD 75 cent",
+    "price_postapoc": "75 cent",
+    "material": [
+      "junk"
+    ],
+    "primary_material": "water",
+    "volume": "473 ml",
+    "phase": "liquid",
+    "flags": [
+      "EATEN_COLD",
+      "NO_COOKING_BUFF"
+    ],
+    "vitamins": [
+      [
+        "vitC",
+        50
+      ],
+      [
+        "junk_allergen",
+        1
+      ]
+    ],
+    "fun": 7
+  },
+  {
+    "type": "COMESTIBLE",
+    "id": "ed_ryse_fuel_kool_aid_tropical_punch",
+    "name": "Ryse Fuel Kool-Aid Tropical Punch",
+    "weight": "485 g",
+    "color": "magenta",
+    "addiction_type": "caffeine",
+    "fatigue_mod": 20,
+    "stim": 7,
+    "container": "can_drink",
+    "comestible_type": "DRINK",
+    "spill_field": "fd_soda",
+    "symbol": "~",
+    "quench": 30,
+    "healthy": -1,
+    "addiction_potential": 3,
+    "calories": 0,
+    "description": "Kool-Aid tropical punch Ryse Fuel energy drink.  200mg of caffeine.",
+    "price": "2 USD 75 cent",
+    "price_postapoc": "75 cent",
+    "material": [
+      "junk"
+    ],
+    "primary_material": "water",
+    "volume": "473 ml",
+    "phase": "liquid",
+    "flags": [
+      "EATEN_COLD",
+      "NO_COOKING_BUFF"
+    ],
+    "vitamins": [
+      [
+        "vitC",
+        50
+      ],
+      [
+        "junk_allergen",
+        1
+      ]
+    ],
+    "fun": 7
+  },
+  {
+    "type": "COMESTIBLE",
+    "id": "ed_ryse_fuel_sunnyd",
+    "name": "Ryse Fuel SunnyD Tangy Original",
+    "weight": "485 g",
+    "color": "magenta",
+    "addiction_type": "caffeine",
+    "fatigue_mod": 20,
+    "stim": 7,
+    "container": "can_drink",
+    "comestible_type": "DRINK",
+    "spill_field": "fd_soda",
+    "symbol": "~",
+    "quench": 30,
+    "healthy": -1,
+    "addiction_potential": 3,
+    "calories": 0,
+    "description": "SunnyD orange Ryse Fuel energy drink.  200mg of caffeine.",
+    "price": "2 USD 75 cent",
+    "price_postapoc": "75 cent",
+    "material": [
+      "junk"
+    ],
+    "primary_material": "water",
+    "volume": "473 ml",
+    "phase": "liquid",
+    "flags": [
+      "EATEN_COLD",
+      "NO_COOKING_BUFF"
+    ],
+    "vitamins": [
+      [
+        "vitC",
+        50
+      ],
+      [
+        "junk_allergen",
+        1
+      ]
+    ],
+    "fun": 7
+  },
+  {
+    "type": "COMESTIBLE",
+    "id": "ed_lucky_energy_bodacious_berry",
+    "name": "Lucky Energy Bodacious Berry",
+    "weight": "367 g",
+    "color": "magenta",
+    "addiction_type": "caffeine",
+    "fatigue_mod": 20,
+    "stim": 7,
+    "container": "can_drink",
+    "comestible_type": "DRINK",
+    "spill_field": "fd_soda",
+    "symbol": "~",
+    "quench": 22,
+    "healthy": -1,
+    "addiction_potential": 3,
+    "calories": 5,
+    "description": "Berry Lucky Energy, no sugar crash promised on the can.  200mg of caffeine.",
+    "price": "2 USD 50 cent",
+    "price_postapoc": "75 cent",
+    "material": [
+      "junk"
+    ],
+    "primary_material": "water",
+    "volume": "355 ml",
+    "phase": "liquid",
+    "flags": [
+      "EATEN_COLD",
+      "NO_COOKING_BUFF"
+    ],
+    "vitamins": [
+      [
+        "vitC",
+        50
+      ],
+      [
+        "junk_allergen",
+        1
+      ]
+    ],
+    "fun": 7
+  },
+  {
+    "type": "COMESTIBLE",
+    "id": "ed_lucky_energy_red_ryder_punch",
+    "name": "Lucky Energy Red Ryder Punch",
+    "weight": "367 g",
+    "color": "magenta",
+    "addiction_type": "caffeine",
+    "fatigue_mod": 20,
+    "stim": 7,
+    "container": "can_drink",
+    "comestible_type": "DRINK",
+    "spill_field": "fd_soda",
+    "symbol": "~",
+    "quench": 22,
+    "healthy": -1,
+    "addiction_potential": 3,
+    "calories": 5,
+    "description": "Fruit punch Lucky Energy, no sugar crash promised on the can.  200mg of caffeine.",
+    "price": "2 USD 50 cent",
+    "price_postapoc": "75 cent",
+    "material": [
+      "junk"
+    ],
+    "primary_material": "water",
+    "volume": "355 ml",
+    "phase": "liquid",
+    "flags": [
+      "EATEN_COLD",
+      "NO_COOKING_BUFF"
+    ],
+    "vitamins": [
+      [
+        "vitC",
+        50
+      ],
+      [
+        "junk_allergen",
+        1
+      ]
+    ],
+    "fun": 7
+  },
+  {
+    "type": "COMESTIBLE",
+    "id": "ed_lucky_energy_son_of_a_peach",
+    "name": "Lucky Energy Son of a Peach",
+    "weight": "367 g",
+    "color": "magenta",
+    "addiction_type": "caffeine",
+    "fatigue_mod": 20,
+    "stim": 7,
+    "container": "can_drink",
+    "comestible_type": "DRINK",
+    "spill_field": "fd_soda",
+    "symbol": "~",
+    "quench": 22,
+    "healthy": -1,
+    "addiction_potential": 3,
+    "calories": 5,
+    "description": "Peach Lucky Energy, no sugar crash promised on the can.  200mg of caffeine.",
+    "price": "2 USD 50 cent",
+    "price_postapoc": "75 cent",
+    "material": [
+      "junk"
+    ],
+    "primary_material": "water",
+    "volume": "355 ml",
+    "phase": "liquid",
+    "flags": [
+      "EATEN_COLD",
+      "NO_COOKING_BUFF"
+    ],
+    "vitamins": [
+      [
+        "vitC",
+        50
+      ],
+      [
+        "junk_allergen",
+        1
+      ]
+    ],
+    "fun": 7
+  },
+  {
+    "type": "COMESTIBLE",
+    "id": "ed_v8_energy_peach_mango",
+    "name": "V8 +Energy Peach Mango",
+    "weight": "249 g",
+    "color": "magenta",
+    "addiction_type": "caffeine",
+    "fatigue_mod": 8,
+    "stim": 3,
+    "container": "can_drink",
+    "comestible_type": "DRINK",
+    "spill_field": "fd_soda",
+    "symbol": "~",
+    "quench": 15,
+    "healthy": 1,
+    "addiction_potential": 2,
+    "calories": 50,
+    "description": "Vegetable juice energy drink with green tea caffeine.  80mg of caffeine.",
+    "price": "1 USD 75 cent",
+    "price_postapoc": "75 cent",
+    "material": [
+      "junk"
+    ],
+    "primary_material": "water",
+    "volume": "237 ml",
+    "phase": "liquid",
+    "flags": [
+      "EATEN_COLD",
+      "NO_COOKING_BUFF"
+    ],
+    "vitamins": [
+      [
+        "vitC",
+        50
+      ],
+      [
+        "junk_allergen",
+        1
+      ]
+    ],
+    "fun": 5
+  },
+  {
+    "type": "COMESTIBLE",
+    "id": "ed_v8_energy_black_cherry",
+    "name": "V8 +Energy Black Cherry",
+    "weight": "249 g",
+    "color": "magenta",
+    "addiction_type": "caffeine",
+    "fatigue_mod": 8,
+    "stim": 3,
+    "container": "can_drink",
+    "comestible_type": "DRINK",
+    "spill_field": "fd_soda",
+    "symbol": "~",
+    "quench": 15,
+    "healthy": 1,
+    "addiction_potential": 2,
+    "calories": 50,
+    "description": "Vegetable juice energy drink with green tea caffeine.  80mg of caffeine.",
+    "price": "1 USD 75 cent",
+    "price_postapoc": "75 cent",
+    "material": [
+      "junk"
+    ],
+    "primary_material": "water",
+    "volume": "237 ml",
+    "phase": "liquid",
+    "flags": [
+      "EATEN_COLD",
+      "NO_COOKING_BUFF"
+    ],
+    "vitamins": [
+      [
+        "vitC",
+        50
+      ],
+      [
+        "junk_allergen",
+        1
+      ]
+    ],
+    "fun": 5
+  },
+  {
+    "type": "COMESTIBLE",
+    "id": "ed_v8_energy_orange_pineapple",
+    "name": "V8 +Energy Orange Pineapple",
+    "weight": "249 g",
+    "color": "magenta",
+    "addiction_type": "caffeine",
+    "fatigue_mod": 8,
+    "stim": 3,
+    "container": "can_drink",
+    "comestible_type": "DRINK",
+    "spill_field": "fd_soda",
+    "symbol": "~",
+    "quench": 15,
+    "healthy": 1,
+    "addiction_potential": 2,
+    "calories": 50,
+    "description": "Vegetable juice energy drink with green tea caffeine.  80mg of caffeine.",
+    "price": "1 USD 75 cent",
+    "price_postapoc": "75 cent",
+    "material": [
+      "junk"
+    ],
+    "primary_material": "water",
+    "volume": "237 ml",
+    "phase": "liquid",
+    "flags": [
+      "EATEN_COLD",
+      "NO_COOKING_BUFF"
+    ],
+    "vitamins": [
+      [
+        "vitC",
+        50
+      ],
+      [
+        "junk_allergen",
+        1
+      ]
+    ],
+    "fun": 5
+  },
+  {
+    "type": "COMESTIBLE",
+    "id": "ed_arizona_rx_energy",
+    "name": "AriZona Rx Energy Herbal Tonic",
+    "weight": "590 g",
+    "color": "magenta",
+    "addiction_type": "caffeine",
+    "fatigue_mod": 10,
+    "stim": 3,
+    "container": "can_drink",
+    "comestible_type": "DRINK",
+    "spill_field": "fd_soda",
+    "symbol": "~",
+    "quench": 36,
+    "healthy": -1,
+    "addiction_potential": 2,
+    "calories": 240,
+    "description": "Big tall can of AriZona Rx herbal energy tonic.  100mg of caffeine.",
+    "price": "1 USD 50 cent",
+    "price_postapoc": "75 cent",
+    "material": [
+      "junk"
+    ],
+    "primary_material": "water",
+    "volume": "578 ml",
+    "phase": "liquid",
+    "flags": [
+      "EATEN_COLD",
+      "NO_COOKING_BUFF"
+    ],
+    "vitamins": [
+      [
+        "vitC",
+        50
+      ],
+      [
+        "junk_allergen",
+        1
+      ]
+    ],
+    "fun": 7
+  },
+  {
+    "type": "COMESTIBLE",
+    "id": "ed_arizona_watermelon_energy",
+    "name": "AriZona Watermelon Energy",
+    "weight": "590 g",
+    "color": "magenta",
+    "addiction_type": "caffeine",
+    "fatigue_mod": 10,
+    "stim": 3,
+    "container": "can_drink",
+    "comestible_type": "DRINK",
+    "spill_field": "fd_soda",
+    "symbol": "~",
+    "quench": 36,
+    "healthy": -1,
+    "addiction_potential": 2,
+    "calories": 240,
+    "description": "Big tall can of watermelon AriZona energy.  100mg of caffeine.",
+    "price": "1 USD 50 cent",
+    "price_postapoc": "75 cent",
+    "material": [
+      "junk"
+    ],
+    "primary_material": "water",
+    "volume": "578 ml",
+    "phase": "liquid",
+    "flags": [
+      "EATEN_COLD",
+      "NO_COOKING_BUFF"
+    ],
+    "vitamins": [
+      [
+        "vitC",
+        50
+      ],
+      [
+        "junk_allergen",
+        1
+      ]
+    ],
+    "fun": 7
+  },
+  {
+    "type": "COMESTIBLE",
+    "id": "ed_sparkling_ice_caffeine_black_raspberry",
+    "name": "Sparkling Ice +Caffeine Black Raspberry",
+    "weight": "485 g",
+    "color": "magenta",
+    "addiction_type": "caffeine",
+    "fatigue_mod": 7,
+    "stim": 2,
+    "container": "can_drink",
+    "comestible_type": "DRINK",
+    "spill_field": "fd_soda",
+    "symbol": "~",
+    "quench": 30,
+    "healthy": 0,
+    "addiction_potential": 2,
+    "calories": 15,
+    "description": "Lightly caffeinated black raspberry sparkling water.  70mg of caffeine.",
+    "price": "1 USD 75 cent",
+    "price_postapoc": "75 cent",
+    "material": [
+      "junk"
+    ],
+    "primary_material": "water",
+    "volume": "473 ml",
+    "phase": "liquid",
+    "flags": [
+      "EATEN_COLD",
+      "NO_COOKING_BUFF"
+    ],
+    "vitamins": [
+      [
+        "vitC",
+        50
+      ],
+      [
+        "junk_allergen",
+        1
+      ]
+    ],
+    "fun": 6
+  },
+  {
+    "type": "COMESTIBLE",
+    "id": "ed_sparkling_ice_caffeine_blue_raspberry",
+    "name": "Sparkling Ice +Caffeine Blue Raspberry",
+    "weight": "485 g",
+    "color": "magenta",
+    "addiction_type": "caffeine",
+    "fatigue_mod": 7,
+    "stim": 2,
+    "container": "can_drink",
+    "comestible_type": "DRINK",
+    "spill_field": "fd_soda",
+    "symbol": "~",
+    "quench": 30,
+    "healthy": 0,
+    "addiction_potential": 2,
+    "calories": 15,
+    "description": "Lightly caffeinated blue raspberry sparkling water.  70mg of caffeine.",
+    "price": "1 USD 75 cent",
+    "price_postapoc": "75 cent",
+    "material": [
+      "junk"
+    ],
+    "primary_material": "water",
+    "volume": "473 ml",
+    "phase": "liquid",
+    "flags": [
+      "EATEN_COLD",
+      "NO_COOKING_BUFF"
+    ],
+    "vitamins": [
+      [
+        "vitC",
+        50
+      ],
+      [
+        "junk_allergen",
+        1
+      ]
+    ],
+    "fun": 6
+  },
+  {
+    "type": "COMESTIBLE",
+    "id": "ed_sparkling_ice_caffeine_cherry_vanilla",
+    "name": "Sparkling Ice +Caffeine Cherry Vanilla",
+    "weight": "485 g",
+    "color": "magenta",
+    "addiction_type": "caffeine",
+    "fatigue_mod": 7,
+    "stim": 2,
+    "container": "can_drink",
+    "comestible_type": "DRINK",
+    "spill_field": "fd_soda",
+    "symbol": "~",
+    "quench": 30,
+    "healthy": 0,
+    "addiction_potential": 2,
+    "calories": 15,
+    "description": "Lightly caffeinated cherry vanilla sparkling water.  70mg of caffeine.",
+    "price": "1 USD 75 cent",
+    "price_postapoc": "75 cent",
+    "material": [
+      "junk"
+    ],
+    "primary_material": "water",
+    "volume": "473 ml",
+    "phase": "liquid",
+    "flags": [
+      "EATEN_COLD",
+      "NO_COOKING_BUFF"
+    ],
+    "vitamins": [
+      [
+        "vitC",
+        50
+      ],
+      [
+        "junk_allergen",
+        1
+      ]
+    ],
+    "fun": 6
+  },
+  {
+    "type": "COMESTIBLE",
+    "id": "ed_sparkling_ice_caffeine_strawberry_citrus",
+    "name": "Sparkling Ice +Caffeine Strawberry Citrus",
+    "weight": "485 g",
+    "color": "magenta",
+    "addiction_type": "caffeine",
+    "fatigue_mod": 7,
+    "stim": 2,
+    "container": "can_drink",
+    "comestible_type": "DRINK",
+    "spill_field": "fd_soda",
+    "symbol": "~",
+    "quench": 30,
+    "healthy": 0,
+    "addiction_potential": 2,
+    "calories": 15,
+    "description": "Lightly caffeinated strawberry citrus sparkling water.  70mg of caffeine.",
     "price": "1 USD 75 cent",
     "price_postapoc": "75 cent",
     "material": [
