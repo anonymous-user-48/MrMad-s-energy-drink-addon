@@ -1,0 +1,296 @@
+[
+  {
+    "type": "COMESTIBLE",
+    "id": "ed_c4_frozen_bombsicle",
+    "name": "C4 Energy Frozen Bombsicle",
+    "weight": "485 g",
+    "color": "magenta",
+    "addiction_type": "caffeine",
+    "fatigue_mod": 20,
+    "stim": 7,
+    "container": "can_drink",
+    "comestible_type": "DRINK",
+    "spill_field": "fd_soda",
+    "symbol": "~",
+    "quench": 30,
+    "healthy": -1,
+    "addiction_potential": 3,
+    "calories": 10,
+    "description": "Red-white-and-blue popsicle C4.  200mg of caffeine.",
+    "price": "2 USD 50 cent",
+    "price_postapoc": "75 cent",
+    "material": [
+      "junk"
+    ],
+    "primary_material": "water",
+    "volume": "473 ml",
+    "phase": "liquid",
+    "flags": [
+      "EATEN_COLD",
+      "NO_COOKING_BUFF"
+    ],
+    "vitamins": [
+      [
+        "vitC",
+        50
+      ],
+      [
+        "junk_allergen",
+        1
+      ]
+    ],
+    "fun": 9
+  },
+  {
+    "type": "COMESTIBLE",
+    "id": "ed_c4_strawberry_watermelon",
+    "name": "C4 Energy Strawberry Watermelon",
+    "weight": "485 g",
+    "color": "magenta",
+    "addiction_type": "caffeine",
+    "fatigue_mod": 20,
+    "stim": 7,
+    "container": "can_drink",
+    "comestible_type": "DRINK",
+    "spill_field": "fd_soda",
+    "symbol": "~",
+    "quench": 30,
+    "healthy": -1,
+    "addiction_potential": 3,
+    "calories": 10,
+    "description": "Strawberry watermelon C4.  200mg of caffeine.",
+    "price": "2 USD 50 cent",
+    "price_postapoc": "75 cent",
+    "material": [
+      "junk"
+    ],
+    "primary_material": "water",
+    "volume": "473 ml",
+    "phase": "liquid",
+    "flags": [
+      "EATEN_COLD",
+      "NO_COOKING_BUFF"
+    ],
+    "vitamins": [
+      [
+        "vitC",
+        50
+      ],
+      [
+        "junk_allergen",
+        1
+      ]
+    ],
+    "fun": 8
+  },
+  {
+    "type": "COMESTIBLE",
+    "id": "ed_c4_midnight_cherry",
+    "name": "C4 Energy Midnight Cherry",
+    "weight": "485 g",
+    "color": "magenta",
+    "addiction_type": "caffeine",
+    "fatigue_mod": 20,
+    "stim": 7,
+    "container": "can_drink",
+    "comestible_type": "DRINK",
+    "spill_field": "fd_soda",
+    "symbol": "~",
+    "quench": 30,
+    "healthy": -1,
+    "addiction_potential": 3,
+    "calories": 10,
+    "description": "Black cherry C4 Energy.  200mg of caffeine.",
+    "price": "2 USD 50 cent",
+    "price_postapoc": "75 cent",
+    "material": [
+      "junk"
+    ],
+    "primary_material": "water",
+    "volume": "473 ml",
+    "phase": "liquid",
+    "flags": [
+      "EATEN_COLD",
+      "NO_COOKING_BUFF"
+    ],
+    "vitamins": [
+      [
+        "vitC",
+        50
+      ],
+      [
+        "junk_allergen",
+        1
+      ]
+    ],
+    "fun": 9
+  },
+  {
+    "type": "COMESTIBLE",
+    "id": "ed_c4_skittles",
+    "name": "C4 Energy Skittles",
+    "weight": "485 g",
+    "color": "magenta",
+    "addiction_type": "caffeine",
+    "fatigue_mod": 20,
+    "stim": 7,
+    "container": "can_drink",
+    "comestible_type": "DRINK",
+    "spill_field": "fd_soda",
+    "symbol": "~",
+    "quench": 30,
+    "healthy": -1,
+    "addiction_potential": 3,
+    "calories": 10,
+    "description": "Skittles candy C4 Energy.  200mg of caffeine.",
+    "price": "2 USD 50 cent",
+    "price_postapoc": "75 cent",
+    "material": [
+      "junk"
+    ],
+    "primary_material": "water",
+    "volume": "473 ml",
+    "phase": "liquid",
+    "flags": [
+      "EATEN_COLD",
+      "NO_COOKING_BUFF"
+    ],
+    "vitamins": [
+      [
+        "vitC",
+        50
+      ],
+      [
+        "junk_allergen",
+        1
+      ]
+    ],
+    "fun": 9
+  },
+  {
+    "type": "COMESTIBLE",
+    "id": "ed_c4_starburst_cherry",
+    "name": "C4 Energy Starburst Cherry",
+    "weight": "485 g",
+    "color": "magenta",
+    "addiction_type": "caffeine",
+    "fatigue_mod": 20,
+    "stim": 7,
+    "container": "can_drink",
+    "comestible_type": "DRINK",
+    "spill_field": "fd_soda",
+    "symbol": "~",
+    "quench": 30,
+    "healthy": -1,
+    "addiction_potential": 3,
+    "calories": 10,
+    "description": "Starburst cherry C4 Energy.  200mg of caffeine.",
+    "price": "2 USD 50 cent",
+    "price_postapoc": "75 cent",
+    "material": [
+      "junk"
+    ],
+    "primary_material": "water",
+    "volume": "473 ml",
+    "phase": "liquid",
+    "flags": [
+      "EATEN_COLD",
+      "NO_COOKING_BUFF"
+    ],
+    "vitamins": [
+      [
+        "vitC",
+        50
+      ],
+      [
+        "junk_allergen",
+        1
+      ]
+    ],
+    "fun": 9
+  },
+  {
+    "type": "COMESTIBLE",
+    "id": "ed_c4_jolly_rancher_blue_raspberry",
+    "name": "C4 Energy Jolly Rancher Blue Raspberry",
+    "weight": "485 g",
+    "color": "magenta",
+    "addiction_type": "caffeine",
+    "fatigue_mod": 20,
+    "stim": 7,
+    "container": "can_drink",
+    "comestible_type": "DRINK",
+    "spill_field": "fd_soda",
+    "symbol": "~",
+    "quench": 30,
+    "healthy": -1,
+    "addiction_potential": 3,
+    "calories": 10,
+    "description": "Jolly Rancher blue raspberry C4 Energy.  200mg of caffeine.",
+    "price": "2 USD 50 cent",
+    "price_postapoc": "75 cent",
+    "material": [
+      "junk"
+    ],
+    "primary_material": "water",
+    "volume": "473 ml",
+    "phase": "liquid",
+    "flags": [
+      "EATEN_COLD",
+      "NO_COOKING_BUFF"
+    ],
+    "vitamins": [
+      [
+        "vitC",
+        50
+      ],
+      [
+        "junk_allergen",
+        1
+      ]
+    ],
+    "fun": 9
+  },
+  {
+    "type": "COMESTIBLE",
+    "id": "ed_c4_hawaiian_pineapple",
+    "name": "C4 Energy Hawaiian Pineapple",
+    "weight": "485 g",
+    "color": "magenta",
+    "addiction_type": "caffeine",
+    "fatigue_mod": 20,
+    "stim": 7,
+    "container": "can_drink",
+    "comestible_type": "DRINK",
+    "spill_field": "fd_soda",
+    "symbol": "~",
+    "quench": 30,
+    "healthy": -1,
+    "addiction_potential": 3,
+    "calories": 10,
+    "description": "Pineapple C4 Energy.  200mg of caffeine.",
+    "price": "2 USD 50 cent",
+    "price_postapoc": "75 cent",
+    "material": [
+      "junk"
+    ],
+    "primary_material": "water",
+    "volume": "473 ml",
+    "phase": "liquid",
+    "flags": [
+      "EATEN_COLD",
+      "NO_COOKING_BUFF"
+    ],
+    "vitamins": [
+      [
+        "vitC",
+        50
+      ],
+      [
+        "junk_allergen",
+        1
+      ]
+    ],
+    "fun": 9
+  }
+]

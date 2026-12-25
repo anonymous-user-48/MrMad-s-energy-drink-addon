@@ -1,0 +1,170 @@
+[
+  {
+    "type": "COMESTIBLE",
+    "id": "ed_lucky_energy",
+    "name": "Lucky Energy",
+    "weight": "367 g",
+    "color": "magenta",
+    "addiction_type": "caffeine",
+    "fatigue_mod": 20,
+    "stim": 7,
+    "container": "can_drink",
+    "comestible_type": "DRINK",
+    "spill_field": "fd_soda",
+    "symbol": "~",
+    "quench": 22,
+    "healthy": -1,
+    "addiction_potential": 3,
+    "calories": 5,
+    "description": "Lucky Energy, no sugar crash promised on the can.  200mg of caffeine.",
+    "price": "2 USD 50 cent",
+    "price_postapoc": "75 cent",
+    "material": [
+      "junk"
+    ],
+    "primary_material": "water",
+    "volume": "355 ml",
+    "phase": "liquid",
+    "flags": [
+      "EATEN_COLD",
+      "NO_COOKING_BUFF"
+    ],
+    "vitamins": [
+      [
+        "vitC",
+        50
+      ],
+      [
+        "junk_allergen",
+        1
+      ]
+    ],
+    "fun": 7
+  },
+  {
+    "type": "COMESTIBLE",
+    "id": "ed_lucky_energy_bodacious_berry",
+    "name": "Lucky Energy Bodacious Berry",
+    "weight": "367 g",
+    "color": "magenta",
+    "addiction_type": "caffeine",
+    "fatigue_mod": 20,
+    "stim": 7,
+    "container": "can_drink",
+    "comestible_type": "DRINK",
+    "spill_field": "fd_soda",
+    "symbol": "~",
+    "quench": 22,
+    "healthy": -1,
+    "addiction_potential": 3,
+    "calories": 5,
+    "description": "Berry Lucky Energy, no sugar crash promised on the can.  200mg of caffeine.",
+    "price": "2 USD 50 cent",
+    "price_postapoc": "75 cent",
+    "material": [
+      "junk"
+    ],
+    "primary_material": "water",
+    "volume": "355 ml",
+    "phase": "liquid",
+    "flags": [
+      "EATEN_COLD",
+      "NO_COOKING_BUFF"
+    ],
+    "vitamins": [
+      [
+        "vitC",
+        50
+      ],
+      [
+        "junk_allergen",
+        1
+      ]
+    ],
+    "fun": 7
+  },
+  {
+    "type": "COMESTIBLE",
+    "id": "ed_lucky_energy_red_ryder_punch",
+    "name": "Lucky Energy Red Ryder Punch",
+    "weight": "367 g",
+    "color": "magenta",
+    "addiction_type": "caffeine",
+    "fatigue_mod": 20,
+    "stim": 7,
+    "container": "can_drink",
+    "comestible_type": "DRINK",
+    "spill_field": "fd_soda",
+    "symbol": "~",
+    "quench": 22,
+    "healthy": -1,
+    "addiction_potential": 3,
+    "calories": 5,
+    "description": "Fruit punch Lucky Energy, no sugar crash promised on the can.  200mg of caffeine.",
+    "price": "2 USD 50 cent",
+    "price_postapoc": "75 cent",
+    "material": [
+      "junk"
+    ],
+    "primary_material": "water",
+    "volume": "355 ml",
+    "phase": "liquid",
+    "flags": [
+      "EATEN_COLD",
+      "NO_COOKING_BUFF"
+    ],
+    "vitamins": [
+      [
+        "vitC",
+        50
+      ],
+      [
+        "junk_allergen",
+        1
+      ]
+    ],
+    "fun": 7
+  },
+  {
+    "type": "COMESTIBLE",
+    "id": "ed_lucky_energy_son_of_a_peach",
+    "name": "Lucky Energy Son of a Peach",
+    "weight": "367 g",
+    "color": "magenta",
+    "addiction_type": "caffeine",
+    "fatigue_mod": 20,
+    "stim": 7,
+    "container": "can_drink",
+    "comestible_type": "DRINK",
+    "spill_field": "fd_soda",
+    "symbol": "~",
+    "quench": 22,
+    "healthy": -1,
+    "addiction_potential": 3,
+    "calories": 5,
+    "description": "Peach Lucky Energy, no sugar crash promised on the can.  200mg of caffeine.",
+    "price": "2 USD 50 cent",
+    "price_postapoc": "75 cent",
+    "material": [
+      "junk"
+    ],
+    "primary_material": "water",
+    "volume": "355 ml",
+    "phase": "liquid",
+    "flags": [
+      "EATEN_COLD",
+      "NO_COOKING_BUFF"
+    ],
+    "vitamins": [
+      [
+        "vitC",
+        50
+      ],
+      [
+        "junk_allergen",
+        1
+      ]
+    ],
+    "fun": 7
+  }
+]

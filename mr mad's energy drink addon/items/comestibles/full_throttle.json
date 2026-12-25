@@ -1,0 +1,128 @@
+[
+  {
+    "type": "COMESTIBLE",
+    "id": "ed_full_throttle_original",
+    "name": "Full Throttle Energy",
+    "weight": "485 g",
+    "color": "magenta",
+    "addiction_type": "caffeine",
+    "fatigue_mod": 16,
+    "stim": 5,
+    "container": "can_drink",
+    "comestible_type": "DRINK",
+    "spill_field": "fd_soda",
+    "symbol": "~",
+    "quench": 30,
+    "healthy": -2,
+    "addiction_potential": 2,
+    "calories": 220,
+    "description": "Citrus Full Throttle from Coca-Cola.  160mg of caffeine.",
+    "price": "2 USD",
+    "price_postapoc": "75 cent",
+    "material": [
+      "junk"
+    ],
+    "primary_material": "water",
+    "volume": "473 ml",
+    "phase": "liquid",
+    "flags": [
+      "EATEN_COLD",
+      "NO_COOKING_BUFF"
+    ],
+    "vitamins": [
+      [
+        "vitC",
+        50
+      ],
+      [
+        "junk_allergen",
+        1
+      ]
+    ],
+    "fun": 7
+  },
+  {
+    "type": "COMESTIBLE",
+    "id": "ed_full_throttle_blue_demon",
+    "name": "Full Throttle Blue Demon",
+    "weight": "485 g",
+    "color": "magenta",
+    "addiction_type": "caffeine",
+    "fatigue_mod": 16,
+    "stim": 5,
+    "container": "can_drink",
+    "comestible_type": "DRINK",
+    "spill_field": "fd_soda",
+    "symbol": "~",
+    "quench": 30,
+    "healthy": -2,
+    "addiction_potential": 2,
+    "calories": 220,
+    "description": "Blue agave Full Throttle.  160mg of caffeine.",
+    "price": "2 USD",
+    "price_postapoc": "75 cent",
+    "material": [
+      "junk"
+    ],
+    "primary_material": "water",
+    "volume": "473 ml",
+    "phase": "liquid",
+    "flags": [
+      "EATEN_COLD",
+      "NO_COOKING_BUFF"
+    ],
+    "vitamins": [
+      [
+        "vitC",
+        50
+      ],
+      [
+        "junk_allergen",
+        1
+      ]
+    ],
+    "fun": 7
+  },
+  {
+    "type": "COMESTIBLE",
+    "id": "ed_full_throttle_red_berry",
+    "name": "Full Throttle Red Berry",
+    "weight": "485 g",
+    "color": "magenta",
+    "addiction_type": "caffeine",
+    "fatigue_mod": 16,
+    "stim": 5,
+    "container": "can_drink",
+    "comestible_type": "DRINK",
+    "spill_field": "fd_soda",
+    "symbol": "~",
+    "quench": 30,
+    "healthy": -2,
+    "addiction_potential": 2,
+    "calories": 220,
+    "description": "Red berry Full Throttle.  160mg of caffeine.",
+    "price": "2 USD",
+    "price_postapoc": "75 cent",
+    "material": [
+      "junk"
+    ],
+    "primary_material": "water",
+    "volume": "473 ml",
+    "phase": "liquid",
+    "flags": [
+      "EATEN_COLD",
+      "NO_COOKING_BUFF"
+    ],
+    "vitamins": [
+      [
+        "vitC",
+        50
+      ],
+      [
+        "junk_allergen",
+        1
+      ]
+    ],
+    "fun": 7
+  }
+]

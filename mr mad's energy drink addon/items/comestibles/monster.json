@@ -1,0 +1,716 @@
+[
+  {
+    "type": "COMESTIBLE",
+    "id": "ed_monster_original",
+    "name": "Monster Energy",
+    "weight": "485 g",
+    "color": "magenta",
+    "addiction_type": "caffeine",
+    "fatigue_mod": 16,
+    "stim": 5,
+    "container": "can_drink",
+    "comestible_type": "DRINK",
+    "spill_field": "fd_soda",
+    "symbol": "~",
+    "quench": 30,
+    "healthy": -2,
+    "addiction_potential": 2,
+    "calories": 210,
+    "description": "The original green-claw Monster. Sweet, syrupy and heavily caffeinated.  160mg of caffeine.",
+    "price": "2 USD 50 cent",
+    "price_postapoc": "75 cent",
+    "material": [
+      "junk"
+    ],
+    "primary_material": "water",
+    "volume": "473 ml",
+    "phase": "liquid",
+    "flags": [
+      "EATEN_COLD",
+      "NO_COOKING_BUFF"
+    ],
+    "vitamins": [
+      [
+        "vitC",
+        50
+      ],
+      [
+        "junk_allergen",
+        1
+      ]
+    ],
+    "fun": 8
+  },
+  {
+    "type": "COMESTIBLE",
+    "id": "ed_monster_ultra_white",
+    "name": "Monster Ultra White",
+    "weight": "485 g",
+    "color": "magenta",
+    "addiction_type": "caffeine",
+    "fatigue_mod": 14,
+    "stim": 5,
+    "container": "can_drink",
+    "comestible_type": "DRINK",
+    "spill_field": "fd_soda",
+    "symbol": "~",
+    "quench": 30,
+    "healthy": -1,
+    "addiction_potential": 2,
+    "calories": 10,
+    "description": "Zero-sugar white Monster with a light citrus taste.  140mg of caffeine.",
+    "price": "2 USD 50 cent",
+    "price_postapoc": "75 cent",
+    "material": [
+      "junk"
+    ],
+    "primary_material": "water",
+    "volume": "473 ml",
+    "phase": "liquid",
+    "flags": [
+      "EATEN_COLD",
+      "NO_COOKING_BUFF"
+    ],
+    "vitamins": [
+      [
+        "vitC",
+        50
+      ],
+      [
+        "junk_allergen",
+        1
+      ]
+    ],
+    "fun": 8
+  },
+  {
+    "type": "COMESTIBLE",
+    "id": "ed_monster_pipeline_punch",
+    "name": "Monster Pipeline Punch",
+    "weight": "485 g",
+    "color": "magenta",
+    "addiction_type": "caffeine",
+    "fatigue_mod": 16,
+    "stim": 5,
+    "container": "can_drink",
+    "comestible_type": "DRINK",
+    "spill_field": "fd_soda",
+    "symbol": "~",
+    "quench": 30,
+    "healthy": -2,
+    "addiction_potential": 2,
+    "calories": 190,
+    "description": "Passionfruit, orange and guava Monster Juice.  160mg of caffeine.",
+    "price": "2 USD 50 cent",
+    "price_postapoc": "75 cent",
+    "material": [
+      "junk"
+    ],
+    "primary_material": "water",
+    "volume": "473 ml",
+    "phase": "liquid",
+    "flags": [
+      "EATEN_COLD",
+      "NO_COOKING_BUFF"
+    ],
+    "vitamins": [
+      [
+        "vitC",
+        50
+      ],
+      [
+        "junk_allergen",
+        1
+      ]
+    ],
+    "fun": 9
+  },
+  {
+    "type": "COMESTIBLE",
+    "id": "ed_monster_rehab_tea",
+    "name": "Monster Rehab Tea + Lemonade",
+    "weight": "470 g",
+    "color": "magenta",
+    "addiction_type": "caffeine",
+    "fatigue_mod": 16,
+    "stim": 5,
+    "container": "can_drink",
+    "comestible_type": "DRINK",
+    "spill_field": "fd_soda",
+    "symbol": "~",
+    "quench": 29,
+    "healthy": -1,
+    "addiction_potential": 2,
+    "calories": 25,
+    "description": "Non-carbonated tea and lemonade Monster Rehab.  160mg of caffeine.",
+    "price": "2 USD 50 cent",
+    "price_postapoc": "75 cent",
+    "material": [
+      "junk"
+    ],
+    "primary_material": "water",
+    "volume": "458 ml",
+    "phase": "liquid",
+    "flags": [
+      "EATEN_COLD",
+      "NO_COOKING_BUFF"
+    ],
+    "vitamins": [
+      [
+        "vitC",
+        50
+      ],
+      [
+        "junk_allergen",
+        1
+      ]
+    ],
+    "fun": 7
+  },
+  {
+    "type": "COMESTIBLE",
+    "id": "ed_java_monster_mean_bean",
+    "name": "Java Monster Mean Bean",
+    "weight": "455 g",
+    "color": "magenta",
+    "addiction_type": "caffeine",
+    "fatigue_mod": 20,
+    "stim": 7,
+    "container": "can_drink",
+    "comestible_type": "DRINK",
+    "spill_field": "fd_soda",
+    "symbol": "~",
+    "quench": 28,
+    "healthy": -2,
+    "addiction_potential": 3,
+    "calories": 220,
+    "description": "Coffee and cream Java Monster with extra caffeine.  200mg of caffeine.",
+    "price": "3 USD",
+    "price_postapoc": "75 cent",
+    "material": [
+      "junk"
+    ],
+    "primary_material": "water",
+    "volume": "443 ml",
+    "phase": "liquid",
+    "flags": [
+      "EATEN_COLD",
+      "NO_COOKING_BUFF"
+    ],
+    "vitamins": [
+      [
+        "vitC",
+        50
+      ],
+      [
+        "junk_allergen",
+        1
+      ]
+    ],
+    "fun": 8
+  },
+  {
+    "type": "COMESTIBLE",
+    "id": "ed_monster_ultra_sunrise",
+    "name": "Monster Ultra Sunrise",
+    "weight": "485 g",
+    "color": "magenta",
+    "addiction_type": "caffeine",
+    "fatigue_mod": 14,
+    "stim": 5,
+    "container": "can_drink",
+    "comestible_type": "DRINK",
+    "spill_field": "fd_soda",
+    "symbol": "~",
+    "quench": 30,
+    "healthy": -1,
+    "addiction_potential": 2,
+    "calories": 10,
+    "description": "Orange citrus zero-sugar Monster Ultra.  140mg of caffeine.",
+    "price": "2 USD 50 cent",
+    "price_postapoc": "75 cent",
+    "material": [
+      "junk"
+    ],
+    "primary_material": "water",
+    "volume": "473 ml",
+    "phase": "liquid",
+    "flags": [
+      "EATEN_COLD",
+      "NO_COOKING_BUFF"
+    ],
+    "vitamins": [
+      [
+        "vitC",
+        50
+      ],
+      [
+        "junk_allergen",
+        1
+      ]
+    ],
+    "fun": 8
+  },
+  {
+    "type": "COMESTIBLE",
+    "id": "ed_monster_ultra_fiesta_mango",
+    "name": "Monster Ultra Fiesta Mango",
+    "weight": "485 g",
+    "color": "magenta",
+    "addiction_type": "caffeine",
+    "fatigue_mod": 14,
+    "stim": 5,
+    "container": "can_drink",
+    "comestible_type": "DRINK",
+    "spill_field": "fd_soda",
+    "symbol": "~",
+    "quench": 30,
+    "healthy": -1,
+    "addiction_potential": 2,
+    "calories": 10,
+    "description": "Mango zero-sugar Monster Ultra.  140mg of caffeine.",
+    "price": "2 USD 50 cent",
+    "price_postapoc": "75 cent",
+    "material": [
+      "junk"
+    ],
+    "primary_material": "water",
+    "volume": "473 ml",
+    "phase": "liquid",
+    "flags": [
+      "EATEN_COLD",
+      "NO_COOKING_BUFF"
+    ],
+    "vitamins": [
+      [
+        "vitC",
+        50
+      ],
+      [
+        "junk_allergen",
+        1
+      ]
+    ],
+    "fun": 8
+  },
+  {
+    "type": "COMESTIBLE",
+    "id": "ed_monster_ultra_peachy_keen",
+    "name": "Monster Ultra Peachy Keen",
+    "weight": "485 g",
+    "color": "magenta",
+    "addiction_type": "caffeine",
+    "fatigue_mod": 14,
+    "stim": 5,
+    "container": "can_drink",
+    "comestible_type": "DRINK",
+    "spill_field": "fd_soda",
+    "symbol": "~",
+    "quench": 30,
+    "healthy": -1,
+    "addiction_potential": 2,
+    "calories": 10,
+    "description": "Peach zero-sugar Monster Ultra.  140mg of caffeine.",
+    "price": "2 USD 50 cent",
+    "price_postapoc": "75 cent",
+    "material": [
+      "junk"
+    ],
+    "primary_material": "water",
+    "volume": "473 ml",
+    "phase": "liquid",
+    "flags": [
+      "EATEN_COLD",
+      "NO_COOKING_BUFF"
+    ],
+    "vitamins": [
+      [
+        "vitC",
+        50
+      ],
+      [
+        "junk_allergen",
+        1
+      ]
+    ],
+    "fun": 8
+  },
+  {
+    "type": "COMESTIBLE",
+    "id": "ed_monster_ultra_strawberry_dreams",
+    "name": "Monster Ultra Strawberry Dreams",
+    "weight": "485 g",
+    "color": "magenta",
+    "addiction_type": "caffeine",
+    "fatigue_mod": 14,
+    "stim": 5,
+    "container": "can_drink",
+    "comestible_type": "DRINK",
+    "spill_field": "fd_soda",
+    "symbol": "~",
+    "quench": 30,
+    "healthy": -1,
+    "addiction_potential": 2,
+    "calories": 10,
+    "description": "Strawberry zero-sugar Monster Ultra.  140mg of caffeine.",
+    "price": "2 USD 50 cent",
+    "price_postapoc": "75 cent",
+    "material": [
+      "junk"
+    ],
+    "primary_material": "water",
+    "volume": "473 ml",
+    "phase": "liquid",
+    "flags": [
+      "EATEN_COLD",
+      "NO_COOKING_BUFF"
+    ],
+    "vitamins": [
+      [
+        "vitC",
+        50
+      ],
+      [
+        "junk_allergen",
+        1
+      ]
+    ],
+    "fun": 8
+  },
+  {
+    "type": "COMESTIBLE",
+    "id": "ed_monster_mango_loco",
+    "name": "Monster Juice Mango Loco",
+    "weight": "485 g",
+    "color": "magenta",
+    "addiction_type": "caffeine",
+    "fatigue_mod": 16,
+    "stim": 5,
+    "container": "can_drink",
+    "comestible_type": "DRINK",
+    "spill_field": "fd_soda",
+    "symbol": "~",
+    "quench": 30,
+    "healthy": -2,
+    "addiction_potential": 2,
+    "calories": 190,
+    "description": "Mango Monster Juice.  160mg of caffeine.",
+    "price": "2 USD 50 cent",
+    "price_postapoc": "75 cent",
+    "material": [
+      "junk"
+    ],
+    "primary_material": "water",
+    "volume": "473 ml",
+    "phase": "liquid",
+    "flags": [
+      "EATEN_COLD",
+      "NO_COOKING_BUFF"
+    ],
+    "vitamins": [
+      [
+        "vitC",
+        50
+      ],
+      [
+        "junk_allergen",
+        1
+      ]
+    ],
+    "fun": 9
+  },
+  {
+    "type": "COMESTIBLE",
+    "id": "ed_monster_pacific_punch",
+    "name": "Monster Juice Pacific Punch",
+    "weight": "485 g",
+    "color": "magenta",
+    "addiction_type": "caffeine",
+    "fatigue_mod": 16,
+    "stim": 5,
+    "container": "can_drink",
+    "comestible_type": "DRINK",
+    "spill_field": "fd_soda",
+    "symbol": "~",
+    "quench": 30,
+    "healthy": -2,
+    "addiction_potential": 2,
+    "calories": 200,
+    "description": "Tropical punch Monster Juice.  160mg of caffeine.",
+    "price": "2 USD 50 cent",
+    "price_postapoc": "75 cent",
+    "material": [
+      "junk"
+    ],
+    "primary_material": "water",
+    "volume": "473 ml",
+    "phase": "liquid",
+    "flags": [
+      "EATEN_COLD",
+      "NO_COOKING_BUFF"
+    ],
+    "vitamins": [
+      [
+        "vitC",
+        50
+      ],
+      [
+        "junk_allergen",
+        1
+      ]
+    ],
+    "fun": 9
+  },
+  {
+    "type": "COMESTIBLE",
+    "id": "ed_monster_aussie_lemonade",
+    "name": "Monster Juice Aussie Style Lemonade",
+    "weight": "485 g",
+    "color": "magenta",
+    "addiction_type": "caffeine",
+    "fatigue_mod": 16,
+    "stim": 5,
+    "container": "can_drink",
+    "comestible_type": "DRINK",
+    "spill_field": "fd_soda",
+    "symbol": "~",
+    "quench": 30,
+    "healthy": -2,
+    "addiction_potential": 2,
+    "calories": 170,
+    "description": "Lemonade Monster Juice.  160mg of caffeine.",
+    "price": "2 USD 50 cent",
+    "price_postapoc": "75 cent",
+    "material": [
+      "junk"
+    ],
+    "primary_material": "water",
+    "volume": "473 ml",
+    "phase": "liquid",
+    "flags": [
+      "EATEN_COLD",
+      "NO_COOKING_BUFF"
+    ],
+    "vitamins": [
+      [
+        "vitC",
+        50
+      ],
+      [
+        "junk_allergen",
+        1
+      ]
+    ],
+    "fun": 9
+  },
+  {
+    "type": "COMESTIBLE",
+    "id": "ed_monster_rehab_peach_tea",
+    "name": "Monster Rehab Peach Tea",
+    "weight": "470 g",
+    "color": "magenta",
+    "addiction_type": "caffeine",
+    "fatigue_mod": 16,
+    "stim": 5,
+    "container": "can_drink",
+    "comestible_type": "DRINK",
+    "spill_field": "fd_soda",
+    "symbol": "~",
+    "quench": 29,
+    "healthy": -1,
+    "addiction_potential": 2,
+    "calories": 25,
+    "description": "Non-carbonated peach tea Monster Rehab.  160mg of caffeine.",
+    "price": "2 USD 50 cent",
+    "price_postapoc": "75 cent",
+    "material": [
+      "junk"
+    ],
+    "primary_material": "water",
+    "volume": "458 ml",
+    "phase": "liquid",
+    "flags": [
+      "EATEN_COLD",
+      "NO_COOKING_BUFF"
+    ],
+    "vitamins": [
+      [
+        "vitC",
+        50
+      ],
+      [
+        "junk_allergen",
+        1
+      ]
+    ],
+    "fun": 7
+  },
+  {
+    "type": "COMESTIBLE",
+    "id": "ed_java_monster_loca_moca",
+    "name": "Java Monster Loca Moca",
+    "weight": "455 g",
+    "color": "magenta",
+    "addiction_type": "caffeine",
+    "fatigue_mod": 20,
+    "stim": 7,
+    "container": "can_drink",
+    "comestible_type": "DRINK",
+    "spill_field": "fd_soda",
+    "symbol": "~",
+    "quench": 28,
+    "healthy": -2,
+    "addiction_potential": 3,
+    "calories": 220,
+    "description": "Mocha coffee and cream Java Monster.  200mg of caffeine.",
+    "price": "3 USD",
+    "price_postapoc": "75 cent",
+    "material": [
+      "junk"
+    ],
+    "primary_material": "water",
+    "volume": "443 ml",
+    "phase": "liquid",
+    "flags": [
+      "EATEN_COLD",
+      "NO_COOKING_BUFF"
+    ],
+    "vitamins": [
+      [
+        "vitC",
+        50
+      ],
+      [
+        "junk_allergen",
+        1
+      ]
+    ],
+    "fun": 8
+  },
+  {
+    "type": "COMESTIBLE",
+    "id": "ed_java_monster_irish_blend",
+    "name": "Java Monster Irish Blend",
+    "weight": "455 g",
+    "color": "magenta",
+    "addiction_type": "caffeine",
+    "fatigue_mod": 20,
+    "stim": 7,
+    "container": "can_drink",
+    "comestible_type": "DRINK",
+    "spill_field": "fd_soda",
+    "symbol": "~",
+    "quench": 28,
+    "healthy": -2,
+    "addiction_potential": 3,
+    "calories": 210,
+    "description": "Irish cream coffee Java Monster.  200mg of caffeine.",
+    "price": "3 USD",
+    "price_postapoc": "75 cent",
+    "material": [
+      "junk"
+    ],
+    "primary_material": "water",
+    "volume": "443 ml",
+    "phase": "liquid",
+    "flags": [
+      "EATEN_COLD",
+      "NO_COOKING_BUFF"
+    ],
+    "vitamins": [
+      [
+        "vitC",
+        50
+      ],
+      [
+        "junk_allergen",
+        1
+      ]
+    ],
+    "fun": 8
+  },
+  {
+    "type": "COMESTIBLE",
+    "id": "ed_monster_assault",
+    "name": "Monster Assault",
+    "weight": "485 g",
+    "color": "magenta",
+    "addiction_type": "caffeine",
+    "fatigue_mod": 16,
+    "stim": 5,
+    "container": "can_drink",
+    "comestible_type": "DRINK",
+    "spill_field": "fd_soda",
+    "symbol": "~",
+    "quench": 30,
+    "healthy": -2,
+    "addiction_potential": 2,
+    "calories": 210,
+    "description": "Cola-flavored Monster Assault.  160mg of caffeine.",
+    "price": "2 USD 50 cent",
+    "price_postapoc": "75 cent",
+    "material": [
+      "junk"
+    ],
+    "primary_material": "water",
+    "volume": "473 ml",
+    "phase": "liquid",
+    "flags": [
+      "EATEN_COLD",
+      "NO_COOKING_BUFF"
+    ],
+    "vitamins": [
+      [
+        "vitC",
+        50
+      ],
+      [
+        "junk_allergen",
+        1
+      ]
+    ],
+    "fun": 8
+  },
+  {
+    "type": "COMESTIBLE",
+    "id": "ed_monster_lo_carb",
+    "name": "Monster Lo-Carb",
+    "weight": "485 g",
+    "color": "magenta",
+    "addiction_type": "caffeine",
+    "fatigue_mod": 14,
+    "stim": 5,
+    "container": "can_drink",
+    "comestible_type": "DRINK",
+    "spill_field": "fd_soda",
+    "symbol": "~",
+    "quench": 30,
+    "healthy": -2,
+    "addiction_potential": 2,
+    "calories": 30,
+    "description": "Lower-carb, lower-sugar Monster.  140mg of caffeine.",
+    "price": "2 USD 50 cent",
+    "price_postapoc": "75 cent",
+    "material": [
+      "junk"
+    ],
+    "primary_material": "water",
+    "volume": "473 ml",
+    "phase": "liquid",
+    "flags": [
+      "EATEN_COLD",
+      "NO_COOKING_BUFF"
+    ],
+    "vitamins": [
+      [
+        "vitC",
+        50
+      ],
+      [
+        "junk_allergen",
+        1
+      ]
+    ],
+    "fun": 8
+  }
+]

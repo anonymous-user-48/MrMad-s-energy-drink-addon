@@ -1,0 +1,170 @@
+[
+  {
+    "type": "COMESTIBLE",
+    "id": "ed_starbucks_doubleshot_vanilla",
+    "name": "Starbucks Doubleshot Energy Vanilla",
+    "weight": "455 g",
+    "color": "magenta",
+    "addiction_type": "caffeine",
+    "fatigue_mod": 14,
+    "stim": 5,
+    "container": "can_drink",
+    "comestible_type": "DRINK",
+    "spill_field": "fd_soda",
+    "symbol": "~",
+    "quench": 28,
+    "healthy": -1,
+    "addiction_potential": 2,
+    "calories": 210,
+    "description": "Coffee, milk and B-vitamins in a tall can.  145mg of caffeine.",
+    "price": "3 USD 25 cent",
+    "price_postapoc": "75 cent",
+    "material": [
+      "junk"
+    ],
+    "primary_material": "water",
+    "volume": "443 ml",
+    "phase": "liquid",
+    "flags": [
+      "EATEN_COLD",
+      "NO_COOKING_BUFF"
+    ],
+    "vitamins": [
+      [
+        "vitC",
+        50
+      ],
+      [
+        "junk_allergen",
+        1
+      ]
+    ],
+    "fun": 8
+  },
+  {
+    "type": "COMESTIBLE",
+    "id": "ed_starbucks_doubleshot_mocha",
+    "name": "Starbucks Doubleshot Energy Mocha",
+    "weight": "455 g",
+    "color": "magenta",
+    "addiction_type": "caffeine",
+    "fatigue_mod": 14,
+    "stim": 5,
+    "container": "can_drink",
+    "comestible_type": "DRINK",
+    "spill_field": "fd_soda",
+    "symbol": "~",
+    "quench": 28,
+    "healthy": -1,
+    "addiction_potential": 2,
+    "calories": 210,
+    "description": "Mocha coffee, milk and B-vitamins in a tall can.  145mg of caffeine.",
+    "price": "3 USD 25 cent",
+    "price_postapoc": "75 cent",
+    "material": [
+      "junk"
+    ],
+    "primary_material": "water",
+    "volume": "443 ml",
+    "phase": "liquid",
+    "flags": [
+      "EATEN_COLD",
+      "NO_COOKING_BUFF"
+    ],
+    "vitamins": [
+      [
+        "vitC",
+        50
+      ],
+      [
+        "junk_allergen",
+        1
+      ]
+    ],
+    "fun": 8
+  },
+  {
+    "type": "COMESTIBLE",
+    "id": "ed_starbucks_doubleshot_coffee",
+    "name": "Starbucks Doubleshot Energy Coffee",
+    "weight": "455 g",
+    "color": "magenta",
+    "addiction_type": "caffeine",
+    "fatigue_mod": 14,
+    "stim": 5,
+    "container": "can_drink",
+    "comestible_type": "DRINK",
+    "spill_field": "fd_soda",
+    "symbol": "~",
+    "quench": 28,
+    "healthy": -1,
+    "addiction_potential": 2,
+    "calories": 210,
+    "description": "Coffee, milk and B-vitamins in a tall can.  145mg of caffeine.",
+    "price": "3 USD 25 cent",
+    "price_postapoc": "75 cent",
+    "material": [
+      "junk"
+    ],
+    "primary_material": "water",
+    "volume": "443 ml",
+    "phase": "liquid",
+    "flags": [
+      "EATEN_COLD",
+      "NO_COOKING_BUFF"
+    ],
+    "vitamins": [
+      [
+        "vitC",
+        50
+      ],
+      [
+        "junk_allergen",
+        1
+      ]
+    ],
+    "fun": 8
+  },
+  {
+    "type": "COMESTIBLE",
+    "id": "ed_starbucks_doubleshot_white_chocolate",
+    "name": "Starbucks Doubleshot Energy White Chocolate",
+    "weight": "455 g",
+    "color": "magenta",
+    "addiction_type": "caffeine",
+    "fatigue_mod": 14,
+    "stim": 5,
+    "container": "can_drink",
+    "comestible_type": "DRINK",
+    "spill_field": "fd_soda",
+    "symbol": "~",
+    "quench": 28,
+    "healthy": -1,
+    "addiction_potential": 2,
+    "calories": 220,
+    "description": "White chocolate coffee, milk and B-vitamins in a tall can.  145mg of caffeine.",
+    "price": "3 USD 25 cent",
+    "price_postapoc": "75 cent",
+    "material": [
+      "junk"
+    ],
+    "primary_material": "water",
+    "volume": "443 ml",
+    "phase": "liquid",
+    "flags": [
+      "EATEN_COLD",
+      "NO_COOKING_BUFF"
+    ],
+    "vitamins": [
+      [
+        "vitC",
+        50
+      ],
+      [
+        "junk_allergen",
+        1
+      ]
+    ],
+    "fun": 8
+  }
+]

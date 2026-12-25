@@ -1,0 +1,296 @@
+[
+  {
+    "type": "COMESTIBLE",
+    "id": "ed_rockstar_original",
+    "name": "Rockstar Energy",
+    "weight": "485 g",
+    "color": "magenta",
+    "addiction_type": "caffeine",
+    "fatigue_mod": 16,
+    "stim": 5,
+    "container": "can_drink",
+    "comestible_type": "DRINK",
+    "spill_field": "fd_soda",
+    "symbol": "~",
+    "quench": 30,
+    "healthy": -2,
+    "addiction_potential": 2,
+    "calories": 270,
+    "description": "Original Rockstar, very sweet and heavily sugared.  160mg of caffeine.",
+    "price": "2 USD 25 cent",
+    "price_postapoc": "75 cent",
+    "material": [
+      "junk"
+    ],
+    "primary_material": "water",
+    "volume": "473 ml",
+    "phase": "liquid",
+    "flags": [
+      "EATEN_COLD",
+      "NO_COOKING_BUFF"
+    ],
+    "vitamins": [
+      [
+        "vitC",
+        50
+      ],
+      [
+        "junk_allergen",
+        1
+      ]
+    ],
+    "fun": 7
+  },
+  {
+    "type": "COMESTIBLE",
+    "id": "ed_rockstar_punched",
+    "name": "Rockstar Punched",
+    "weight": "485 g",
+    "color": "magenta",
+    "addiction_type": "caffeine",
+    "fatigue_mod": 16,
+    "stim": 5,
+    "container": "can_drink",
+    "comestible_type": "DRINK",
+    "spill_field": "fd_soda",
+    "symbol": "~",
+    "quench": 30,
+    "healthy": -2,
+    "addiction_potential": 2,
+    "calories": 240,
+    "description": "Fruit-punch Rockstar.  160mg of caffeine.",
+    "price": "2 USD 25 cent",
+    "price_postapoc": "75 cent",
+    "material": [
+      "junk"
+    ],
+    "primary_material": "water",
+    "volume": "473 ml",
+    "phase": "liquid",
+    "flags": [
+      "EATEN_COLD",
+      "NO_COOKING_BUFF"
+    ],
+    "vitamins": [
+      [
+        "vitC",
+        50
+      ],
+      [
+        "junk_allergen",
+        1
+      ]
+    ],
+    "fun": 8
+  },
+  {
+    "type": "COMESTIBLE",
+    "id": "ed_rockstar_zero_carb",
+    "name": "Rockstar Zero Carb",
+    "weight": "485 g",
+    "color": "magenta",
+    "addiction_type": "caffeine",
+    "fatigue_mod": 24,
+    "stim": 8,
+    "container": "can_drink",
+    "comestible_type": "DRINK",
+    "spill_field": "fd_soda",
+    "symbol": "~",
+    "quench": 30,
+    "healthy": -1,
+    "addiction_potential": 3,
+    "calories": 10,
+    "description": "Zero-carb Rockstar with a bigger caffeine kick.  240mg of caffeine.",
+    "price": "2 USD 25 cent",
+    "price_postapoc": "75 cent",
+    "material": [
+      "junk"
+    ],
+    "primary_material": "water",
+    "volume": "473 ml",
+    "phase": "liquid",
+    "flags": [
+      "EATEN_COLD",
+      "NO_COOKING_BUFF"
+    ],
+    "vitamins": [
+      [
+        "vitC",
+        50
+      ],
+      [
+        "junk_allergen",
+        1
+      ]
+    ],
+    "fun": 7
+  },
+  {
+    "type": "COMESTIBLE",
+    "id": "ed_rockstar_pure_zero_silver_ice",
+    "name": "Rockstar Pure Zero Silver Ice",
+    "weight": "485 g",
+    "color": "magenta",
+    "addiction_type": "caffeine",
+    "fatigue_mod": 24,
+    "stim": 8,
+    "container": "can_drink",
+    "comestible_type": "DRINK",
+    "spill_field": "fd_soda",
+    "symbol": "~",
+    "quench": 30,
+    "healthy": -1,
+    "addiction_potential": 3,
+    "calories": 0,
+    "description": "Zero-sugar Rockstar Pure Zero.  240mg of caffeine.",
+    "price": "2 USD 25 cent",
+    "price_postapoc": "75 cent",
+    "material": [
+      "junk"
+    ],
+    "primary_material": "water",
+    "volume": "473 ml",
+    "phase": "liquid",
+    "flags": [
+      "EATEN_COLD",
+      "NO_COOKING_BUFF"
+    ],
+    "vitamins": [
+      [
+        "vitC",
+        50
+      ],
+      [
+        "junk_allergen",
+        1
+      ]
+    ],
+    "fun": 7
+  },
+  {
+    "type": "COMESTIBLE",
+    "id": "ed_rockstar_xdurance_blue_raspberry",
+    "name": "Rockstar XDurance Blue Raspberry",
+    "weight": "485 g",
+    "color": "magenta",
+    "addiction_type": "caffeine",
+    "fatigue_mod": 30,
+    "stim": 10,
+    "container": "can_drink",
+    "comestible_type": "DRINK",
+    "spill_field": "fd_soda",
+    "symbol": "~",
+    "quench": 30,
+    "healthy": -1,
+    "addiction_potential": 3,
+    "calories": 10,
+    "description": "Extra-caffeinated blue raspberry Rockstar XDurance.  300mg of caffeine.",
+    "price": "2 USD 25 cent",
+    "price_postapoc": "75 cent",
+    "material": [
+      "junk"
+    ],
+    "primary_material": "water",
+    "volume": "473 ml",
+    "phase": "liquid",
+    "flags": [
+      "EATEN_COLD",
+      "NO_COOKING_BUFF"
+    ],
+    "vitamins": [
+      [
+        "vitC",
+        50
+      ],
+      [
+        "junk_allergen",
+        1
+      ]
+    ],
+    "fun": 7
+  },
+  {
+    "type": "COMESTIBLE",
+    "id": "ed_rockstar_recovery_orange",
+    "name": "Rockstar Recovery Orange",
+    "weight": "485 g",
+    "color": "magenta",
+    "addiction_type": "caffeine",
+    "fatigue_mod": 16,
+    "stim": 5,
+    "container": "can_drink",
+    "comestible_type": "DRINK",
+    "spill_field": "fd_soda",
+    "symbol": "~",
+    "quench": 30,
+    "healthy": -2,
+    "addiction_potential": 2,
+    "calories": 20,
+    "description": "Non-carbonated orange Rockstar Recovery with electrolytes.  160mg of caffeine.",
+    "price": "2 USD 25 cent",
+    "price_postapoc": "75 cent",
+    "material": [
+      "junk"
+    ],
+    "primary_material": "water",
+    "volume": "473 ml",
+    "phase": "liquid",
+    "flags": [
+      "EATEN_COLD",
+      "NO_COOKING_BUFF"
+    ],
+    "vitamins": [
+      [
+        "vitC",
+        50
+      ],
+      [
+        "junk_allergen",
+        1
+      ]
+    ],
+    "fun": 8
+  },
+  {
+    "type": "COMESTIBLE",
+    "id": "ed_rockstar_boom_strawberry",
+    "name": "Rockstar Boom Whipped Strawberry",
+    "weight": "485 g",
+    "color": "magenta",
+    "addiction_type": "caffeine",
+    "fatigue_mod": 16,
+    "stim": 5,
+    "container": "can_drink",
+    "comestible_type": "DRINK",
+    "spill_field": "fd_soda",
+    "symbol": "~",
+    "quench": 30,
+    "healthy": -2,
+    "addiction_potential": 2,
+    "calories": 260,
+    "description": "Whipped strawberry Rockstar Boom.  160mg of caffeine.",
+    "price": "2 USD 25 cent",
+    "price_postapoc": "75 cent",
+    "material": [
+      "junk"
+    ],
+    "primary_material": "water",
+    "volume": "473 ml",
+    "phase": "liquid",
+    "flags": [
+      "EATEN_COLD",
+      "NO_COOKING_BUFF"
+    ],
+    "vitamins": [
+      [
+        "vitC",
+        50
+      ],
+      [
+        "junk_allergen",
+        1
+      ]
+    ],
+    "fun": 8
+  }
+]

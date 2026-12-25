@@ -1,0 +1,212 @@
+[
+  {
+    "type": "COMESTIBLE",
+    "id": "ed_sparkling_ice_caffeine",
+    "name": "Sparkling Ice +Caffeine",
+    "weight": "485 g",
+    "color": "magenta",
+    "addiction_type": "caffeine",
+    "fatigue_mod": 7,
+    "stim": 2,
+    "container": "can_drink",
+    "comestible_type": "DRINK",
+    "spill_field": "fd_soda",
+    "symbol": "~",
+    "quench": 30,
+    "healthy": 0,
+    "addiction_potential": 2,
+    "calories": 15,
+    "description": "Lightly caffeinated sparkling water.  70mg of caffeine.",
+    "price": "1 USD 75 cent",
+    "price_postapoc": "75 cent",
+    "material": [
+      "junk"
+    ],
+    "primary_material": "water",
+    "volume": "473 ml",
+    "phase": "liquid",
+    "flags": [
+      "EATEN_COLD",
+      "NO_COOKING_BUFF"
+    ],
+    "vitamins": [
+      [
+        "vitC",
+        50
+      ],
+      [
+        "junk_allergen",
+        1
+      ]
+    ],
+    "fun": 6
+  },
+  {
+    "type": "COMESTIBLE",
+    "id": "ed_sparkling_ice_caffeine_black_raspberry",
+    "name": "Sparkling Ice +Caffeine Black Raspberry",
+    "weight": "485 g",
+    "color": "magenta",
+    "addiction_type": "caffeine",
+    "fatigue_mod": 7,
+    "stim": 2,
+    "container": "can_drink",
+    "comestible_type": "DRINK",
+    "spill_field": "fd_soda",
+    "symbol": "~",
+    "quench": 30,
+    "healthy": 0,
+    "addiction_potential": 2,
+    "calories": 15,
+    "description": "Lightly caffeinated black raspberry sparkling water.  70mg of caffeine.",
+    "price": "1 USD 75 cent",
+    "price_postapoc": "75 cent",
+    "material": [
+      "junk"
+    ],
+    "primary_material": "water",
+    "volume": "473 ml",
+    "phase": "liquid",
+    "flags": [
+      "EATEN_COLD",
+      "NO_COOKING_BUFF"
+    ],
+    "vitamins": [
+      [
+        "vitC",
+        50
+      ],
+      [
+        "junk_allergen",
+        1
+      ]
+    ],
+    "fun": 6
+  },
+  {
+    "type": "COMESTIBLE",
+    "id": "ed_sparkling_ice_caffeine_blue_raspberry",
+    "name": "Sparkling Ice +Caffeine Blue Raspberry",
+    "weight": "485 g",
+    "color": "magenta",
+    "addiction_type": "caffeine",
+    "fatigue_mod": 7,
+    "stim": 2,
+    "container": "can_drink",
+    "comestible_type": "DRINK",
+    "spill_field": "fd_soda",
+    "symbol": "~",
+    "quench": 30,
+    "healthy": 0,
+    "addiction_potential": 2,
+    "calories": 15,
+    "description": "Lightly caffeinated blue raspberry sparkling water.  70mg of caffeine.",
+    "price": "1 USD 75 cent",
+    "price_postapoc": "75 cent",
+    "material": [
+      "junk"
+    ],
+    "primary_material": "water",
+    "volume": "473 ml",
+    "phase": "liquid",
+    "flags": [
+      "EATEN_COLD",
+      "NO_COOKING_BUFF"
+    ],
+    "vitamins": [
+      [
+        "vitC",
+        50
+      ],
+      [
+        "junk_allergen",
+        1
+      ]
+    ],
+    "fun": 6
+  },
+  {
+    "type": "COMESTIBLE",
+    "id": "ed_sparkling_ice_caffeine_cherry_vanilla",
+    "name": "Sparkling Ice +Caffeine Cherry Vanilla",
+    "weight": "485 g",
+    "color": "magenta",
+    "addiction_type": "caffeine",
+    "fatigue_mod": 7,
+    "stim": 2,
+    "container": "can_drink",
+    "comestible_type": "DRINK",
+    "spill_field": "fd_soda",
+    "symbol": "~",
+    "quench": 30,
+    "healthy": 0,
+    "addiction_potential": 2,
+    "calories": 15,
+    "description": "Lightly caffeinated cherry vanilla sparkling water.  70mg of caffeine.",
+    "price": "1 USD 75 cent",
+    "price_postapoc": "75 cent",
+    "material": [
+      "junk"
+    ],
+    "primary_material": "water",
+    "volume": "473 ml",
+    "phase": "liquid",
+    "flags": [
+      "EATEN_COLD",
+      "NO_COOKING_BUFF"
+    ],
+    "vitamins": [
+      [
+        "vitC",
+        50
+      ],
+      [
+        "junk_allergen",
+        1
+      ]
+    ],
+    "fun": 6
+  },
+  {
+    "type": "COMESTIBLE",
+    "id": "ed_sparkling_ice_caffeine_strawberry_citrus",
+    "name": "Sparkling Ice +Caffeine Strawberry Citrus",
+    "weight": "485 g",
+    "color": "magenta",
+    "addiction_type": "caffeine",
+    "fatigue_mod": 7,
+    "stim": 2,
+    "container": "can_drink",
+    "comestible_type": "DRINK",
+    "spill_field": "fd_soda",
+    "symbol": "~",
+    "quench": 30,
+    "healthy": 0,
+    "addiction_potential": 2,
+    "calories": 15,
+    "description": "Lightly caffeinated strawberry citrus sparkling water.  70mg of caffeine.",
+    "price": "1 USD 75 cent",
+    "price_postapoc": "75 cent",
+    "material": [
+      "junk"
+    ],
+    "primary_material": "water",
+    "volume": "473 ml",
+    "phase": "liquid",
+    "flags": [
+      "EATEN_COLD",
+      "NO_COOKING_BUFF"
+    ],
+    "vitamins": [
+      [
+        "vitC",
+        50
+      ],
+      [
+        "junk_allergen",
+        1
+      ]
+    ],
+    "fun": 6
+  }
+]

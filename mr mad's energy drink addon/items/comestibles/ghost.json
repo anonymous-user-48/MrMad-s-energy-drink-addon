@@ -1,0 +1,296 @@
+[
+  {
+    "type": "COMESTIBLE",
+    "id": "ed_ghost_blue_raspberry",
+    "name": "Ghost Energy Blue Raspberry",
+    "weight": "485 g",
+    "color": "magenta",
+    "addiction_type": "caffeine",
+    "fatigue_mod": 20,
+    "stim": 7,
+    "container": "can_drink",
+    "comestible_type": "DRINK",
+    "spill_field": "fd_soda",
+    "symbol": "~",
+    "quench": 30,
+    "healthy": -1,
+    "addiction_potential": 3,
+    "calories": 10,
+    "description": "Sour blue raspberry Ghost Energy.  200mg of caffeine.",
+    "price": "2 USD 75 cent",
+    "price_postapoc": "75 cent",
+    "material": [
+      "junk"
+    ],
+    "primary_material": "water",
+    "volume": "473 ml",
+    "phase": "liquid",
+    "flags": [
+      "EATEN_COLD",
+      "NO_COOKING_BUFF"
+    ],
+    "vitamins": [
+      [
+        "vitC",
+        50
+      ],
+      [
+        "junk_allergen",
+        1
+      ]
+    ],
+    "fun": 9
+  },
+  {
+    "type": "COMESTIBLE",
+    "id": "ed_ghost_swedish_fish",
+    "name": "Ghost Energy Swedish Fish",
+    "weight": "485 g",
+    "color": "magenta",
+    "addiction_type": "caffeine",
+    "fatigue_mod": 20,
+    "stim": 7,
+    "container": "can_drink",
+    "comestible_type": "DRINK",
+    "spill_field": "fd_soda",
+    "symbol": "~",
+    "quench": 30,
+    "healthy": -1,
+    "addiction_potential": 3,
+    "calories": 10,
+    "description": "Swedish Fish candy flavored Ghost Energy.  200mg of caffeine.",
+    "price": "2 USD 75 cent",
+    "price_postapoc": "75 cent",
+    "material": [
+      "junk"
+    ],
+    "primary_material": "water",
+    "volume": "473 ml",
+    "phase": "liquid",
+    "flags": [
+      "EATEN_COLD",
+      "NO_COOKING_BUFF"
+    ],
+    "vitamins": [
+      [
+        "vitC",
+        50
+      ],
+      [
+        "junk_allergen",
+        1
+      ]
+    ],
+    "fun": 9
+  },
+  {
+    "type": "COMESTIBLE",
+    "id": "ed_ghost_sour_patch_redberry",
+    "name": "Ghost Energy Sour Patch Redberry",
+    "weight": "485 g",
+    "color": "magenta",
+    "addiction_type": "caffeine",
+    "fatigue_mod": 20,
+    "stim": 7,
+    "container": "can_drink",
+    "comestible_type": "DRINK",
+    "spill_field": "fd_soda",
+    "symbol": "~",
+    "quench": 30,
+    "healthy": -1,
+    "addiction_potential": 3,
+    "calories": 10,
+    "description": "Sour Patch Kids redberry Ghost Energy.  200mg of caffeine.",
+    "price": "2 USD 75 cent",
+    "price_postapoc": "75 cent",
+    "material": [
+      "junk"
+    ],
+    "primary_material": "water",
+    "volume": "473 ml",
+    "phase": "liquid",
+    "flags": [
+      "EATEN_COLD",
+      "NO_COOKING_BUFF"
+    ],
+    "vitamins": [
+      [
+        "vitC",
+        50
+      ],
+      [
+        "junk_allergen",
+        1
+      ]
+    ],
+    "fun": 9
+  },
+  {
+    "type": "COMESTIBLE",
+    "id": "ed_ghost_warheads_watermelon",
+    "name": "Ghost Energy Warheads Sour Watermelon",
+    "weight": "485 g",
+    "color": "magenta",
+    "addiction_type": "caffeine",
+    "fatigue_mod": 20,
+    "stim": 7,
+    "container": "can_drink",
+    "comestible_type": "DRINK",
+    "spill_field": "fd_soda",
+    "symbol": "~",
+    "quench": 30,
+    "healthy": -1,
+    "addiction_potential": 3,
+    "calories": 10,
+    "description": "Warheads sour watermelon Ghost Energy.  200mg of caffeine.",
+    "price": "2 USD 75 cent",
+    "price_postapoc": "75 cent",
+    "material": [
+      "junk"
+    ],
+    "primary_material": "water",
+    "volume": "473 ml",
+    "phase": "liquid",
+    "flags": [
+      "EATEN_COLD",
+      "NO_COOKING_BUFF"
+    ],
+    "vitamins": [
+      [
+        "vitC",
+        50
+      ],
+      [
+        "junk_allergen",
+        1
+      ]
+    ],
+    "fun": 9
+  },
+  {
+    "type": "COMESTIBLE",
+    "id": "ed_ghost_orange_cream",
+    "name": "Ghost Energy Orange Cream",
+    "weight": "485 g",
+    "color": "magenta",
+    "addiction_type": "caffeine",
+    "fatigue_mod": 20,
+    "stim": 7,
+    "container": "can_drink",
+    "comestible_type": "DRINK",
+    "spill_field": "fd_soda",
+    "symbol": "~",
+    "quench": 30,
+    "healthy": -1,
+    "addiction_potential": 3,
+    "calories": 10,
+    "description": "Orange cream Ghost Energy.  200mg of caffeine.",
+    "price": "2 USD 75 cent",
+    "price_postapoc": "75 cent",
+    "material": [
+      "junk"
+    ],
+    "primary_material": "water",
+    "volume": "473 ml",
+    "phase": "liquid",
+    "flags": [
+      "EATEN_COLD",
+      "NO_COOKING_BUFF"
+    ],
+    "vitamins": [
+      [
+        "vitC",
+        50
+      ],
+      [
+        "junk_allergen",
+        1
+      ]
+    ],
+    "fun": 9
+  },
+  {
+    "type": "COMESTIBLE",
+    "id": "ed_ghost_welchs_grape",
+    "name": "Ghost Energy Welch's Grape",
+    "weight": "485 g",
+    "color": "magenta",
+    "addiction_type": "caffeine",
+    "fatigue_mod": 20,
+    "stim": 7,
+    "container": "can_drink",
+    "comestible_type": "DRINK",
+    "spill_field": "fd_soda",
+    "symbol": "~",
+    "quench": 30,
+    "healthy": -1,
+    "addiction_potential": 3,
+    "calories": 10,
+    "description": "Welch's grape juice Ghost Energy.  200mg of caffeine.",
+    "price": "2 USD 75 cent",
+    "price_postapoc": "75 cent",
+    "material": [
+      "junk"
+    ],
+    "primary_material": "water",
+    "volume": "473 ml",
+    "phase": "liquid",
+    "flags": [
+      "EATEN_COLD",
+      "NO_COOKING_BUFF"
+    ],
+    "vitamins": [
+      [
+        "vitC",
+        50
+      ],
+      [
+        "junk_allergen",
+        1
+      ]
+    ],
+    "fun": 9
+  },
+  {
+    "type": "COMESTIBLE",
+    "id": "ed_ghost_strawbango",
+    "name": "Ghost Energy Strawbango",
+    "weight": "485 g",
+    "color": "magenta",
+    "addiction_type": "caffeine",
+    "fatigue_mod": 20,
+    "stim": 7,
+    "container": "can_drink",
+    "comestible_type": "DRINK",
+    "spill_field": "fd_soda",
+    "symbol": "~",
+    "quench": 30,
+    "healthy": -1,
+    "addiction_potential": 3,
+    "calories": 10,
+    "description": "Strawberry mango Ghost Energy.  200mg of caffeine.",
+    "price": "2 USD 75 cent",
+    "price_postapoc": "75 cent",
+    "material": [
+      "junk"
+    ],
+    "primary_material": "water",
+    "volume": "473 ml",
+    "phase": "liquid",
+    "flags": [
+      "EATEN_COLD",
+      "NO_COOKING_BUFF"
+    ],
+    "vitamins": [
+      [
+        "vitC",
+        50
+      ],
+      [
+        "junk_allergen",
+        1
+      ]
+    ],
+    "fun": 9
+  }
+]

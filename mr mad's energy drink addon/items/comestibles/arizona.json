@@ -1,0 +1,128 @@
+[
+  {
+    "type": "COMESTIBLE",
+    "id": "ed_arizona_energy",
+    "name": "AriZona Energy Herbal Tonic",
+    "weight": "590 g",
+    "color": "magenta",
+    "addiction_type": "caffeine",
+    "fatigue_mod": 10,
+    "stim": 3,
+    "container": "can_drink",
+    "comestible_type": "DRINK",
+    "spill_field": "fd_soda",
+    "symbol": "~",
+    "quench": 36,
+    "healthy": -1,
+    "addiction_potential": 2,
+    "calories": 240,
+    "description": "Big tall can of AriZona herbal energy tonic.  100mg of caffeine.",
+    "price": "1 USD 50 cent",
+    "price_postapoc": "75 cent",
+    "material": [
+      "junk"
+    ],
+    "primary_material": "water",
+    "volume": "578 ml",
+    "phase": "liquid",
+    "flags": [
+      "EATEN_COLD",
+      "NO_COOKING_BUFF"
+    ],
+    "vitamins": [
+      [
+        "vitC",
+        50
+      ],
+      [
+        "junk_allergen",
+        1
+      ]
+    ],
+    "fun": 7
+  },
+  {
+    "type": "COMESTIBLE",
+    "id": "ed_arizona_rx_energy",
+    "name": "AriZona Rx Energy Herbal Tonic",
+    "weight": "590 g",
+    "color": "magenta",
+    "addiction_type": "caffeine",
+    "fatigue_mod": 10,
+    "stim": 3,
+    "container": "can_drink",
+    "comestible_type": "DRINK",
+    "spill_field": "fd_soda",
+    "symbol": "~",
+    "quench": 36,
+    "healthy": -1,
+    "addiction_potential": 2,
+    "calories": 240,
+    "description": "Big tall can of AriZona Rx herbal energy tonic.  100mg of caffeine.",
+    "price": "1 USD 50 cent",
+    "price_postapoc": "75 cent",
+    "material": [
+      "junk"
+    ],
+    "primary_material": "water",
+    "volume": "578 ml",
+    "phase": "liquid",
+    "flags": [
+      "EATEN_COLD",
+      "NO_COOKING_BUFF"
+    ],
+    "vitamins": [
+      [
+        "vitC",
+        50
+      ],
+      [
+        "junk_allergen",
+        1
+      ]
+    ],
+    "fun": 7
+  },
+  {
+    "type": "COMESTIBLE",
+    "id": "ed_arizona_watermelon_energy",
+    "name": "AriZona Watermelon Energy",
+    "weight": "590 g",
+    "color": "magenta",
+    "addiction_type": "caffeine",
+    "fatigue_mod": 10,
+    "stim": 3,
+    "container": "can_drink",
+    "comestible_type": "DRINK",
+    "spill_field": "fd_soda",
+    "symbol": "~",
+    "quench": 36,
+    "healthy": -1,
+    "addiction_potential": 2,
+    "calories": 240,
+    "description": "Big tall can of watermelon AriZona energy.  100mg of caffeine.",
+    "price": "1 USD 50 cent",
+    "price_postapoc": "75 cent",
+    "material": [
+      "junk"
+    ],
+    "primary_material": "water",
+    "volume": "578 ml",
+    "phase": "liquid",
+    "flags": [
+      "EATEN_COLD",
+      "NO_COOKING_BUFF"
+    ],
+    "vitamins": [
+      [
+        "vitC",
+        50
+      ],
+      [
+        "junk_allergen",
+        1
+      ]
+    ],
+    "fun": 7
+  }
+]

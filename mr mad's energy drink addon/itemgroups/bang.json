@@ -1,0 +1,277 @@
+[
+  {
+    "type": "item_group",
+    "id": "fridgesnacks",
+    "subtype": "distribution",
+    "items": [
+      {
+        "item": "ed_bang_rainbow_unicorn",
+        "prob": 2
+      },
+      {
+        "item": "ed_bang_purple_haze",
+        "prob": 1
+      },
+      {
+        "item": "ed_bang_cotton_candy",
+        "prob": 1
+      },
+      {
+        "item": "ed_bang_cherry_blade_lemonade",
+        "prob": 1
+      },
+      {
+        "item": "ed_bang_star_blast",
+        "prob": 1
+      },
+      {
+        "item": "ed_bang_sour_heads",
+        "prob": 1
+      },
+      {
+        "item": "ed_bang_birthday_cake_bash",
+        "prob": 1
+      }
+    ]
+  },
+  {
+    "type": "item_group",
+    "id": "vending_drink_items",
+    "items": [
+      {
+        "item": "ed_bang_rainbow_unicorn",
+        "prob": 2
+      },
+      {
+        "item": "ed_bang_purple_haze",
+        "prob": 1
+      },
+      {
+        "item": "ed_bang_cotton_candy",
+        "prob": 1
+      },
+      {
+        "item": "ed_bang_cherry_blade_lemonade",
+        "prob": 1
+      },
+      {
+        "item": "ed_bang_star_blast",
+        "prob": 1
+      },
+      {
+        "item": "ed_bang_sour_heads",
+        "prob": 1
+      },
+      {
+        "item": "ed_bang_birthday_cake_bash",
+        "prob": 1
+      }
+    ]
+  },
+  {
+    "type": "item_group",
+    "id": "groce_softdrink",
+    "subtype": "distribution",
+    "items": [
+      {
+        "item": "ed_bang_rainbow_unicorn",
+        "prob": 2
+      },
+      {
+        "item": "ed_bang_purple_haze",
+        "prob": 1
+      },
+      {
+        "item": "ed_bang_cotton_candy",
+        "prob": 1
+      },
+      {
+        "item": "ed_bang_cherry_blade_lemonade",
+        "prob": 1
+      },
+      {
+        "item": "ed_bang_star_blast",
+        "prob": 1
+      },
+      {
+        "item": "ed_bang_sour_heads",
+        "prob": 1
+      },
+      {
+        "item": "ed_bang_birthday_cake_bash",
+        "prob": 1
+      }
+    ]
+  },
+  {
+    "type": "item_group",
+    "id": "pizza_soda",
+    "items": [
+      {
+        "item": "ed_bang_rainbow_unicorn",
+        "prob": 2
+      },
+      {
+        "item": "ed_bang_purple_haze",
+        "prob": 1
+      },
+      {
+        "item": "ed_bang_cotton_candy",
+        "prob": 1
+      },
+      {
+        "item": "ed_bang_cherry_blade_lemonade",
+        "prob": 1
+      },
+      {
+        "item": "ed_bang_star_blast",
+        "prob": 1
+      },
+      {
+        "item": "ed_bang_sour_heads",
+        "prob": 1
+      },
+      {
+        "item": "ed_bang_birthday_cake_bash",
+        "prob": 1
+      }
+    ]
+  },
+  {
+    "type": "item_group",
+    "id": "npc_hacker",
+    "items": [
+      {
+        "item": "ed_bang_rainbow_unicorn",
+        "prob": 2
+      },
+      {
+        "item": "ed_bang_purple_haze",
+        "prob": 1
+      },
+      {
+        "item": "ed_bang_cotton_candy",
+        "prob": 1
+      },
+      {
+        "item": "ed_bang_cherry_blade_lemonade",
+        "prob": 1
+      },
+      {
+        "item": "ed_bang_star_blast",
+        "prob": 1
+      },
+      {
+        "item": "ed_bang_sour_heads",
+        "prob": 1
+      },
+      {
+        "item": "ed_bang_birthday_cake_bash",
+        "prob": 1
+      }
+    ]
+  },
+  {
+    "type": "item_group",
+    "id": "football_items",
+    "items": [
+      {
+        "item": "ed_bang_rainbow_unicorn",
+        "prob": 2
+      },
+      {
+        "item": "ed_bang_purple_haze",
+        "prob": 1
+      },
+      {
+        "item": "ed_bang_cotton_candy",
+        "prob": 1
+      },
+      {
+        "item": "ed_bang_cherry_blade_lemonade",
+        "prob": 1
+      },
+      {
+        "item": "ed_bang_star_blast",
+        "prob": 1
+      },
+      {
+        "item": "ed_bang_sour_heads",
+        "prob": 1
+      },
+      {
+        "item": "ed_bang_birthday_cake_bash",
+        "prob": 1
+      }
+    ]
+  },
+  {
+    "type": "item_group",
+    "id": "npc_misc",
+    "items": [
+      {
+        "item": "ed_bang_rainbow_unicorn",
+        "prob": 2
+      },
+      {
+        "item": "ed_bang_purple_haze",
+        "prob": 1
+      },
+      {
+        "item": "ed_bang_cotton_candy",
+        "prob": 1
+      },
+      {
+        "item": "ed_bang_cherry_blade_lemonade",
+        "prob": 1
+      },
+      {
+        "item": "ed_bang_star_blast",
+        "prob": 1
+      },
+      {
+        "item": "ed_bang_sour_heads",
+        "prob": 1
+      },
+      {
+        "item": "ed_bang_birthday_cake_bash",
+        "prob": 1
+      }
+    ]
+  },
+  {
+    "type": "item_group",
+    "id": "NC_HACKER_misc",
+    "subtype": "distribution",
+    "items": [
+      {
+        "item": "ed_bang_rainbow_unicorn",
+        "prob": 2
+      },
+      {
+        "item": "ed_bang_purple_haze",
+        "prob": 1
+      },
+      {
+        "item": "ed_bang_cotton_candy",
+        "prob": 1
+      },
+      {
+        "item": "ed_bang_cherry_blade_lemonade",
+        "prob": 1
+      },
+      {
+        "item": "ed_bang_star_blast",
+        "prob": 1
+      },
+      {
+        "item": "ed_bang_sour_heads",
+        "prob": 1
+      },
+      {
+        "item": "ed_bang_birthday_cake_bash",
+        "prob": 1
+      }
+    ]
+  }
+]

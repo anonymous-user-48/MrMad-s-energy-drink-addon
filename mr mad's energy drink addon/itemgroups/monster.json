@@ -1,0 +1,597 @@
+[
+  {
+    "type": "item_group",
+    "id": "fridgesnacks",
+    "subtype": "distribution",
+    "items": [
+      {
+        "item": "ed_monster_original",
+        "prob": 2
+      },
+      {
+        "item": "ed_monster_ultra_white",
+        "prob": 1
+      },
+      {
+        "item": "ed_monster_pipeline_punch",
+        "prob": 1
+      },
+      {
+        "item": "ed_monster_rehab_tea",
+        "prob": 1
+      },
+      {
+        "item": "ed_java_monster_mean_bean",
+        "prob": 1
+      },
+      {
+        "item": "ed_monster_ultra_sunrise",
+        "prob": 1
+      },
+      {
+        "item": "ed_monster_ultra_fiesta_mango",
+        "prob": 1
+      },
+      {
+        "item": "ed_monster_ultra_peachy_keen",
+        "prob": 1
+      },
+      {
+        "item": "ed_monster_ultra_strawberry_dreams",
+        "prob": 1
+      },
+      {
+        "item": "ed_monster_mango_loco",
+        "prob": 1
+      },
+      {
+        "item": "ed_monster_pacific_punch",
+        "prob": 1
+      },
+      {
+        "item": "ed_monster_aussie_lemonade",
+        "prob": 1
+      },
+      {
+        "item": "ed_monster_rehab_peach_tea",
+        "prob": 1
+      },
+      {
+        "item": "ed_java_monster_loca_moca",
+        "prob": 1
+      },
+      {
+        "item": "ed_java_monster_irish_blend",
+        "prob": 1
+      },
+      {
+        "item": "ed_monster_assault",
+        "prob": 1
+      },
+      {
+        "item": "ed_monster_lo_carb",
+        "prob": 1
+      }
+    ]
+  },
+  {
+    "type": "item_group",
+    "id": "vending_drink_items",
+    "items": [
+      {
+        "item": "ed_monster_original",
+        "prob": 2
+      },
+      {
+        "item": "ed_monster_ultra_white",
+        "prob": 1
+      },
+      {
+        "item": "ed_monster_pipeline_punch",
+        "prob": 1
+      },
+      {
+        "item": "ed_monster_rehab_tea",
+        "prob": 1
+      },
+      {
+        "item": "ed_java_monster_mean_bean",
+        "prob": 1
+      },
+      {
+        "item": "ed_monster_ultra_sunrise",
+        "prob": 1
+      },
+      {
+        "item": "ed_monster_ultra_fiesta_mango",
+        "prob": 1
+      },
+      {
+        "item": "ed_monster_ultra_peachy_keen",
+        "prob": 1
+      },
+      {
+        "item": "ed_monster_ultra_strawberry_dreams",
+        "prob": 1
+      },
+      {
+        "item": "ed_monster_mango_loco",
+        "prob": 1
+      },
+      {
+        "item": "ed_monster_pacific_punch",
+        "prob": 1
+      },
+      {
+        "item": "ed_monster_aussie_lemonade",
+        "prob": 1
+      },
+      {
+        "item": "ed_monster_rehab_peach_tea",
+        "prob": 1
+      },
+      {
+        "item": "ed_java_monster_loca_moca",
+        "prob": 1
+      },
+      {
+        "item": "ed_java_monster_irish_blend",
+        "prob": 1
+      },
+      {
+        "item": "ed_monster_assault",
+        "prob": 1
+      },
+      {
+        "item": "ed_monster_lo_carb",
+        "prob": 1
+      }
+    ]
+  },
+  {
+    "type": "item_group",
+    "id": "groce_softdrink",
+    "subtype": "distribution",
+    "items": [
+      {
+        "item": "ed_monster_original",
+        "prob": 2
+      },
+      {
+        "item": "ed_monster_ultra_white",
+        "prob": 1
+      },
+      {
+        "item": "ed_monster_pipeline_punch",
+        "prob": 1
+      },
+      {
+        "item": "ed_monster_rehab_tea",
+        "prob": 1
+      },
+      {
+        "item": "ed_java_monster_mean_bean",
+        "prob": 1
+      },
+      {
+        "item": "ed_monster_ultra_sunrise",
+        "prob": 1
+      },
+      {
+        "item": "ed_monster_ultra_fiesta_mango",
+        "prob": 1
+      },
+      {
+        "item": "ed_monster_ultra_peachy_keen",
+        "prob": 1
+      },
+      {
+        "item": "ed_monster_ultra_strawberry_dreams",
+        "prob": 1
+      },
+      {
+        "item": "ed_monster_mango_loco",
+        "prob": 1
+      },
+      {
+        "item": "ed_monster_pacific_punch",
+        "prob": 1
+      },
+      {
+        "item": "ed_monster_aussie_lemonade",
+        "prob": 1
+      },
+      {
+        "item": "ed_monster_rehab_peach_tea",
+        "prob": 1
+      },
+      {
+        "item": "ed_java_monster_loca_moca",
+        "prob": 1
+      },
+      {
+        "item": "ed_java_monster_irish_blend",
+        "prob": 1
+      },
+      {
+        "item": "ed_monster_assault",
+        "prob": 1
+      },
+      {
+        "item": "ed_monster_lo_carb",
+        "prob": 1
+      }
+    ]
+  },
+  {
+    "type": "item_group",
+    "id": "pizza_soda",
+    "items": [
+      {
+        "item": "ed_monster_original",
+        "prob": 2
+      },
+      {
+        "item": "ed_monster_ultra_white",
+        "prob": 1
+      },
+      {
+        "item": "ed_monster_pipeline_punch",
+        "prob": 1
+      },
+      {
+        "item": "ed_monster_rehab_tea",
+        "prob": 1
+      },
+      {
+        "item": "ed_java_monster_mean_bean",
+        "prob": 1
+      },
+      {
+        "item": "ed_monster_ultra_sunrise",
+        "prob": 1
+      },
+      {
+        "item": "ed_monster_ultra_fiesta_mango",
+        "prob": 1
+      },
+      {
+        "item": "ed_monster_ultra_peachy_keen",
+        "prob": 1
+      },
+      {
+        "item": "ed_monster_ultra_strawberry_dreams",
+        "prob": 1
+      },
+      {
+        "item": "ed_monster_mango_loco",
+        "prob": 1
+      },
+      {
+        "item": "ed_monster_pacific_punch",
+        "prob": 1
+      },
+      {
+        "item": "ed_monster_aussie_lemonade",
+        "prob": 1
+      },
+      {
+        "item": "ed_monster_rehab_peach_tea",
+        "prob": 1
+      },
+      {
+        "item": "ed_java_monster_loca_moca",
+        "prob": 1
+      },
+      {
+        "item": "ed_java_monster_irish_blend",
+        "prob": 1
+      },
+      {
+        "item": "ed_monster_assault",
+        "prob": 1
+      },
+      {
+        "item": "ed_monster_lo_carb",
+        "prob": 1
+      }
+    ]
+  },
+  {
+    "type": "item_group",
+    "id": "npc_hacker",
+    "items": [
+      {
+        "item": "ed_monster_original",
+        "prob": 2
+      },
+      {
+        "item": "ed_monster_ultra_white",
+        "prob": 1
+      },
+      {
+        "item": "ed_monster_pipeline_punch",
+        "prob": 1
+      },
+      {
+        "item": "ed_monster_rehab_tea",
+        "prob": 1
+      },
+      {
+        "item": "ed_java_monster_mean_bean",
+        "prob": 1
+      },
+      {
+        "item": "ed_monster_ultra_sunrise",
+        "prob": 1
+      },
+      {
+        "item": "ed_monster_ultra_fiesta_mango",
+        "prob": 1
+      },
+      {
+        "item": "ed_monster_ultra_peachy_keen",
+        "prob": 1
+      },
+      {
+        "item": "ed_monster_ultra_strawberry_dreams",
+        "prob": 1
+      },
+      {
+        "item": "ed_monster_mango_loco",
+        "prob": 1
+      },
+      {
+        "item": "ed_monster_pacific_punch",
+        "prob": 1
+      },
+      {
+        "item": "ed_monster_aussie_lemonade",
+        "prob": 1
+      },
+      {
+        "item": "ed_monster_rehab_peach_tea",
+        "prob": 1
+      },
+      {
+        "item": "ed_java_monster_loca_moca",
+        "prob": 1
+      },
+      {
+        "item": "ed_java_monster_irish_blend",
+        "prob": 1
+      },
+      {
+        "item": "ed_monster_assault",
+        "prob": 1
+      },
+      {
+        "item": "ed_monster_lo_carb",
+        "prob": 1
+      }
+    ]
+  },
+  {
+    "type": "item_group",
+    "id": "football_items",
+    "items": [
+      {
+        "item": "ed_monster_original",
+        "prob": 2
+      },
+      {
+        "item": "ed_monster_ultra_white",
+        "prob": 1
+      },
+      {
+        "item": "ed_monster_pipeline_punch",
+        "prob": 1
+      },
+      {
+        "item": "ed_monster_rehab_tea",
+        "prob": 1
+      },
+      {
+        "item": "ed_java_monster_mean_bean",
+        "prob": 1
+      },
+      {
+        "item": "ed_monster_ultra_sunrise",
+        "prob": 1
+      },
+      {
+        "item": "ed_monster_ultra_fiesta_mango",
+        "prob": 1
+      },
+      {
+        "item": "ed_monster_ultra_peachy_keen",
+        "prob": 1
+      },
+      {
+        "item": "ed_monster_ultra_strawberry_dreams",
+        "prob": 1
+      },
+      {
+        "item": "ed_monster_mango_loco",
+        "prob": 1
+      },
+      {
+        "item": "ed_monster_pacific_punch",
+        "prob": 1
+      },
+      {
+        "item": "ed_monster_aussie_lemonade",
+        "prob": 1
+      },
+      {
+        "item": "ed_monster_rehab_peach_tea",
+        "prob": 1
+      },
+      {
+        "item": "ed_java_monster_loca_moca",
+        "prob": 1
+      },
+      {
+        "item": "ed_java_monster_irish_blend",
+        "prob": 1
+      },
+      {
+        "item": "ed_monster_assault",
+        "prob": 1
+      },
+      {
+        "item": "ed_monster_lo_carb",
+        "prob": 1
+      }
+    ]
+  },
+  {
+    "type": "item_group",
+    "id": "npc_misc",
+    "items": [
+      {
+        "item": "ed_monster_original",
+        "prob": 2
+      },
+      {
+        "item": "ed_monster_ultra_white",
+        "prob": 1
+      },
+      {
+        "item": "ed_monster_pipeline_punch",
+        "prob": 1
+      },
+      {
+        "item": "ed_monster_rehab_tea",
+        "prob": 1
+      },
+      {
+        "item": "ed_java_monster_mean_bean",
+        "prob": 1
+      },
+      {
+        "item": "ed_monster_ultra_sunrise",
+        "prob": 1
+      },
+      {
+        "item": "ed_monster_ultra_fiesta_mango",
+        "prob": 1
+      },
+      {
+        "item": "ed_monster_ultra_peachy_keen",
+        "prob": 1
+      },
+      {
+        "item": "ed_monster_ultra_strawberry_dreams",
+        "prob": 1
+      },
+      {
+        "item": "ed_monster_mango_loco",
+        "prob": 1
+      },
+      {
+        "item": "ed_monster_pacific_punch",
+        "prob": 1
+      },
+      {
+        "item": "ed_monster_aussie_lemonade",
+        "prob": 1
+      },
+      {
+        "item": "ed_monster_rehab_peach_tea",
+        "prob": 1
+      },
+      {
+        "item": "ed_java_monster_loca_moca",
+        "prob": 1
+      },
+      {
+        "item": "ed_java_monster_irish_blend",
+        "prob": 1
+      },
+      {
+        "item": "ed_monster_assault",
+        "prob": 1
+      },
+      {
+        "item": "ed_monster_lo_carb",
+        "prob": 1
+      }
+    ]
+  },
+  {
+    "type": "item_group",
+    "id": "NC_HACKER_misc",
+    "subtype": "distribution",
+    "items": [
+      {
+        "item": "ed_monster_original",
+        "prob": 2
+      },
+      {
+        "item": "ed_monster_ultra_white",
+        "prob": 1
+      },
+      {
+        "item": "ed_monster_pipeline_punch",
+        "prob": 1
+      },
+      {
+        "item": "ed_monster_rehab_tea",
+        "prob": 1
+      },
+      {
+        "item": "ed_java_monster_mean_bean",
+        "prob": 1
+      },
+      {
+        "item": "ed_monster_ultra_sunrise",
+        "prob": 1
+      },
+      {
+        "item": "ed_monster_ultra_fiesta_mango",
+        "prob": 1
+      },
+      {
+        "item": "ed_monster_ultra_peachy_keen",
+        "prob": 1
+      },
+      {
+        "item": "ed_monster_ultra_strawberry_dreams",
+        "prob": 1
+      },
+      {
+        "item": "ed_monster_mango_loco",
+        "prob": 1
+      },
+      {
+        "item": "ed_monster_pacific_punch",
+        "prob": 1
+      },
+      {
+        "item": "ed_monster_aussie_lemonade",
+        "prob": 1
+      },
+      {
+        "item": "ed_monster_rehab_peach_tea",
+        "prob": 1
+      },
+      {
+        "item": "ed_java_monster_loca_moca",
+        "prob": 1
+      },
+      {
+        "item": "ed_java_monster_irish_blend",
+        "prob": 1
+      },
+      {
+        "item": "ed_monster_assault",
+        "prob": 1
+      },
+      {
+        "item": "ed_monster_lo_carb",
+        "prob": 1
+      }
+    ]
+  }
+]

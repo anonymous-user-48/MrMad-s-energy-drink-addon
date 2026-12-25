@@ -1,0 +1,170 @@
+[
+  {
+    "type": "COMESTIBLE",
+    "id": "ed_guayaki_yerba_mate",
+    "name": "Guayaki Yerba Mate",
+    "weight": "470 g",
+    "color": "magenta",
+    "addiction_type": "caffeine",
+    "fatigue_mod": 15,
+    "stim": 5,
+    "container": "can_drink",
+    "comestible_type": "DRINK",
+    "spill_field": "fd_soda",
+    "symbol": "~",
+    "quench": 29,
+    "healthy": 1,
+    "addiction_potential": 2,
+    "calories": 120,
+    "description": "Organic yerba mate tea, naturally caffeinated.  150mg of caffeine.",
+    "price": "3 USD",
+    "price_postapoc": "75 cent",
+    "material": [
+      "junk"
+    ],
+    "primary_material": "water",
+    "volume": "458 ml",
+    "phase": "liquid",
+    "flags": [
+      "EATEN_COLD",
+      "NO_COOKING_BUFF"
+    ],
+    "vitamins": [
+      [
+        "vitC",
+        50
+      ],
+      [
+        "junk_allergen",
+        1
+      ]
+    ],
+    "fun": 7
+  },
+  {
+    "type": "COMESTIBLE",
+    "id": "ed_guayaki_revel_berry",
+    "name": "Guayaki Yerba Mate Revel Berry",
+    "weight": "470 g",
+    "color": "magenta",
+    "addiction_type": "caffeine",
+    "fatigue_mod": 15,
+    "stim": 5,
+    "container": "can_drink",
+    "comestible_type": "DRINK",
+    "spill_field": "fd_soda",
+    "symbol": "~",
+    "quench": 29,
+    "healthy": 1,
+    "addiction_potential": 2,
+    "calories": 120,
+    "description": "Berry organic yerba mate tea, naturally caffeinated.  150mg of caffeine.",
+    "price": "3 USD",
+    "price_postapoc": "75 cent",
+    "material": [
+      "junk"
+    ],
+    "primary_material": "water",
+    "volume": "458 ml",
+    "phase": "liquid",
+    "flags": [
+      "EATEN_COLD",
+      "NO_COOKING_BUFF"
+    ],
+    "vitamins": [
+      [
+        "vitC",
+        50
+      ],
+      [
+        "junk_allergen",
+        1
+      ]
+    ],
+    "fun": 7
+  },
+  {
+    "type": "COMESTIBLE",
+    "id": "ed_guayaki_enlighten_mint",
+    "name": "Guayaki Yerba Mate Enlighten Mint",
+    "weight": "470 g",
+    "color": "magenta",
+    "addiction_type": "caffeine",
+    "fatigue_mod": 15,
+    "stim": 5,
+    "container": "can_drink",
+    "comestible_type": "DRINK",
+    "spill_field": "fd_soda",
+    "symbol": "~",
+    "quench": 29,
+    "healthy": 1,
+    "addiction_potential": 2,
+    "calories": 120,
+    "description": "Mint organic yerba mate tea, naturally caffeinated.  150mg of caffeine.",
+    "price": "3 USD",
+    "price_postapoc": "75 cent",
+    "material": [
+      "junk"
+    ],
+    "primary_material": "water",
+    "volume": "458 ml",
+    "phase": "liquid",
+    "flags": [
+      "EATEN_COLD",
+      "NO_COOKING_BUFF"
+    ],
+    "vitamins": [
+      [
+        "vitC",
+        50
+      ],
+      [
+        "junk_allergen",
+        1
+      ]
+    ],
+    "fun": 7
+  },
+  {
+    "type": "COMESTIBLE",
+    "id": "ed_guayaki_bluephoria",
+    "name": "Guayaki Yerba Mate Bluephoria",
+    "weight": "470 g",
+    "color": "magenta",
+    "addiction_type": "caffeine",
+    "fatigue_mod": 15,
+    "stim": 5,
+    "container": "can_drink",
+    "comestible_type": "DRINK",
+    "spill_field": "fd_soda",
+    "symbol": "~",
+    "quench": 29,
+    "healthy": 1,
+    "addiction_potential": 2,
+    "calories": 120,
+    "description": "Blueberry organic yerba mate tea, naturally caffeinated.  150mg of caffeine.",
+    "price": "3 USD",
+    "price_postapoc": "75 cent",
+    "material": [
+      "junk"
+    ],
+    "primary_material": "water",
+    "volume": "458 ml",
+    "phase": "liquid",
+    "flags": [
+      "EATEN_COLD",
+      "NO_COOKING_BUFF"
+    ],
+    "vitamins": [
+      [
+        "vitC",
+        50
+      ],
+      [
+        "junk_allergen",
+        1
+      ]
+    ],
+    "fun": 7
+  }
+]

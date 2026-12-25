@@ -1,0 +1,170 @@
+[
+  {
+    "type": "COMESTIBLE",
+    "id": "ed_five_hour_energy_extra",
+    "name": "5-Hour Energy Extra Strength",
+    "weight": "69 g",
+    "color": "magenta",
+    "addiction_type": "caffeine",
+    "fatigue_mod": 23,
+    "stim": 8,
+    "container": "can_drink",
+    "comestible_type": "DRINK",
+    "spill_field": "fd_soda",
+    "symbol": "~",
+    "quench": 5,
+    "healthy": -2,
+    "addiction_potential": 3,
+    "calories": 0,
+    "description": "A tiny berry energy shot with a huge caffeine dose.  230mg of caffeine.",
+    "price": "3 USD 50 cent",
+    "price_postapoc": "75 cent",
+    "material": [
+      "junk"
+    ],
+    "primary_material": "water",
+    "volume": "57 ml",
+    "phase": "liquid",
+    "flags": [
+      "EATEN_COLD",
+      "NO_COOKING_BUFF"
+    ],
+    "vitamins": [
+      [
+        "vitC",
+        50
+      ],
+      [
+        "junk_allergen",
+        1
+      ]
+    ],
+    "fun": 3
+  },
+  {
+    "type": "COMESTIBLE",
+    "id": "ed_five_hour_energy_grape_extra",
+    "name": "5-Hour Energy Extra Strength Grape",
+    "weight": "69 g",
+    "color": "magenta",
+    "addiction_type": "caffeine",
+    "fatigue_mod": 23,
+    "stim": 8,
+    "container": "can_drink",
+    "comestible_type": "DRINK",
+    "spill_field": "fd_soda",
+    "symbol": "~",
+    "quench": 5,
+    "healthy": -2,
+    "addiction_potential": 3,
+    "calories": 0,
+    "description": "A tiny grape energy shot with a huge caffeine dose.  230mg of caffeine.",
+    "price": "3 USD 50 cent",
+    "price_postapoc": "75 cent",
+    "material": [
+      "junk"
+    ],
+    "primary_material": "water",
+    "volume": "57 ml",
+    "phase": "liquid",
+    "flags": [
+      "EATEN_COLD",
+      "NO_COOKING_BUFF"
+    ],
+    "vitamins": [
+      [
+        "vitC",
+        50
+      ],
+      [
+        "junk_allergen",
+        1
+      ]
+    ],
+    "fun": 3
+  },
+  {
+    "type": "COMESTIBLE",
+    "id": "ed_five_hour_energy_peach_mango_extra",
+    "name": "5-Hour Energy Extra Strength Peach Mango",
+    "weight": "69 g",
+    "color": "magenta",
+    "addiction_type": "caffeine",
+    "fatigue_mod": 23,
+    "stim": 8,
+    "container": "can_drink",
+    "comestible_type": "DRINK",
+    "spill_field": "fd_soda",
+    "symbol": "~",
+    "quench": 5,
+    "healthy": -2,
+    "addiction_potential": 3,
+    "calories": 0,
+    "description": "A tiny peach mango energy shot with a huge caffeine dose.  230mg of caffeine.",
+    "price": "3 USD 50 cent",
+    "price_postapoc": "75 cent",
+    "material": [
+      "junk"
+    ],
+    "primary_material": "water",
+    "volume": "57 ml",
+    "phase": "liquid",
+    "flags": [
+      "EATEN_COLD",
+      "NO_COOKING_BUFF"
+    ],
+    "vitamins": [
+      [
+        "vitC",
+        50
+      ],
+      [
+        "junk_allergen",
+        1
+      ]
+    ],
+    "fun": 3
+  },
+  {
+    "type": "COMESTIBLE",
+    "id": "ed_five_hour_energy_berry",
+    "name": "5-Hour Energy Berry",
+    "weight": "69 g",
+    "color": "magenta",
+    "addiction_type": "caffeine",
+    "fatigue_mod": 20,
+    "stim": 7,
+    "container": "can_drink",
+    "comestible_type": "DRINK",
+    "spill_field": "fd_soda",
+    "symbol": "~",
+    "quench": 5,
+    "healthy": -2,
+    "addiction_potential": 3,
+    "calories": 0,
+    "description": "A tiny berry energy shot.  200mg of caffeine.",
+    "price": "3 USD 50 cent",
+    "price_postapoc": "75 cent",
+    "material": [
+      "junk"
+    ],
+    "primary_material": "water",
+    "volume": "57 ml",
+    "phase": "liquid",
+    "flags": [
+      "EATEN_COLD",
+      "NO_COOKING_BUFF"
+    ],
+    "vitamins": [
+      [
+        "vitC",
+        50
+      ],
+      [
+        "junk_allergen",
+        1
+      ]
+    ],
+    "fun": 3
+  }
+]

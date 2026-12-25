@@ -1,0 +1,338 @@
+[
+  {
+    "type": "COMESTIBLE",
+    "id": "ed_red_bull_original",
+    "name": "Red Bull",
+    "weight": "262 g",
+    "color": "magenta",
+    "addiction_type": "caffeine",
+    "fatigue_mod": 8,
+    "stim": 3,
+    "container": "can_drink",
+    "comestible_type": "DRINK",
+    "spill_field": "fd_soda",
+    "symbol": "~",
+    "quench": 16,
+    "healthy": -1,
+    "addiction_potential": 2,
+    "calories": 110,
+    "description": "The original small silver-and-blue can. Gives you wings, allegedly.  80mg of caffeine.",
+    "price": "2 USD 50 cent",
+    "price_postapoc": "75 cent",
+    "material": [
+      "junk"
+    ],
+    "primary_material": "water",
+    "volume": "250 ml",
+    "phase": "liquid",
+    "flags": [
+      "EATEN_COLD",
+      "NO_COOKING_BUFF"
+    ],
+    "vitamins": [
+      [
+        "vitC",
+        50
+      ],
+      [
+        "junk_allergen",
+        1
+      ]
+    ],
+    "fun": 7
+  },
+  {
+    "type": "COMESTIBLE",
+    "id": "ed_red_bull_sugarfree",
+    "name": "Red Bull Sugarfree",
+    "weight": "262 g",
+    "color": "magenta",
+    "addiction_type": "caffeine",
+    "fatigue_mod": 8,
+    "stim": 3,
+    "container": "can_drink",
+    "comestible_type": "DRINK",
+    "spill_field": "fd_soda",
+    "symbol": "~",
+    "quench": 16,
+    "healthy": -1,
+    "addiction_potential": 2,
+    "calories": 5,
+    "description": "Sugar-free Red Bull in the light blue can.  80mg of caffeine.",
+    "price": "2 USD 50 cent",
+    "price_postapoc": "75 cent",
+    "material": [
+      "junk"
+    ],
+    "primary_material": "water",
+    "volume": "250 ml",
+    "phase": "liquid",
+    "flags": [
+      "EATEN_COLD",
+      "NO_COOKING_BUFF"
+    ],
+    "vitamins": [
+      [
+        "vitC",
+        50
+      ],
+      [
+        "junk_allergen",
+        1
+      ]
+    ],
+    "fun": 6
+  },
+  {
+    "type": "COMESTIBLE",
+    "id": "ed_red_bull_watermelon",
+    "name": "Red Bull Watermelon",
+    "weight": "262 g",
+    "color": "magenta",
+    "addiction_type": "caffeine",
+    "fatigue_mod": 8,
+    "stim": 3,
+    "container": "can_drink",
+    "comestible_type": "DRINK",
+    "spill_field": "fd_soda",
+    "symbol": "~",
+    "quench": 16,
+    "healthy": -1,
+    "addiction_potential": 2,
+    "calories": 110,
+    "description": "Red Bull Summer Edition watermelon.  80mg of caffeine.",
+    "price": "2 USD 75 cent",
+    "price_postapoc": "75 cent",
+    "material": [
+      "junk"
+    ],
+    "primary_material": "water",
+    "volume": "250 ml",
+    "phase": "liquid",
+    "flags": [
+      "EATEN_COLD",
+      "NO_COOKING_BUFF"
+    ],
+    "vitamins": [
+      [
+        "vitC",
+        50
+      ],
+      [
+        "junk_allergen",
+        1
+      ]
+    ],
+    "fun": 8
+  },
+  {
+    "type": "COMESTIBLE",
+    "id": "ed_red_bull_tropical",
+    "name": "Red Bull Tropical Edition",
+    "weight": "262 g",
+    "color": "magenta",
+    "addiction_type": "caffeine",
+    "fatigue_mod": 8,
+    "stim": 3,
+    "container": "can_drink",
+    "comestible_type": "DRINK",
+    "spill_field": "fd_soda",
+    "symbol": "~",
+    "quench": 16,
+    "healthy": -1,
+    "addiction_potential": 2,
+    "calories": 110,
+    "description": "Tropical fruit Red Bull Edition.  80mg of caffeine.",
+    "price": "2 USD 75 cent",
+    "price_postapoc": "75 cent",
+    "material": [
+      "junk"
+    ],
+    "primary_material": "water",
+    "volume": "250 ml",
+    "phase": "liquid",
+    "flags": [
+      "EATEN_COLD",
+      "NO_COOKING_BUFF"
+    ],
+    "vitamins": [
+      [
+        "vitC",
+        50
+      ],
+      [
+        "junk_allergen",
+        1
+      ]
+    ],
+    "fun": 8
+  },
+  {
+    "type": "COMESTIBLE",
+    "id": "ed_red_bull_peach",
+    "name": "Red Bull Peach Edition",
+    "weight": "262 g",
+    "color": "magenta",
+    "addiction_type": "caffeine",
+    "fatigue_mod": 8,
+    "stim": 3,
+    "container": "can_drink",
+    "comestible_type": "DRINK",
+    "spill_field": "fd_soda",
+    "symbol": "~",
+    "quench": 16,
+    "healthy": -1,
+    "addiction_potential": 2,
+    "calories": 110,
+    "description": "Peach Red Bull Edition.  80mg of caffeine.",
+    "price": "2 USD 75 cent",
+    "price_postapoc": "75 cent",
+    "material": [
+      "junk"
+    ],
+    "primary_material": "water",
+    "volume": "250 ml",
+    "phase": "liquid",
+    "flags": [
+      "EATEN_COLD",
+      "NO_COOKING_BUFF"
+    ],
+    "vitamins": [
+      [
+        "vitC",
+        50
+      ],
+      [
+        "junk_allergen",
+        1
+      ]
+    ],
+    "fun": 8
+  },
+  {
+    "type": "COMESTIBLE",
+    "id": "ed_red_bull_blueberry",
+    "name": "Red Bull Blueberry Edition",
+    "weight": "262 g",
+    "color": "magenta",
+    "addiction_type": "caffeine",
+    "fatigue_mod": 8,
+    "stim": 3,
+    "container": "can_drink",
+    "comestible_type": "DRINK",
+    "spill_field": "fd_soda",
+    "symbol": "~",
+    "quench": 16,
+    "healthy": -1,
+    "addiction_potential": 2,
+    "calories": 110,
+    "description": "Blueberry Red Bull Edition.  80mg of caffeine.",
+    "price": "2 USD 75 cent",
+    "price_postapoc": "75 cent",
+    "material": [
+      "junk"
+    ],
+    "primary_material": "water",
+    "volume": "250 ml",
+    "phase": "liquid",
+    "flags": [
+      "EATEN_COLD",
+      "NO_COOKING_BUFF"
+    ],
+    "vitamins": [
+      [
+        "vitC",
+        50
+      ],
+      [
+        "junk_allergen",
+        1
+      ]
+    ],
+    "fun": 8
+  },
+  {
+    "type": "COMESTIBLE",
+    "id": "ed_red_bull_coconut_berry",
+    "name": "Red Bull Coconut Berry Edition",
+    "weight": "262 g",
+    "color": "magenta",
+    "addiction_type": "caffeine",
+    "fatigue_mod": 8,
+    "stim": 3,
+    "container": "can_drink",
+    "comestible_type": "DRINK",
+    "spill_field": "fd_soda",
+    "symbol": "~",
+    "quench": 16,
+    "healthy": -1,
+    "addiction_potential": 2,
+    "calories": 110,
+    "description": "Coconut and berry Red Bull Edition.  80mg of caffeine.",
+    "price": "2 USD 75 cent",
+    "price_postapoc": "75 cent",
+    "material": [
+      "junk"
+    ],
+    "primary_material": "water",
+    "volume": "250 ml",
+    "phase": "liquid",
+    "flags": [
+      "EATEN_COLD",
+      "NO_COOKING_BUFF"
+    ],
+    "vitamins": [
+      [
+        "vitC",
+        50
+      ],
+      [
+        "junk_allergen",
+        1
+      ]
+    ],
+    "fun": 8
+  },
+  {
+    "type": "COMESTIBLE",
+    "id": "ed_red_bull_juneberry",
+    "name": "Red Bull Juneberry Edition",
+    "weight": "262 g",
+    "color": "magenta",
+    "addiction_type": "caffeine",
+    "fatigue_mod": 8,
+    "stim": 3,
+    "container": "can_drink",
+    "comestible_type": "DRINK",
+    "spill_field": "fd_soda",
+    "symbol": "~",
+    "quench": 16,
+    "healthy": -1,
+    "addiction_potential": 2,
+    "calories": 110,
+    "description": "Juneberry Red Bull Edition.  80mg of caffeine.",
+    "price": "2 USD 75 cent",
+    "price_postapoc": "75 cent",
+    "material": [
+      "junk"
+    ],
+    "primary_material": "water",
+    "volume": "250 ml",
+    "phase": "liquid",
+    "flags": [
+      "EATEN_COLD",
+      "NO_COOKING_BUFF"
+    ],
+    "vitamins": [
+      [
+        "vitC",
+        50
+      ],
+      [
+        "junk_allergen",
+        1
+      ]
+    ],
+    "fun": 8
+  }
+]

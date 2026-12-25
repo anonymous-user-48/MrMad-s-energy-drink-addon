@@ -1,0 +1,149 @@
+[
+  {
+    "type": "item_group",
+    "id": "fridgesnacks",
+    "subtype": "distribution",
+    "items": [
+      {
+        "item": "ed_mountain_dew_amp",
+        "prob": 2
+      },
+      {
+        "item": "ed_mountain_dew_amp_cherry_burst",
+        "prob": 1
+      },
+      {
+        "item": "ed_mountain_dew_amp_berry_blast",
+        "prob": 1
+      }
+    ]
+  },
+  {
+    "type": "item_group",
+    "id": "vending_drink_items",
+    "items": [
+      {
+        "item": "ed_mountain_dew_amp",
+        "prob": 2
+      },
+      {
+        "item": "ed_mountain_dew_amp_cherry_burst",
+        "prob": 1
+      },
+      {
+        "item": "ed_mountain_dew_amp_berry_blast",
+        "prob": 1
+      }
+    ]
+  },
+  {
+    "type": "item_group",
+    "id": "groce_softdrink",
+    "subtype": "distribution",
+    "items": [
+      {
+        "item": "ed_mountain_dew_amp",
+        "prob": 2
+      },
+      {
+        "item": "ed_mountain_dew_amp_cherry_burst",
+        "prob": 1
+      },
+      {
+        "item": "ed_mountain_dew_amp_berry_blast",
+        "prob": 1
+      }
+    ]
+  },
+  {
+    "type": "item_group",
+    "id": "pizza_soda",
+    "items": [
+      {
+        "item": "ed_mountain_dew_amp",
+        "prob": 2
+      },
+      {
+        "item": "ed_mountain_dew_amp_cherry_burst",
+        "prob": 1
+      },
+      {
+        "item": "ed_mountain_dew_amp_berry_blast",
+        "prob": 1
+      }
+    ]
+  },
+  {
+    "type": "item_group",
+    "id": "npc_hacker",
+    "items": [
+      {
+        "item": "ed_mountain_dew_amp",
+        "prob": 2
+      },
+      {
+        "item": "ed_mountain_dew_amp_cherry_burst",
+        "prob": 1
+      },
+      {
+        "item": "ed_mountain_dew_amp_berry_blast",
+        "prob": 1
+      }
+    ]
+  },
+  {
+    "type": "item_group",
+    "id": "football_items",
+    "items": [
+      {
+        "item": "ed_mountain_dew_amp",
+        "prob": 2
+      },
+      {
+        "item": "ed_mountain_dew_amp_cherry_burst",
+        "prob": 1
+      },
+      {
+        "item": "ed_mountain_dew_amp_berry_blast",
+        "prob": 1
+      }
+    ]
+  },
+  {
+    "type": "item_group",
+    "id": "npc_misc",
+    "items": [
+      {
+        "item": "ed_mountain_dew_amp",
+        "prob": 2
+      },
+      {
+        "item": "ed_mountain_dew_amp_cherry_burst",
+        "prob": 1
+      },
+      {
+        "item": "ed_mountain_dew_amp_berry_blast",
+        "prob": 1
+      }
+    ]
+  },
+  {
+    "type": "item_group",
+    "id": "NC_HACKER_misc",
+    "subtype": "distribution",
+    "items": [
+      {
+        "item": "ed_mountain_dew_amp",
+        "prob": 2
+      },
+      {
+        "item": "ed_mountain_dew_amp_cherry_burst",
+        "prob": 1
+      },
+      {
+        "item": "ed_mountain_dew_amp_berry_blast",
+        "prob": 1
+      }
+    ]
+  }
+]

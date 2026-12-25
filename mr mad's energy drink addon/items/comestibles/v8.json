@@ -1,0 +1,170 @@
+[
+  {
+    "type": "COMESTIBLE",
+    "id": "ed_v8_energy",
+    "name": "V8 +Energy Pomegranate Blueberry",
+    "weight": "249 g",
+    "color": "magenta",
+    "addiction_type": "caffeine",
+    "fatigue_mod": 8,
+    "stim": 3,
+    "container": "can_drink",
+    "comestible_type": "DRINK",
+    "spill_field": "fd_soda",
+    "symbol": "~",
+    "quench": 15,
+    "healthy": 1,
+    "addiction_potential": 2,
+    "calories": 50,
+    "description": "Vegetable juice energy drink with green tea caffeine.  80mg of caffeine.",
+    "price": "1 USD 75 cent",
+    "price_postapoc": "75 cent",
+    "material": [
+      "junk"
+    ],
+    "primary_material": "water",
+    "volume": "237 ml",
+    "phase": "liquid",
+    "flags": [
+      "EATEN_COLD",
+      "NO_COOKING_BUFF"
+    ],
+    "vitamins": [
+      [
+        "vitC",
+        50
+      ],
+      [
+        "junk_allergen",
+        1
+      ]
+    ],
+    "fun": 5
+  },
+  {
+    "type": "COMESTIBLE",
+    "id": "ed_v8_energy_peach_mango",
+    "name": "V8 +Energy Peach Mango",
+    "weight": "249 g",
+    "color": "magenta",
+    "addiction_type": "caffeine",
+    "fatigue_mod": 8,
+    "stim": 3,
+    "container": "can_drink",
+    "comestible_type": "DRINK",
+    "spill_field": "fd_soda",
+    "symbol": "~",
+    "quench": 15,
+    "healthy": 1,
+    "addiction_potential": 2,
+    "calories": 50,
+    "description": "Vegetable juice energy drink with green tea caffeine.  80mg of caffeine.",
+    "price": "1 USD 75 cent",
+    "price_postapoc": "75 cent",
+    "material": [
+      "junk"
+    ],
+    "primary_material": "water",
+    "volume": "237 ml",
+    "phase": "liquid",
+    "flags": [
+      "EATEN_COLD",
+      "NO_COOKING_BUFF"
+    ],
+    "vitamins": [
+      [
+        "vitC",
+        50
+      ],
+      [
+        "junk_allergen",
+        1
+      ]
+    ],
+    "fun": 5
+  },
+  {
+    "type": "COMESTIBLE",
+    "id": "ed_v8_energy_black_cherry",
+    "name": "V8 +Energy Black Cherry",
+    "weight": "249 g",
+    "color": "magenta",
+    "addiction_type": "caffeine",
+    "fatigue_mod": 8,
+    "stim": 3,
+    "container": "can_drink",
+    "comestible_type": "DRINK",
+    "spill_field": "fd_soda",
+    "symbol": "~",
+    "quench": 15,
+    "healthy": 1,
+    "addiction_potential": 2,
+    "calories": 50,
+    "description": "Vegetable juice energy drink with green tea caffeine.  80mg of caffeine.",
+    "price": "1 USD 75 cent",
+    "price_postapoc": "75 cent",
+    "material": [
+      "junk"
+    ],
+    "primary_material": "water",
+    "volume": "237 ml",
+    "phase": "liquid",
+    "flags": [
+      "EATEN_COLD",
+      "NO_COOKING_BUFF"
+    ],
+    "vitamins": [
+      [
+        "vitC",
+        50
+      ],
+      [
+        "junk_allergen",
+        1
+      ]
+    ],
+    "fun": 5
+  },
+  {
+    "type": "COMESTIBLE",
+    "id": "ed_v8_energy_orange_pineapple",
+    "name": "V8 +Energy Orange Pineapple",
+    "weight": "249 g",
+    "color": "magenta",
+    "addiction_type": "caffeine",
+    "fatigue_mod": 8,
+    "stim": 3,
+    "container": "can_drink",
+    "comestible_type": "DRINK",
+    "spill_field": "fd_soda",
+    "symbol": "~",
+    "quench": 15,
+    "healthy": 1,
+    "addiction_potential": 2,
+    "calories": 50,
+    "description": "Vegetable juice energy drink with green tea caffeine.  80mg of caffeine.",
+    "price": "1 USD 75 cent",
+    "price_postapoc": "75 cent",
+    "material": [
+      "junk"
+    ],
+    "primary_material": "water",
+    "volume": "237 ml",
+    "phase": "liquid",
+    "flags": [
+      "EATEN_COLD",
+      "NO_COOKING_BUFF"
+    ],
+    "vitamins": [
+      [
+        "vitC",
+        50
+      ],
+      [
+        "junk_allergen",
+        1
+      ]
+    ],
+    "fun": 5
+  }
+]
